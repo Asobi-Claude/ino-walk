@@ -141,3 +141,18 @@ test('札の重なり: 優先の高い札を残し、重なる札は捨てる', 
   ]);
   assert.deepEqual(kept.map(k => k.id).sort(), ['b', 'c', 'd']);
 });
+
+test('距離を記録の 3,225km に合わせる: 線の形はそのまま、進む距離だけ縮む', () => {
+  const g = JSON.parse(readFileSync(new URL('../../data/chapter1/route.geojson', import.meta.url), 'utf8'));
+  const raw = L.buildRoute(g), r = L.buildRoute(g, 3225);
+  near(r.total, 3225, 1e-6, '全体');
+  near(r.scale, 3225 / raw.total, 1e-12, '倍率');
+  r.places.forEach((p, i) => near(p.at, raw.places[i].at * r.scale, 1e-9, p.name));
+  // 同じ割合の所は同じ場所(地図の上の位置は変わらない)
+  for (const t of [0.1, 0.37, 0.5, 0.9]) assert.deepEqual(L.pointAt(r, r.total * t), L.pointAt(raw, raw.total * t));
+  // 次の宿場までの距離も縮んだ距離で出る
+  const hako = r.places.find(p => p.name === '箱館');
+  const w = L.whereAmI(r, hako.at - 1);
+  near(w.toNext, w.next.at - (hako.at - 1), 1e-9, '次の宿場まで');
+  assert.ok(w.next.at <= hako.at);
+});

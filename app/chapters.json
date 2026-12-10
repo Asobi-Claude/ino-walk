@@ -2,6 +2,7 @@
  {
   "id": "chapter1",
   "title": "第1次測量・蝦夷地編",
+  "distance_km": 3225,
   "route": "../data/chapter1/route.geojson",
   "candidates": "../data/chapter1/candidates.json",
   "stories": "sample/stories.json",

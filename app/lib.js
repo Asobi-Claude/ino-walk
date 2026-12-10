@@ -18,15 +18,19 @@ export function haversineKm([lon1, lat1], [lon2, lat2]) {
 
 // GeoJSON(LineString 1本 + 地点の Point)から、道の累積距離と各地点の「道の上の位置(km)」を作る。
 // 位置は点の km(起点からの道のり)を使う。往路と帰路で同じ所を通るため、投影すると帰路の点が往路に付く。km の無い古いデータだけ投影する
-export function buildRoute(geojson) {
+// totalKm を渡すと、線の形はそのままで、進む距離だけを全体で totalKm に縮める(伊能忠敬の記録の距離に合わせる)。
+// scale は元の km → 進む km の倍率(候補地の km にも掛ける)
+export function buildRoute(geojson, totalKm) {
   const line = geojson.features.find(f => f.geometry.type === 'LineString').geometry.coordinates;
-  const cum = [0];
+  let cum = [0];
   for (let i = 1; i < line.length; i++) cum.push(cum[i - 1] + haversineKm(line[i - 1], line[i]));
+  const scale = totalKm ? totalKm / cum[cum.length - 1] : 1;
   const places = geojson.features.filter(f => f.geometry.type === 'Point')
     .map(f => ({ ...f.properties, coord: f.geometry.coordinates,
-      at: Number.isFinite(f.properties.km) ? f.properties.km : project(line, cum, f.geometry.coordinates) }))
+      at: scale * (Number.isFinite(f.properties.km) ? f.properties.km : project(line, cum, f.geometry.coordinates)) }))
     .sort((a, b) => a.at - b.at);
-  return { line, cum, total: cum[cum.length - 1], places };
+  cum = cum.map(c => c * scale);
+  return { line, cum, total: cum[cum.length - 1], places, scale };
 }
 
 // 点にいちばん近い道の上の位置(km)。短い区間なので緯度で縮めた平面で近似する

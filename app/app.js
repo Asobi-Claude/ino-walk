@@ -262,8 +262,8 @@ async function main() {
   [state, [chapter]] = await Promise.all([store.load(), fetch('chapters.json').then(r => r.json())]);
   if (!state) { state = fresh(); await store.save(state); }
   [route, candidates, stories] = await Promise.all([
-    fetch(chapter.route).then(r => r.json()).then(L.buildRoute),
-    fetch(chapter.candidates).then(r => r.json()).then(c => c.sort((a, b) => a.km - b.km)),
+    fetch(chapter.route).then(r => r.json()).then(g => L.buildRoute(g, chapter.distance_km)),
+    fetch(chapter.candidates).then(r => r.json()),
     chapter.stories ? fetch(chapter.stories).then(r => r.json()) : [],
   ]);
   // 最初に出す図: 今いる所が入っている、いちばん細かい図
@@ -271,6 +271,7 @@ async function main() {
   const [lon, lat] = L.pointAt(route, Math.min(L.kmThrough(state, L.dayKey()), route.total));
   mapName = ['large', 'mid', 'small'].find(n => { const b = metas[n]?.bounds; return b && lon >= b.west && lon <= b.east && lat >= b.south && lat <= b.north; }) || 'small';
   document.querySelectorAll('.tabs .chip').forEach(x => x.setAttribute('aria-pressed', x.dataset.map === mapName));
+  candidates = candidates.map(c => ({ ...c, km: c.km * route.scale })).sort((a, b) => a.km - b.km);
   bind();
   render();
   if (!DEV) importFromGoogle(true);
