@@ -5,7 +5,7 @@ Google Health API から、ブラウザだけでオーナーの歩数を日ご�
 ## 起動
 
 ```sh
-cd C:\Users\Hiraku\projects\tools\ino-walk\proto\health-test
+cd proto/health-test   # リポジトリ直下から
 python -m http.server 8000
 ```
 

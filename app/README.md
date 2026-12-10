@@ -5,7 +5,7 @@
 ## 動かし方
 
 ```sh
-cd C:\Users\Hiraku\projects\tools\ino-walk
+# リポジトリ直下で
 python -m http.server 8000
 ```
 
@@ -108,3 +108,10 @@ python -m http.server 8000
 - 船の区間(三厩〜吉岡、松前〜三厩 計64km)も歩数で進む。
 - 公開するとき: GitHub Pages の生成元(`https://<ユーザー名>.github.io`)を Google Cloud に足す。公開リポジトリはオーナーの OK を取ってから。
 - 2章目以降へ続ける仕組み(今は1章で止まる)。
+
+## 公開(GitHub Pages)の準備
+
+- 公開先の予定: 公開リポジトリ `Asobi-Claude/ino-walk` の main ブランチ直下を GitHub Pages で出す。アプリは https://asobi-claude.github.io/ino-walk/app/ (直下の `index.html` は app/ へ移るだけ)。
+- オーナーがすること: Google Cloud の OAuth クライアントの「承認済みの JavaScript 生成元」に `https://asobi-claude.github.io` を足す(足すまで公開版ではログインできない)。
+- コミットの作者メールは、リポジトリ内の設定で GitHub の noreply にしてある。公開の前に、それより前の履歴の作者メールも noreply に書きかえる(まだしていない)。
+- 確かめたこと: トークン・歩数・メールアドレス・client secret はファイルに入っていない(クライアント ID は公開してよい値)。`.venv` `cache` などは `.gitignore`。
