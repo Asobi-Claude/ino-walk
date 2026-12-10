@@ -1,0 +1,134 @@
+{
+  "small": {
+    "map": "small",
+    "painted": "small.png",
+    "meters_per_pixel": 1210.7,
+    "warning": null,
+    "color": {
+      "coast_to_painted_border": {
+        "median": {
+          "px": 2.2,
+          "km": 2.71
+        },
+        "p90": {
+          "px": 6.4,
+          "km": 7.75
+        },
+        "max": {
+          "px": 41.2,
+          "km": 49.92
+        }
+      },
+      "mismatch_percent": 1.13
+    },
+    "edge": {
+      "coast_to_nearest_edge": {
+        "median": {
+          "px": 1.0,
+          "km": 1.21
+        },
+        "p90": {
+          "px": 2.0,
+          "km": 2.42
+        },
+        "max": {
+          "px": 5.1,
+          "km": 6.17
+        }
+      }
+    },
+    "overlay": "proto/painted/check_small.png",
+    "image_size": [
+      1996,
+      2048
+    ]
+  },
+  "mid": {
+    "map": "mid",
+    "painted": "mid.png",
+    "meters_per_pixel": 120.8,
+    "warning": null,
+    "color": {
+      "coast_to_painted_border": {
+        "median": {
+          "px": 2.8,
+          "km": 0.34
+        },
+        "p90": {
+          "px": 8.6,
+          "km": 1.04
+        },
+        "max": {
+          "px": 36.1,
+          "km": 4.37
+        }
+      },
+      "mismatch_percent": 1.42
+    },
+    "edge": {
+      "coast_to_nearest_edge": {
+        "median": {
+          "px": 1.4,
+          "km": 0.17
+        },
+        "p90": {
+          "px": 2.0,
+          "km": 0.24
+        },
+        "max": {
+          "px": 3.0,
+          "km": 0.36
+        }
+      }
+    },
+    "overlay": "proto/painted/check_mid.png",
+    "image_size": [
+      2048,
+      1843
+    ]
+  },
+  "large": {
+    "map": "large",
+    "painted": "large.png",
+    "meters_per_pixel": 36.6,
+    "warning": null,
+    "color": {
+      "coast_to_painted_border": {
+        "median": {
+          "px": 3.0,
+          "km": 0.11
+        },
+        "p90": {
+          "px": 6.4,
+          "km": 0.23
+        },
+        "max": {
+          "px": 13.0,
+          "km": 0.48
+        }
+      },
+      "mismatch_percent": 0.76
+    },
+    "edge": {
+      "coast_to_nearest_edge": {
+        "median": {
+          "px": 1.0,
+          "km": 0.04
+        },
+        "p90": {
+          "px": 3.2,
+          "km": 0.12
+        },
+        "max": {
+          "px": 8.1,
+          "km": 0.3
+        }
+      }
+    },
+    "overlay": "proto/painted/check_large.png",
+    "image_size": [
+      2048,
+      1674
+    ]
+  }
+}
