@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>歩数の試験</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 16px; max-width: 640px; line-height: 1.6; }
+  button { font-size: 1.1rem; padding: 10px 16px; }
+  #log { white-space: pre-wrap; background: #f4f1ea; padding: 8px; font-size: .85rem; overflow-wrap: anywhere; }
+  table { border-collapse: collapse; margin-top: 8px; }
+  td, th { border: 1px solid #999; padding: 4px 10px; text-align: right; }
+</style>
+</head>
+<body>
+<h1>歩数の試験(Google Health API)</h1>
+<p>トークンと歩数はこのページのメモリにだけ置き、外へ送るのは Google だけです。</p>
+<p><button id="go">歩数を取り込む(直近14日)</button></p>
+<div id="table"></div>
+<h2>記録</h2>
+<div id="log"></div>
+
+<script>
+const CLIENT_ID = '391373083714-nevfdutq7o3v3r7adl5j5rens3245klo.apps.googleusercontent.com';
+const SCOPE = 'https://www.googleapis.com/auth/googlehealth.activity_and_fitness.readonly';
+const API = 'https://health.googleapis.com/v4/users/me';
+
+let token = null, expiresAt = 0, client = null, afterToken = null;
+
+function log(msg) {
+  const t = new Date().toLocaleTimeString('ja-JP');
+  document.getElementById('log').textContent += `[${t}] ${msg}\n`;
+}
+
+// CivilDateTime = { date: {year, month, day} }(time は省略で 0:00)。discovery の schema で確認済み。
+function civil(d) { return { date: { year: d.getFullYear(), month: d.getMonth() + 1, day: d.getDate() } }; }
+
+function lastDays(n, today = new Date()) {
+  const start = new Date(today.getFullYear(), today.getMonth(), today.getDate() - (n - 1));
+  const end = new Date(today.getFullYear(), today.getMonth(), today.getDate() + 1); // 終わりは含まない
+  return { start: civil(start), end: civil(end) };
+}
+
+// 自己チェック: 月またぎ・年またぎ
+(() => {
+  const r = lastDays(14, new Date(2026, 0, 5));
+  console.assert(JSON.stringify(r) === JSON.stringify({ start: { date: { year: 2025, month: 12, day: 23 } }, end: { date: { year: 2026, month: 1, day: 6 } } }), 'lastDays', r);
+})();
+
+async function call(path, body) {
+  const res = await fetch(API + path, {
+    method: body ? 'POST' : 'GET',
+    headers: { Authorization: 'Bearer ' + token, ...(body && { 'Content-Type': 'application/json' }) },
+    body: body && JSON.stringify(body),
+  });
+  const text = await res.text();
+  if (!res.ok) throw new Error(`${res.status} ${path}\n${text}`);
+  return JSON.parse(text);
+}
+
+async function importSteps() {
+  try {
+    const id = await call('/identity');
+    log('連携の確認 OK(/identity)。キー: ' + Object.keys(id).join(', '));
+    const body = { range: lastDays(14), windowSizeDays: 1 };
+    log('送った range: ' + JSON.stringify(body.range));
+    const data = await call('/dataTypes/steps/dataPoints:dailyRollUp', body);
+    const rows = data.rollupDataPoints || [];
+    log(`歩数 OK: ${rows.length} 日分` + (data.nextPageToken ? '(続きのページあり)' : ''));
+    document.getElementById('table').innerHTML =
+      '<table><tr><th>日</th><th>歩数</th></tr>' +
+      rows.map(r => {
+        const d = r.civilStartTime?.date;
+        const day = d ? `${d.year}-${String(d.month).padStart(2, '0')}-${String(d.day).padStart(2, '0')}` : JSON.stringify(r.civilStartTime);
+        return `<tr><td>${day}</td><td>${Number(r.steps?.countSum ?? 0).toLocaleString()}</td></tr>`;
+      }).join('') + '</table>';
+    if (rows[0]) log('1日目の形(歩数以外): ' + JSON.stringify({ ...rows[0], steps: rows[0].steps && '…' }));
+  } catch (e) {
+    log('エラー: ' + e.message);
+  }
+}
+
+function onToken(resp) {
+  if (resp.error) { log(`トークン エラー: ${resp.error} ${resp.error_description || ''}`); return; }
+  token = resp.access_token; // 画面にもログにも出さない
+  expiresAt = Date.now() + resp.expires_in * 1000;
+  log(`トークン OK(有効 ${Math.round(resp.expires_in / 60)} 分、scope 許可: ${google.accounts.oauth2.hasGrantedAllScopes(resp, SCOPE) ? 'あり' : 'なし'})`);
+  const next = afterToken; afterToken = null;
+  if (next) next();
+}
+
+function init() {
+  client = google.accounts.oauth2.initTokenClient({
+    client_id: CLIENT_ID,
+    scope: SCOPE,
+    callback: onToken,
+    error_callback: e => log(`ポップアップ エラー: ${e.type}(popup_failed_to_open = 止められた / popup_closed = 閉じられた)`),
+  });
+  log('ボタン無しの自動ログインを試します(prompt: "")');
+  client.requestAccessToken({ prompt: '' });
+}
+
+document.getElementById('go').onclick = () => {
+  if (token && Date.now() < expiresAt - 60000) { importSteps(); return; }
+  afterToken = importSteps;
+  log('ボタンでログインします(prompt: "")');
+  client ? client.requestAccessToken({ prompt: '' }) : log('Google のスクリプトがまだ読めていません');
+};
+</script>
+<script src="https://accounts.google.com/gsi/client" async onload="init()" onerror="log('Google のスクリプトを読めませんでした')"></script>
+</body>
+</html>
