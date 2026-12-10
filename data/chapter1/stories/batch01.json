@@ -1,0 +1,820 @@
+{
+  "batch": 1,
+  "description": "伊能歩記 第1章(蝦夷地編・第1次測量) 名産・エピソード下書き 第1弾 (起点〜30番目)",
+  "range": [0, 29],
+  "count": 30,
+  "items": [
+    {
+      "index": 1,
+      "place": "深川黒江町",
+      "old_name": "深川黒江町",
+      "kind": "出発",
+      "km": 0.0,
+      "date": "1800-06-11",
+      "diary": true,
+      "specialty": {
+        "title": "深川めし",
+        "era": "江戸時代から現在",
+        "sub": "江戸の漁師町で生まれたアサリの郷土料理",
+        "body": "江戸時代、深川浦の干潟はアサリやアオヤギなどの貝類が豊富に獲れる漁師町でした。生のアサリとネギを味噌で煮てご飯にかける「ぶっかけ」と、醤油味で炊き込むスタイルの2つがあり、今は日本の五大銘飯のひとつにも挙げられる郷土料理として親しまれています。",
+        "sources": [
+          "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/34_1_tokyo.html",
+          "https://koto-kanko.jp/fukagawameshi/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "富岡八幡宮参詣と第1次測量の旅立ち",
+        "sub": "寛政12年閏4月19日、上下6人で黒江町を出発",
+        "body": "寛政12年(1800)閏4月19日朝五ツ前、55歳の伊能忠敬は内弟子や従者ら上下6人で深川黒江町の自宅を出発しました。小雨のなか近くの富岡八幡宮へ参詣して安全を祈願し、浅草の天文台で師・高橋至時から御酒を賜ったのち蝦夷地へ旅立ちました。現在も門前仲町に宅跡の碑、富岡八幡宮に銅像が建っています。",
+        "sources": [
+          "https://www.inopedia.tokyo/side03/index.html",
+          "http://www.tomiokahachimangu.or.jp/shahouRenew/backNumber/h13Natu/htm/p2.html",
+          "https://www.city.koto.lg.jp/103020/bunkasports/bunka/bunkazaisiseki/shiseki/16044.html"
+        ],
+        "checked": "合っている"
+      }
+    },
+    {
+      "index": 2,
+      "place": "草加",
+      "old_name": "草加",
+      "kind": "通過点",
+      "km": 20.2,
+      "date": "1800-06-11",
+      "diary": false,
+      "specialty": {
+        "title": "草加せんべい",
+        "era": "江戸時代から現在",
+        "sub": "米どころの保存食から日光街道の名物へ",
+        "body": "古くから米どころだった草加で、農家が余った米を団子状にして乾かした保存食がルーツとされます。江戸時代に日光街道の草加宿が栄えると茶屋や物売りで広まり、当初の塩味から、醤油が普及した幕末以降は醤油を塗った焼きせんべいが主流になって今も名産として親しまれています。",
+        "sources": [
+          "https://www.city.soka.saitama.jp/cont/s1403/010/010/020/01.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "半年間の旅を締めくくった帰路の宿",
+        "sub": "寛政12年10月21日朝、草加宿から江戸へ帰還",
+        "body": "往路では通過した草加宿ですが、半年後の帰路では江戸へ戻る前夜の最終宿泊地となりました。寛政12年10月21日(1800年12月7日)の朝六ツ後に草加を出立し、千住宿で江戸や佐原の知人・親族の出迎えと酒宴を受けたのち、深川の自宅へ無事帰着しています。供の者まで一日の病もなく戻り、忠敬は日記に感謝を記しました。",
+        "sources": [
+          "https://www.inopedia.tokyo/salon03/bimyou/index.html"
+        ],
+        "checked": "合っている"
+      }
+    },
+    {
+      "index": 3,
+      "place": "粕壁",
+      "old_name": "粕壁",
+      "kind": "通過点",
+      "km": 41.3,
+      "date": "1800-06-12",
+      "diary": false,
+      "specialty": {
+        "title": "押絵羽子板",
+        "era": "現在（戦後〜）",
+        "sub": "良質な桐の産地で受け継がれる立体的な伝統工芸",
+        "body": "戦後にかけて浅草の押絵師たちが、良質な桐の産地であった春日部に移り住んだことから始まった特産品です。桐の羽子板に、厚紙と綿を羽二重の布で立体的にくるむ押絵の技術を使い、歌舞伎役者がみえを切る表情や仕草を躍動的に仕立てています。",
+        "sources": [
+          "http://www.kasukabe-tokusan.jp/2hagoita/hago_top.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 4,
+      "place": "幸手",
+      "old_name": "幸手",
+      "kind": "通過点",
+      "km": 53.6,
+      "date": "1800-06-12",
+      "diary": false,
+      "specialty": {
+        "title": "幸手名物 塩がま",
+        "era": "江戸時代から現在",
+        "sub": "文政年間が起源と伝わる老舗の押し物菓子",
+        "body": "江戸時代の文政年間に幸手で始まったとされる伝統の和菓子で、もち米・砂糖・塩などを型に押し固めて作られます。ほっこりとした口当たりでお茶によく合い、明治9年(1876)の明治天皇東北御巡幸で幸手宿に宿泊された際にも献上された名物として今も受け継がれています。",
+        "sources": [
+          "http://www.tmo-satte.org/itsuzai/ishida.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 5,
+      "place": "古河",
+      "old_name": "古河城下",
+      "kind": "宿泊地",
+      "km": 72.7,
+      "date": "1800-06-12",
+      "diary": true,
+      "specialty": {
+        "title": "鮒甘露煮",
+        "era": "江戸時代から現在",
+        "sub": "水郷・古河で旅人をもてなした骨まで柔らかい郷土食",
+        "body": "利根川と渡良瀬川が交わる水郷・古河では、江戸時代の日光街道の宿場町で、川沼で獲れた鮒の煮付けで旅人をもてなしたのが始まりと伝わります。一度素焼きにしてからじっくり煮詰めるため骨まで柔らかく食べられ、現在は文化庁の「100年フード(伝統部門)」にも認定されています。",
+        "sources": [
+          "https://www.city.ibaraki-koga.lg.jp/soshiki/syoko/bussan/19854.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "柏屋平八方への宿泊と初の天体観測",
+        "sub": "寛政12年閏4月20日、添触の写しを出し星を測る",
+        "body": "寛政12年(1800)閏4月20日、測量隊は古河城下の柏屋平八方に宿泊しました。この日、前の大沢宿から幕府の先触れ「添触」の写しを差し出し、夜は第1次測量で最初の天体観測を行っています。また地元の古河歴史博物館には、古河藩家老・鷹見泉石が写した伊能図写本「日本東半部沿海地図」が伝わっています。",
+        "sources": [
+          "https://web.archive.org/web/20250916074341/https://www.inopedia.tokyo/database/searchName/entry.php?id=2",
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3",
+          "https://www.inopedia.tokyo/02dataRm/inoh-map_room/index_japan_east_furukawa.html"
+        ],
+        "checked": "直した"
+      }
+    },
+    {
+      "index": 6,
+      "place": "小山",
+      "old_name": "小山",
+      "kind": "通過点",
+      "km": 90.9,
+      "date": "1800-06-13",
+      "diary": false,
+      "specialty": {
+        "title": "本場結城紬",
+        "era": "江戸時代以前から現在",
+        "sub": "手作業の伝統を守るユネスコ登録の絹織物",
+        "body": "小山市東部の鬼怒川に面した絹地区などで古くから生産されている伝統的な絹織物です。糸をつむぐところから機織りに至るまでの全工程が職人の手作業で守り続けられ、柔らかな肌触りと素朴な風合いから、現在はユネスコ無形文化遺産にも登録されています。",
+        "sources": [
+          "https://www.city.oyama.tochigi.jp/sangyou-sigoto/dento/page001548.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 7,
+      "place": "石橋",
+      "old_name": "石橋",
+      "kind": "通過点",
+      "km": 107.5,
+      "date": "1800-06-13",
+      "diary": false,
+      "specialty": {
+        "title": "とちぎのかんぴょう",
+        "era": "江戸時代から現在",
+        "sub": "下野国に伝わって300年以上の伝統食材",
+        "body": "1712年(正徳2年)に下野国へ伝わって以来300年以上の歴史を持ち、石橋は栃木県干瓢商業協同組合が拠点を置く産地・集散地の一つです。夏に収穫した夕顔の実を紐状にむいて真夏の天日で2日間干し上げる乾物で、栃木県が全国生産量の98%を占める特産品となっています。",
+        "sources": [
+          "https://www.kanpyo.jp/",
+          "https://www.kanpyo.jp/history/",
+          "https://www.kanpyo.jp/union/sample-company2/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 8,
+      "place": "宇都宮",
+      "old_name": "宇都宮城下",
+      "kind": "宿泊地",
+      "km": 123.0,
+      "date": "1800-06-13",
+      "diary": true,
+      "specialty": {
+        "title": "宇都宮餃子と大谷石",
+        "era": "現在",
+        "sub": "餃子の街のシンボルを形づくる特産の凝灰岩",
+        "body": "餃子の街として全国に知られる宇都宮では、JR宇都宮駅西口に餃子の皮に包まれたビーナスをモチーフにした「餃子像」が建っています。この像は宇都宮特産の大谷石で作られており、餃子とともに街の顔として親しまれています。",
+        "sources": [
+          "https://www.utsunomiya-cvb.org/spot/detail_10016.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "1日で44キロを歩測した強行軍",
+        "sub": "寛政12年閏4月21日、古河宿から宇都宮城下へ",
+        "body": "寛政12年(1800)閏4月21日朝五ツ前、測量隊は古河宿を発ち、野木・間々田・小山・石橋など8区間を歩測して1日で11里14町(約44.4km)を踏破しました。午後は小雨に降られつつも暮六ツ前に宇都宮城下へ着き、成田屋吉右衛門方に宿泊、その夜は大雨となりました。北の大地が寒くなる前に急いだ強行軍でした。",
+        "sources": [
+          "https://www.inopedia.tokyo/salon01/hosoku44/index.html",
+          "https://web.archive.org/web/20251014130826/https://www.inopedia.tokyo/database/searchName/entry.php?id=3"
+        ],
+        "checked": "合っている"
+      }
+    },
+    {
+      "index": 9,
+      "place": "白沢",
+      "old_name": "白沢",
+      "kind": "通過点",
+      "km": 134.5,
+      "date": "1800-06-14",
+      "diary": false,
+      "specialty": {
+        "title": "鬼怒川のアユとゴボウ汁",
+        "era": "江戸時代",
+        "sub": "奥州街道・白沢宿で旅人に喜ばれた名物",
+        "body": "江戸時代、奥州街道の白沢宿では、すぐ東を流れる鬼怒川のアユと地元産のゴボウ汁が旅籠や飯屋で常に用意されていました。鬼怒川のアユは味の良さで評判を集め、川沿いの肥沃な畑で育った柔らかなゴボウを使った汁物とともに街道の名物だったと伝わります。",
+        "sources": [
+          "https://www.kawachichiku.com/2007/03/30/%E9%AC%BC%E6%80%92%E3%81%AE%E3%82%A2%E3%83%A6%E3%81%A8%E3%82%B4%E3%83%9C%E3%82%A6%E6%B1%81/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 10,
+      "place": "喜連川",
+      "old_name": "喜連川",
+      "kind": "通過点",
+      "km": 154.9,
+      "date": "1800-06-14",
+      "diary": false,
+      "specialty": {
+        "title": "喜連川温泉",
+        "era": "現在",
+        "sub": "日本三大美肌の湯に数えられる弱アルカリ泉",
+        "body": "1981年(昭和56)に湧出した温泉で、硫黄・塩分・鉄分を多く含む弱アルカリ性の泉質が特徴です。その優良な泉質から、佐賀県の嬉野温泉、島根県の斐乃上温泉とともに「日本三大美肌の湯」の一つとして親しまれています。",
+        "sources": [
+          "https://sakura-navi.net/onsen-shukuhaku/kitsuregawa-springs/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 11,
+      "place": "大田原",
+      "old_name": "大田原宿",
+      "kind": "宿泊地",
+      "km": 174.8,
+      "date": "1800-06-14",
+      "diary": true,
+      "specialty": {
+        "title": "とうがらし（栃木三鷹）",
+        "era": "現在",
+        "sub": "国内の一味・七味のルーツとなった品種改良の産地",
+        "body": "昭和30年(1955)に大田原市在住の実業家・吉岡源四郎氏が品種改良した「栃木三鷹(とちぎさんたか)」は、辛みと保存性に優れ全国へ広がりました。現在日本で使われる多くの一味・七味が栃木三鷹の流れを汲む品種とされ、市内の道の駅ではとうがらし味のジェラートなども販売されています。",
+        "sources": [
+          "https://hotcity-ohtawara.jp/",
+          "https://www.agrinet.pref.tochigi.lg.jp/tochigi-nouson-meguri/archives/spot_spring/nasunoyoichi"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "大玉子屋弥市方への宿泊と大田原の大図",
+        "sub": "寛政12年閏4月22日、白河へと向かう前夜の宿",
+        "body": "宇都宮城下を発った翌日の寛政12年(1800)閏4月22日、測量隊は大田原宿に着き、大玉子屋弥市方に宿泊しました。翌日は白河方面へと奥州街道の歩測を進めています。なお、第1次測量で幕府へ上呈した大図のうち「大田原付近」の写本(裏書に「第六九下野」)が国立歴史民俗博物館に所蔵されています。",
+        "sources": [
+          "https://web.archive.org/web/20251115094621/https://www.inopedia.tokyo/database/searchName/entry.php?id=4",
+          "https://www.inopedia.tokyo/02dataRm/inoh-map_room/index_univer_minpakur.html"
+        ],
+        "checked": "合っている"
+      }
+    },
+    {
+      "index": 12,
+      "place": "越堀",
+      "old_name": "越堀",
+      "kind": "通過点",
+      "km": 191.2,
+      "date": "1800-06-15",
+      "diary": false,
+      "specialty": {
+        "title": "那須塩原の生乳と乳製品",
+        "era": "現在",
+        "sub": "那須野ヶ原の酪農が育む全国屈指のミルクの産地",
+        "body": "越堀を含む那須塩原市は、広大な那須野ヶ原に数多くの牧場が広がり、生乳産出額が全国2位(本州1位)を誇る酪農のまちです。新鮮な牛乳はもちろん、地元産の生乳から作られるチーズやアイスクリームなどの乳製品が名産品として親しまれています。",
+        "sources": [
+          "https://nasushiobara-kanko.jp/gourmet/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 13,
+      "place": "白坂",
+      "old_name": "白坂",
+      "kind": "通過点",
+      "km": 212.9,
+      "date": "1800-06-15",
+      "diary": false,
+      "specialty": {
+        "title": "白河そばと白河だるま",
+        "era": "江戸時代から現在",
+        "sub": "白河藩主・松平定信が奨励した食と工芸",
+        "body": "江戸時代後期、白河藩主・松平定信が冷害に強いそばの栽培や、絵師・谷文晁の意匠によるだるま作りを奨励したことが起源と伝わります。小分けにして味わう「白河そば(割子そば)」や、眉やひげに鶴亀松竹梅を描いた縁起物「白河だるま」は今も地域の誇りとして守られています。",
+        "sources": [
+          "https://www.city.shirakawa.fukushima.jp/page/page001508.html",
+          "https://shirakawa315.com/daruma/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 14,
+      "place": "矢吹",
+      "old_name": "矢吹",
+      "kind": "通過点",
+      "km": 236.2,
+      "date": "1800-06-16",
+      "diary": false,
+      "specialty": {
+        "title": "矢吹の漬物「いいなづけ」と地酒",
+        "era": "現在",
+        "sub": "無農薬の白うり・キュウリの漬物と地元の銘酒",
+        "body": "矢吹町の特産品「いいなづけ」は、無農薬で育てた白うりとキュウリを塩漬けにした郷土の味です。町内の蔵元・大木代吉本店では日本酒「自然郷」「楽器正宗」も醸造されており、農産物の加工品とともに地元の名産として知られています。",
+        "sources": [
+          "https://www.takusan.net/link/furusato/fukushima/07057.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 15,
+      "place": "須賀川",
+      "old_name": "須賀川",
+      "kind": "通過点",
+      "km": 248.5,
+      "date": "1800-06-16",
+      "diary": false,
+      "specialty": {
+        "title": "岩瀬きゅうりと須賀川かっぱ麺",
+        "era": "現在",
+        "sub": "きゅうり名産地ならではの薄緑色のご当地麺",
+        "body": "夏秋きゅうりの生産量が全国トップクラスの須賀川市では、地元産の「岩瀬きゅうり」が広く知られています。このきゅうりの搾り汁を練り込んだ薄緑色の麺に味噌ベースのタレをかけて味わう「須賀川かっぱ麺」は、特産を活かした名物グルメです。",
+        "sources": [
+          "https://www.city.sukagawa.fukushima.jp/jigyosya/nogyo/1003373/4211.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 16,
+      "place": "郡山",
+      "old_name": "郡山",
+      "kind": "通過点",
+      "km": 261.7,
+      "date": "1800-06-16",
+      "diary": false,
+      "specialty": {
+        "title": "クリームボックス",
+        "era": "現在",
+        "sub": "白いミルククリームをのせた郡山発祥の菓子パン",
+        "body": "厚切りで手のひらサイズの食パンに、白いミルク風味のクリームをたっぷり塗った郡山市発祥のご当地グルメです。市内の多くのパン屋さんや高校の売店でも親しまれており、店ごとの味や形の違いを食べ比べる楽しみもあります。",
+        "sources": [
+          "https://www.kanko-koriyama.gr.jp/tourism/detail3-1-487.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 17,
+      "place": "本宮",
+      "old_name": "本宮宿",
+      "kind": "宿泊地",
+      "km": 277.7,
+      "date": "1800-06-16",
+      "diary": true,
+      "specialty": {
+        "title": "本宮のとろろ芋と本宮烏骨鶏卵",
+        "era": "現在",
+        "sub": "甘みのある真っすぐな長芋と濃厚な烏骨鶏の卵",
+        "body": "本宮市では独特の土壌とケース栽培など丁寧な肥培管理によって、肌色がよく甘みの強い真っすぐな「とろろ芋」が生産されています。また必須アミノ酸をバランスよく含み、濃厚でほんのり甘みのある「本宮烏骨鶏卵」も市の特産品として親しまれています。",
+        "sources": [
+          "https://www.city.motomiya.lg.jp/site/kanko/tokusan-tororoimo.html",
+          "https://www.city.motomiya.lg.jp/site/kanko/tokusan-ukokkei.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 18,
+      "place": "二本松",
+      "old_name": "二本松",
+      "kind": "通過点",
+      "km": 287.9,
+      "date": "1800-06-17",
+      "diary": false,
+      "specialty": {
+        "title": "二本松の和菓子・玉羊羹",
+        "era": "江戸時代から現在",
+        "sub": "城への献上から栄えた「菓子のまち」の伝統銘菓",
+        "body": "城下町・二本松には江戸時代に城へ献上するために栄えた老舗の菓子屋が今も残り、「菓子のまち」として知られています。嘉永6年(1853)創業の玉家玉振堂などが作る丸い「玉羊羹」は、爪楊枝でさして一口で味わう二本松を代表する名物です。",
+        "sources": [
+          "https://nihonmatsu-bussan.jp/",
+          "http://fks-ab.co.jp/ippinmeguri/nihonmatsu/",
+          "https://gtamaya.com/",
+          "https://gtamaya.com/product/"
+        ],
+        "checked": "直した"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 19,
+      "place": "福島",
+      "old_name": "福島",
+      "kind": "通過点",
+      "km": 312.8,
+      "date": "1800-06-17",
+      "diary": false,
+      "specialty": {
+        "title": "いかにんじん",
+        "era": "江戸時代以前から現在",
+        "sub": "スルメとニンジンの醤油漬け、福島の100年フード",
+        "body": "細切りにしたニンジンとスルメを醤油ベースの調味液で漬け込む、福島市をはじめ県北地方に伝わる郷土料理です。江戸時代以前から続く食文化として文化庁の「100年フード(伝統部門)」に認定されており、今も家庭の味として親しまれています。",
+        "sources": [
+          "https://www.f-kankou.jp/pickup/12716"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 20,
+      "place": "桑折",
+      "old_name": "桑折",
+      "kind": "通過点",
+      "km": 328.0,
+      "date": "1800-06-18",
+      "diary": false,
+      "specialty": {
+        "title": "桑折町の献上桃",
+        "era": "現在（明治中期以降〜）",
+        "sub": "水はけのよい砂地が育む「献上桃の郷」の果実",
+        "body": "桑折町では明治24年(1891)頃から導入品種による桃の栽培が始まり、のちに養蚕業からの転換が進みました。阿武隈川沿いの自然堤防や河跡の水はけのよい砂地が桃づくりに適していたことから一大産地へと成長し、現在は「献上桃の郷」として名高い名産です。",
+        "sources": [
+          "https://www.town.koori.fukushima.jp/site/kooripeach/1077.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 21,
+      "place": "越河",
+      "old_name": "越河",
+      "kind": "通過点",
+      "km": 341.8,
+      "date": "1800-06-18",
+      "diary": false,
+      "specialty": {
+        "title": "弥治郎系伝統こけし",
+        "era": "現在",
+        "sub": "仙台藩南端の難所を越えた先、白石の木地工芸",
+        "body": "越河から斎川にかけてはかつて奥州街道の険しい難所で、仙台藩の境目足軽が往来を改める玄関口でした。この越河を擁する白石市では木地産業が盛んで、弥治郎系伝統こけしが地域の伝統工芸品として受け継がれ、毎年5月には全日本こけしコンクールも開かれています。",
+        "sources": [
+          "http://shiroishi-navi.jp/about/",
+          "https://www.toyoma-date.jp/zuihitsu/txt36.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 22,
+      "place": "白石",
+      "old_name": "白石",
+      "kind": "通過点",
+      "km": 356.0,
+      "date": "1800-06-18",
+      "diary": false,
+      "specialty": {
+        "title": "白石温麺（うーめん）",
+        "era": "江戸時代から現在",
+        "sub": "油を使わず作る親孝行から生まれた伝統麺",
+        "body": "約400年前の江戸時代、白石城下の鈴木味右ェ門が胃を病んだ父のため、旅の僧から教わった油を一切使わない麺の製法で作ったのが始まりと伝わります。その親孝行を称えた時の殿様が「温麺」と名付け、胃に優しい特産品として今も親しまれています。",
+        "sources": [
+          "http://www.shiroishi-umen.com/rekishi.html",
+          "http://shiroishi-navi.jp/about/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 23,
+      "place": "大河原",
+      "old_name": "大河原宿",
+      "kind": "宿泊地",
+      "km": 373.7,
+      "date": "1800-06-18",
+      "diary": true,
+      "specialty": {
+        "title": "大河原の梅",
+        "era": "平安時代から現在",
+        "sub": "「梅が枝荘」と詠まれた歴史ある梅の里の特産",
+        "body": "大河原町は平安時代より「梅が枝荘」と歌に詠われた、歴史ある梅の里として知られています。現在も町の振興作物として奨励されており、梅農家や菓子店、地元の高校生が協力して梅を使った地域ブランド品づくりにも取り組んでいます。",
+        "sources": [
+          "https://www.town.ogawara.miyagi.jp/2842.htm"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 24,
+      "place": "槻木",
+      "old_name": "槻木",
+      "kind": "通過点",
+      "km": 385.8,
+      "date": "1800-06-19",
+      "diary": false,
+      "specialty": {
+        "title": "雨乞の柚子",
+        "era": "現在",
+        "sub": "国内自生北限で無農薬栽培される希少な在来種",
+        "body": "槻木のある柴田町の雨乞地区は、国内で栽培される自生の柚子としては北限に位置します。東北のなかでも温暖で霜の降りない山の南斜面で無農薬栽培されており、果実表面の凹凸が大きく香りと味がよい希少な在来種として、ゆず砂糖や佃煮などに加工されています。",
+        "sources": [
+          "https://amagoyuzu.com/",
+          "https://www.town.shibata.miyagi.jp/index.cfm/88,27724,202,419,html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 25,
+      "place": "長町",
+      "old_name": "長町",
+      "kind": "通過点",
+      "km": 410.0,
+      "date": "1800-06-19",
+      "diary": false,
+      "specialty": {
+        "title": "蛸屋製菓の「全勝餅」",
+        "era": "江戸時代から現在",
+        "sub": "元禄11年創業・旧長町宿の老舗が守る縁起菓子",
+        "body": "旧奥州街道の面影を残す長町の商店街には、元禄11年(1698)創業の老舗和菓子店「蛸屋製菓」があります。白みそあん入りの紅とこしあん入りの白がある「全勝餅」は、お祝い事に欠かせない縁起菓子として今も親しまれ、包装紙は版画家・棟方志功が手掛けたことでも知られます。",
+        "sources": [
+          "https://townguide.10kai.co.jp/shopping/wa-sweets/sendai-taihaku-takoyaseika-w859-20260207/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 26,
+      "place": "七北田",
+      "old_name": "七北田",
+      "kind": "通過点",
+      "km": 423.8,
+      "date": "1800-06-20",
+      "diary": false,
+      "specialty": {
+        "title": "仙台産枝豆とずんだ餅",
+        "era": "江戸時代から現在",
+        "sub": "仙台平野に根付く枝豆の食文化",
+        "body": "七北田宿は元和9年(1623)に伊達政宗の命で開かれ、市も立って賑わった奥州街道の宿場町です。仙台平野では古くから枝豆の栽培が盛んで、仙台藩ではお盆の郷土料理として「ずんだ餅」が楽しまれており、現在も採りたての仙台産枝豆が名物として親しまれています。",
+        "sources": [
+          "https://www.city.sendai.jp/izumi-katsudo/izumiku/shokai/profile/shisekimeguri/mesho/nanakitasyuku.html",
+          "https://www.sentabi.jp/delicious"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 27,
+      "place": "吉岡(大和)",
+      "old_name": "吉岡(大和)",
+      "kind": "通過点",
+      "km": 439.0,
+      "date": "1800-06-20",
+      "diary": false,
+      "specialty": {
+        "title": "島田飴",
+        "era": "江戸時代から現在",
+        "sub": "良縁の言い伝えを今に伝える高島田の飴細工",
+        "body": "大和町吉岡の吉岡八幡神社で毎年12月14日に開かれる「島田飴まつり」の縁起物です。美しい花嫁に恋煩いした神主を救うため村人が高島田の髪形を模した飴を作ったという由来があり、伝統の製法で作られる飴細工は良縁を願う名物として親しまれています。",
+        "sources": [
+          "https://www.town.taiwa.miyagi.jp/soshiki/shokokanko/shokokanko/496.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 28,
+      "place": "古川",
+      "old_name": "古河宿",
+      "kind": "宿泊地",
+      "km": 460.4,
+      "date": "1800-06-20",
+      "diary": true,
+      "specialty": {
+        "title": "ササニシキ・ひとめぼれ（大崎耕土の米）",
+        "era": "現在",
+        "sub": "世界農業遺産に認定された肥沃な平野の米どころ",
+        "body": "大崎市古川は、日本を代表するブランド米「ササニシキ」や「ひとめぼれ」、地域ブランド米「ささ結」の誕生の地です。奥羽山脈から流れ込む江合川と鳴瀬川が育てた肥沃な平野「大崎耕土」は、2017年に国連食糧農業機関(FAO)の世界農業遺産に認定されています。",
+        "sources": [
+          "https://www.jafurukawa.or.jp/products.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "日記に「古河宿」と記された古川の夜",
+        "sub": "寛政12年閏4月28日、天体観測を行い宿泊",
+        "body": "寛政12年(1800)閏4月28日、仙台城下を発った測量隊は古川宿に宿泊し、夜には天体観測を行いました。ところが測量日記には8日前に泊まった下総の地名と同じ「古河宿」と記されており、古川宿の書き誤りとして知られています。このあたりの測量はのちに仙台の大図(52号)にまとめられました。",
+        "sources": [
+          "https://web.archive.org/web/20250422134138/https://www.inopedia.tokyo/database/searchName/entry.php?id=10",
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+        ],
+        "checked": "合っている"
+      }
+    },
+    {
+      "index": 29,
+      "place": "高清水",
+      "old_name": "高清水",
+      "kind": "通過点",
+      "km": 472.4,
+      "date": "1800-06-21",
+      "diary": false,
+      "specialty": {
+        "title": "桂葉清水（日本名水百選）",
+        "era": "現在",
+        "sub": "「かつらっぱ」と親しまれる高清水七清水の代表",
+        "body": "地元で「かつらっぱ」の愛称で親しまれている桂葉清水(かつらはしみず)は、高清水七清水を代表する湧水です。豊かな水量と良質な水質から昭和60年(1985)に環境庁の「日本名水百選」に選ばれ、平成4年(1992)には周辺が公園として整備されました。",
+        "sources": [
+          "https://www.kuriharacity.jp/map/230/20180802142100.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 30,
+      "place": "築館",
+      "old_name": "築館",
+      "kind": "通過点",
+      "km": 483.2,
+      "date": "1800-06-21",
+      "diary": false,
+      "specialty": {
+        "title": "つきだて薬師まつりと栗原の地酒",
+        "era": "現在（平安時代の故事に由来）",
+        "sub": "平泉藤原氏の故事を再現する秋祭りと地元の銘酒",
+        "body": "毎年11月3日に築館地区で行われる「薬師まつり」は、平泉藤原氏の北の方が杉薬師如来へ病気平癒のお礼参りに訪れた故事を再現し、御所車や行列が町内を練り歩く伝統の祭りです。地区には4代続く老舗の地酒屋もあり、栗原の銘酒とともに地域の文化が守られています。",
+        "sources": [
+          "https://visit-kurihara.travel/events/30"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    }
+  ]
+}
