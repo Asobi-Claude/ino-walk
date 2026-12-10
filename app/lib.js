@@ -1,0 +1,155 @@
+// 計算だけの関数(画面・保存・通信に触らない)。test/lib.test.mjs で確かめる。
+
+// ---- 日付(端末の時刻での "YYYY-MM-DD") ----
+export const dayKey = (d = new Date()) =>
+  `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+export const parseDay = key => { const [y, m, d] = key.split('-').map(Number); return new Date(y, m - 1, d); };
+export const addDays = (key, n) => { const d = parseDay(key); d.setDate(d.getDate() + n); return dayKey(d); };
+export const daysBetween = (a, b) => Math.round((parseDay(b) - parseDay(a)) / 86400000); // 夏時間でも日数になる
+export function dayRange(from, to) { const out = []; for (let k = from; k <= to; k = addDays(k, 1)) out.push(k); return out; }
+export const weekStart = key => addDays(key, -((parseDay(key).getDay() + 6) % 7)); // 月曜はじまり
+
+// ---- 距離 ----
+export function haversineKm([lon1, lat1], [lon2, lat2]) {
+  const r = Math.PI / 180, dLat = (lat2 - lat1) * r, dLon = (lon2 - lon1) * r;
+  const a = Math.sin(dLat / 2) ** 2 + Math.cos(lat1 * r) * Math.cos(lat2 * r) * Math.sin(dLon / 2) ** 2;
+  return 2 * 6371.0088 * Math.asin(Math.sqrt(a));
+}
+
+// GeoJSON(LineString 1本 + 地点の Point)から、道の累積距離と各地点の「道の上の位置(km)」を作る
+export function buildRoute(geojson) {
+  const line = geojson.features.find(f => f.geometry.type === 'LineString').geometry.coordinates;
+  const cum = [0];
+  for (let i = 1; i < line.length; i++) cum.push(cum[i - 1] + haversineKm(line[i - 1], line[i]));
+  const places = geojson.features.filter(f => f.geometry.type === 'Point')
+    .map(f => ({ ...f.properties, coord: f.geometry.coordinates, at: project(line, cum, f.geometry.coordinates) }))
+    .sort((a, b) => a.at - b.at);
+  return { line, cum, total: cum[cum.length - 1], places };
+}
+
+// 点にいちばん近い道の上の位置(km)。短い区間なので緯度で縮めた平面で近似する
+function project(line, cum, [lon, lat]) {
+  const k = Math.cos(lat * Math.PI / 180);
+  let best = Infinity, at = 0;
+  for (let i = 1; i < line.length; i++) {
+    const [ax, ay] = [line[i - 1][0] * k, line[i - 1][1]], [bx, by] = [line[i][0] * k, line[i][1]];
+    const dx = bx - ax, dy = by - ay, len2 = dx * dx + dy * dy;
+    const t = len2 ? Math.max(0, Math.min(1, ((lon * k - ax) * dx + (lat - ay) * dy) / len2)) : 0;
+    const d = (lon * k - ax - t * dx) ** 2 + (lat - ay - t * dy) ** 2;
+    if (d < best) { best = d; at = cum[i - 1] + t * (cum[i] - cum[i - 1]); }
+  }
+  return at;
+}
+
+// 道の上 km の位置の緯度経度
+export function pointAt(route, km) {
+  const { line, cum } = route;
+  if (km <= 0) return line[0];
+  for (let i = 1; i < line.length; i++) {
+    if (km <= cum[i]) {
+      const t = (km - cum[i - 1]) / (cum[i] - cum[i - 1] || 1);
+      return [line[i - 1][0] + t * (line[i][0] - line[i - 1][0]), line[i - 1][1] + t * (line[i][1] - line[i - 1][1])];
+    }
+  }
+  return line[line.length - 1];
+}
+
+// 歩いた所までの線(地図に描く用)
+export function lineUpTo(route, km) {
+  const pts = route.line.filter((_, i) => route.cum[i] < km);
+  return [...pts, pointAt(route, km)];
+}
+
+// ---- 倍速 ----
+// speedLog: [{from: "YYYY-MM-DD", mult}] の古い順。その日の倍率は from <= 日 の最後の記録
+export function multFor(date, speedLog = []) {
+  let m = 1;
+  for (const e of speedLog) if (e.from <= date) m = e.mult;
+  return m;
+}
+// 今日から倍率を変える。同じ日に何度変えても記録は1つ
+export function setSpeed(speedLog = [], today, mult) {
+  const log = speedLog.filter(e => e.from < today);
+  if (multFor(today, log) !== mult) log.push({ from: today, mult });
+  return log;
+}
+
+// ---- 歩数 → 距離 ----
+export const stepsToKm = (steps, strideCm, mult = 1) => steps * strideCm / 100000 * mult;
+export function dayKm(state, date) {
+  const d = state.days[date];
+  return d ? stepsToKm(d.steps, state.settings.strideCm, multFor(date, state.settings.speedLog)) : 0;
+}
+// 旅の始まりから date の日の終わりまで(date を含む)の距離
+export function kmThrough(state, date) {
+  let km = 0;
+  for (const k of Object.keys(state.days)) if (k >= state.settings.startDate && k <= date) km += dayKm(state, k);
+  return km;
+}
+
+// ---- まだ取り込んでいない日 ----
+// その日が終わってから SETTLE_H 時間たって取った値を「確定」とみなす(時計の同期が遅れて夜中の分があとで足されるため)
+export const SETTLE_H = 12;
+export function isSettled(date, day) {
+  if (!day || !day.fetchedAt) return false;
+  return day.fetchedAt >= parseDay(addDays(date, 1)).getTime() + SETTLE_H * 3600000;
+}
+export function missingDays(startDate, today, days) {
+  return dayRange(startDate, today).filter(k => !isSettled(k, days[k]));
+}
+// 取り込む日を、続いている日ごとに・最大 maxDays 日ずつの範囲 {start, end(含まない)} にまとめる
+export function fetchRanges(keys, maxDays = 90) {
+  const out = [];
+  for (const k of [...keys].sort()) {
+    const last = out[out.length - 1];
+    if (last && last.end === k && daysBetween(last.start, k) < maxDays) last.end = addDays(k, 1);
+    else out.push({ start: k, end: addDays(k, 1) });
+  }
+  return out;
+}
+
+// ---- 期間のまとめ ----
+export function periodSummary(state, route, from, to) {
+  const before = kmThrough(state, addDays(from, -1)), after = kmThrough(state, to);
+  const a = Math.min(before, route.total), b = Math.min(after, route.total);
+  const keys = dayRange(from, to);
+  return {
+    from, to,
+    km: after - before,
+    steps: keys.reduce((s, k) => s + (state.days[k]?.steps || 0), 0),
+    passed: route.places.filter(p => p.at > a && p.at <= b),
+    speedDays: keys.filter(k => state.days[k] && multFor(k, state.settings.speedLog) > 1)
+      .map(k => ({ date: k, mult: multFor(k, state.settings.speedLog) })),
+  };
+}
+
+// 今いる所: 最後に通った地点と、次の宿泊地(宿泊地・終点)
+export function whereAmI(route, km) {
+  const pos = Math.min(km, route.total);
+  const passed = route.places.filter(p => p.at <= pos);
+  const next = route.places.find(p => p.at > pos && (p.kind === '宿泊地' || p.kind === '終点'));
+  return { pos, done: km >= route.total, last: passed[passed.length - 1] || null, next, toNext: next ? next.at - pos : 0 };
+}
+
+// ---- 書き出し・読み込み ----
+export const SOURCES = ['all-sources', 'google-wearables', 'google-sources'];
+export const DEFAULT_SETTINGS = { strideCm: 70, startDate: null, speedLog: [], sourceFamily: 'all-sources' };
+export function exportJson(state) {
+  return JSON.stringify({ app: 'ino-walk', version: 1, exportedAt: new Date().toISOString(), ...state }, null, 1);
+}
+// 形を確かめてから state にする。おかしければ例外(今の記録は消さない)
+export function importJson(text) {
+  const o = JSON.parse(text);
+  if (o.app !== 'ino-walk' || o.version !== 1) throw new Error('伊能歩記の書き出しファイルではありません');
+  const s = o.settings || {};
+  if (!(s.strideCm > 0 && s.strideCm < 300)) throw new Error('歩幅の値がおかしい');
+  if (!/^\d{4}-\d\d-\d\d$/.test(s.startDate)) throw new Error('旅の始まりの日がおかしい');
+  if (!Array.isArray(s.speedLog) || !s.speedLog.every(e => /^\d{4}-\d\d-\d\d$/.test(e.from) && e.mult > 0)) throw new Error('倍速の記録がおかしい');
+  if (s.sourceFamily !== undefined && !SOURCES.includes(s.sourceFamily)) throw new Error('歩数の出どころの値がおかしい');
+  const days = {};
+  for (const [k, d] of Object.entries(o.days || {})) {
+    if (!/^\d{4}-\d\d-\d\d$/.test(k) || !Number.isFinite(d.steps) || d.steps < 0) throw new Error(`${k} の歩数がおかしい`);
+    days[k] = { steps: d.steps, fetchedAt: Number(d.fetchedAt) || 0, src: String(d.src || '') };
+  }
+  return { settings: { strideCm: s.strideCm, startDate: s.startDate, speedLog: s.speedLog.map(e => ({ from: e.from, mult: e.mult })), sourceFamily: s.sourceFamily || 'all-sources' }, days };
+}

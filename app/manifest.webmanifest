@@ -1,0 +1,10 @@
+{
+ "name": "伊能歩記",
+ "short_name": "伊能歩記",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f1ece3",
+ "theme_color": "#c8402a",
+ "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

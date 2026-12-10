@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#c8402a">
+<title>伊能歩記</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500&family=Yuji+Syuku&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <section class="hero" aria-label="今いる所">
+    <p class="steps"><span id="todaySteps">—</span> 歩 <small id="todayNote">今日</small></p>
+    <h1 class="place" id="placeName">…</h1>
+    <p class="strip" id="chapterTitle"></p>
+    <div class="sync">
+      <button type="button" id="importBtn" class="btn">歩数を取り込む</button>
+      <p id="syncMsg" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="map-panel" aria-label="地図">
+    <div class="tabs" role="group" aria-label="図の切り替え">
+      <button type="button" class="chip" data-map="small">小図</button>
+      <button type="button" class="chip" data-map="mid">中図</button>
+      <button type="button" class="chip" data-map="large" aria-pressed="true">大図</button>
+    </div>
+    <div class="map" id="map"><img id="mapImg" alt=""><svg id="mapSvg" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+    <p class="credit">地図: 国土地理院の標高タイル・ベクトルタイルを加工して作成(絵は試作の仮置き)</p>
+  </section>
+
+  <section class="panel" aria-label="倍速モード">
+    <div class="head"><h2>倍速モード</h2><span class="meta" id="speedNote"></span></div>
+    <div class="seg" id="speedBtns" role="group" aria-label="倍率">
+      <button type="button" data-mult="1">等倍 1×</button>
+      <button type="button" data-mult="2">倍速 2×</button>
+      <button type="button" data-mult="5">快速 5×</button>
+    </div>
+  </section>
+
+  <section class="panel" aria-label="今週の進み">
+    <div class="head"><h2>今週の進み</h2><span class="meta" id="weekTotal"></span></div>
+    <div class="bars" id="weekBars"></div>
+  </section>
+
+  <section class="panel" aria-label="章の進み具合">
+    <div class="head"><h2 id="chapterName"></h2><span class="meta" id="chapterPct"></span></div>
+    <div class="track" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="chapterBar"><div class="fill" id="chapterFill"></div></div>
+    <div class="caption"><span id="chapterDone"></span><span id="chapterTotal"></span></div>
+  </section>
+
+  <section class="panel" aria-label="次の宿場">
+    <div class="head"><h2>次の宿場 <span id="nextName" class="next-name"></span></h2><span class="dist" id="nextDist"></span></div>
+    <p class="meta" id="nextSub"></p>
+  </section>
+
+  <section class="stories" id="stories" aria-label="名産とエピソード"></section>
+
+  <section class="panel" aria-label="期間の進み">
+    <div class="head"><h2>期間の進み</h2></div>
+    <div class="seg" id="periodBtns" role="group" aria-label="期間">
+      <button type="button" data-period="week" aria-pressed="true">今週</button>
+      <button type="button" data-period="month">今月</button>
+      <button type="button" data-period="custom">期間指定</button>
+    </div>
+    <div class="custom" id="customRange" hidden>
+      <label>から <input type="date" id="pFrom"></label>
+      <label>まで <input type="date" id="pTo"></label>
+    </div>
+    <div id="periodOut" class="period"></div>
+  </section>
+
+  <details class="panel settings">
+    <summary><h2>設定と記録</h2></summary>
+    <label class="row">歩幅 <span><input type="number" id="stride" min="30" max="150" step="1" inputmode="numeric"> cm</span></label>
+    <label class="row">旅の始まりの日 <input type="date" id="startDate"></label>
+    <label class="row">歩数の出どころ
+      <select id="source">
+        <option value="all-sources">すべて(既定)</option>
+        <option value="google-wearables">時計だけ(スマホの推定を除く)</option>
+        <option value="google-sources">Google と Fitbit のアプリ・機器</option>
+      </select>
+    </label>
+    <div class="btns">
+      <button type="button" class="btn ghost" id="compareBtn">出どころを比べる(直近14日)</button>
+      <button type="button" class="btn ghost" id="refetchBtn">全部の日を取り込み直す</button>
+    </div>
+    <div id="compareOut"></div>
+    <div class="btns">
+      <button type="button" class="btn ghost" id="exportBtn">書き出す(JSON)</button>
+      <label class="btn ghost">読み込む<input type="file" id="importFile" accept="application/json,.json" hidden></label>
+    </div>
+    <p class="meta">記録はこの端末の中だけにあります。歩数は Google からこの端末へ取り込むだけで、ほかへは送りません。</p>
+  </details>
+
+  <details class="panel dev" id="devPanel" hidden open>
+    <summary><h2>開発用</h2></summary>
+    <p class="meta">仮の歩数で動きを確かめます(?dev=1 のときだけ出ます)。</p>
+    <div class="btns">
+      <button type="button" class="btn ghost" id="devFill">取り込んでいない日に仮の歩数を入れる</button>
+      <button type="button" class="btn ghost" id="devBack">旅の始まりを10日前にする</button>
+      <button type="button" class="btn ghost" id="devClear">記録をすべて消す</button>
+    </div>
+  </details>
+</main>
+
+<dialog id="storyDlg">
+  <form method="dialog"><button class="close" aria-label="閉じる">×</button></form>
+  <p class="tag" id="dlgTag"></p>
+  <h2 id="dlgTitle"></h2>
+  <p id="dlgBody"></p>
+  <p class="meta" id="dlgSrc"></p>
+</dialog>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
