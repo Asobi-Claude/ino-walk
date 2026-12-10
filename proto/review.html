@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>絵地図の確認</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yuji+Syuku&family=Yuji+Boku&family=Yuji+Mai&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#2b2118; --shu:#c8402a; --shu-dark:#8f2a1a; --bg:#f6efe0; --line:#b9a77f; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#1e1a15; --ink:#efe3c6; --line:#6b5d44; } }
+  :root[data-theme="dark"] { --bg:#1e1a15; --ink:#efe3c6; --line:#6b5d44; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:system-ui, sans-serif; }
+  header { padding:12px 16px; display:flex; flex-wrap:wrap; gap:8px 12px; align-items:center; }
+  h1 { font-size:18px; margin:0 8px 0 0; font-family:"Yuji Syuku", serif; }
+  .tabs { display:flex; gap:4px; }
+  .tabs button { font:inherit; font-size:15px; padding:6px 14px; border:1px solid var(--line); background:transparent; color:inherit; border-radius:6px; cursor:pointer; }
+  .tabs button[aria-pressed="true"] { background:var(--shu); border-color:var(--shu-dark); color:#fff8ea; }
+  fieldset { border:1px solid var(--line); border-radius:6px; padding:4px 8px; display:flex; flex-wrap:wrap; gap:4px 10px; margin:0; }
+  legend { font-size:12px; padding:0 4px; }
+  label { font-size:14px; white-space:nowrap; }
+  #map { position:relative; margin:0 16px; border:1px solid var(--line); overflow:hidden; }
+  #map img, #map canvas { display:block; width:100%; height:auto; }
+  #map canvas, #map svg { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+  .tag { position:absolute; transform:translate(-50%, -100%); margin-top:-8px; line-height:1; white-space:nowrap;
+         font-size:clamp(11px, 1.9vw, 24px); writing-mode:vertical-rl; letter-spacing:.05em;
+         background:var(--shu); color:#fff8ea; padding:.3em .3em; border:2px solid var(--shu-dark); border-radius:2px; box-shadow:1px 2px 0 rgba(0,0,0,.25); }
+  .tag.west { transform:translate(calc(-100% - 10px), -50%); margin-top:0; }
+  .tag.east { transform:translate(10px, -50%); margin-top:0; }
+  #stats { margin:8px 16px 0; font-size:13px; line-height:1.6; }
+  footer { margin:8px 16px 24px; font-size:12px; line-height:1.6; opacity:.85; }
+</style>
+</head>
+<body>
+<header>
+  <h1>伊能歩記 絵地図の確認</h1>
+  <div class="tabs" role="group" aria-label="図の切り替え">
+    <button data-map="small">小図</button>
+    <button data-map="mid">中図</button>
+    <button data-map="large" aria-pressed="true">大図</button>
+  </div>
+  <fieldset><legend>筆字</legend>
+    <label><input type="radio" name="font" value="Yuji Syuku" checked> Yuji Syuku</label>
+    <label><input type="radio" name="font" value="Yuji Boku"> Yuji Boku</label>
+    <label><input type="radio" name="font" value="Yuji Mai"> Yuji Mai</label>
+  </fieldset>
+  <fieldset><legend>重ねる</legend>
+    <label><input type="checkbox" id="route" checked> 道と札</label>
+    <label><input type="checkbox" id="coast"> 本当の海岸線(赤)</label>
+  </fieldset>
+</header>
+<div id="map">
+  <img id="img" alt="">
+  <canvas id="coastCanvas" style="display:none"></canvas>
+  <svg id="svg" preserveAspectRatio="none"></svg>
+</div>
+<div id="stats"></div>
+<footer>
+  道は伊能忠敬 第1次測量(1800年)の箱館〜松前のだいたいの道です。札は宿泊地と終点(松前)。通過点と線のつなぎ方は推定です。
+  道と札は緯度経度から計算して重ねています(basemaps/*.json の範囲、Web メルカトル)。
+  赤い線は国土地理院の標高タイルから作った本当の海岸線。地図: 国土地理院の標高タイル・ベクトルタイルを加工して作成。フォント: Yuji Syuku / Boku / Mai(SIL OFL)。
+</footer>
+<script>
+// 図ごとに出す札。小図では道南が小さすぎるので箱館だけ。dir: 点の左(west)・右(east)に出す
+const TAGS = {
+  small: { '箱館': 'east' },
+  mid:   { '箱館': '', '木古内': '', '福島': 'east', '吉岡': 'west', '松前': 'west' },
+  large: { '箱館': '', '木古内': '', '福島': '', '吉岡': 'west', '松前': '' },
+};
+const merc = lat => Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360));
+const $ = id => document.getElementById(id);
+let route, offsets, cur;
+
+function toPx(meta, lon, lat) {
+  const b = meta.bounds;
+  return [(lon - b.west) / (b.east - b.west) * meta.width,
+          (merc(b.north) - merc(lat)) / (merc(b.north) - merc(b.south)) * meta.height];
+}
+
+// 陸マスクの白黒の境目を赤く塗った透明な画像を作る
+function drawCoast(meta, name) {
+  const mask = new Image();
+  mask.onload = () => {
+    const c = $('coastCanvas'), W = meta.width, H = meta.height;
+    c.width = W; c.height = H;
+    const ctx = c.getContext('2d');
+    ctx.drawImage(mask, 0, 0);
+    const src = ctx.getImageData(0, 0, W, H).data, out = ctx.createImageData(W, H), d = out.data;
+    const land = i => src[i * 4] > 127;
+    for (let y = 1; y < H - 1; y++) for (let x = 1; x < W - 1; x++) {
+      const i = y * W + x, l = land(i);
+      if (l !== land(i - 1) || l !== land(i + 1) || l !== land(i - W) || l !== land(i + W)) {
+        d[i * 4] = 230; d[i * 4 + 3] = 170;
+      }
+    }
+    if (cur === name) ctx.putImageData(out, 0, 0);
+  };
+  mask.src = `basemaps/${meta.landmask}`;
+}
+
+async function show(name) {
+  cur = name;
+  document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.map === name));
+  const meta = await (await fetch(`basemaps/${name}.json`)).json();
+  if (cur !== name) return;
+  $('img').src = `painted/${name}.png`;
+  $('img').alt = `${meta.title}の絵地図`;
+  $('svg').setAttribute('viewBox', `0 0 ${meta.width} ${meta.height}`);
+  drawCoast(meta, name);
+
+  const pts = route.features.filter(f => f.geometry.type === 'Point');
+  const line = route.features.find(f => f.geometry.type === 'LineString').geometry.coordinates
+    .map(([lon, lat]) => toPx(meta, lon, lat).map(v => v.toFixed(1)).join(',')).join(' ');
+  const s = meta.width / 2048;  // 線の太さを画像の大きさにそろえる
+  $('svg').innerHTML =
+    `<polyline points="${line}" fill="none" stroke="#fbf4e2" stroke-width="${10 * s}" stroke-linejoin="round" opacity=".8"/>` +
+    `<polyline points="${line}" fill="none" stroke="#c8402a" stroke-width="${5 * s}" stroke-dasharray="${14 * s} ${9 * s}" stroke-linejoin="round"/>` +
+    pts.filter(f => f.properties.name in TAGS[name]).map(f => {
+      const [x, y] = toPx(meta, ...f.geometry.coordinates);
+      return `<circle cx="${x}" cy="${y}" r="${(name === 'small' ? 7 : 11) * s}" fill="#c8402a" stroke="#2b2118" stroke-width="${3 * s}"/>`;
+    }).join('');
+
+  document.querySelectorAll('.tag').forEach(e => e.remove());
+  for (const f of pts) {
+    if (!(f.properties.name in TAGS[name])) continue;
+    const [x, y] = toPx(meta, ...f.geometry.coordinates);
+    const el = document.createElement('div');
+    el.className = `tag ${TAGS[name][f.properties.name]}`;
+    el.textContent = f.properties.name;
+    el.style.left = `${x / meta.width * 100}%`;
+    el.style.top = `${y / meta.height * 100}%`;
+    $('map').appendChild(el);
+  }
+
+  const r = offsets[name], c = r && r.color && r.color.coast_to_painted_border;
+  $('stats').textContent = c
+    ? `ずれの検査(${meta.title}): 海岸線と絵の陸海の境目の距離 中央値 ${c.median.km}km(${c.median.px}px)、90% ${c.p90.km}km(${c.p90.px}px)。陸海の取り違え ${r.color.mismatch_percent}%。`
+    : '';
+  apply();
+}
+
+function apply() {
+  const font = document.querySelector('input[name=font]:checked').value;
+  const on = $('route').checked;
+  document.querySelectorAll('.tag').forEach(e => { e.style.fontFamily = `"${font}", serif`; e.hidden = !on; });
+  $('svg').style.display = on ? '' : 'none';
+  $('coastCanvas').style.display = $('coast').checked ? '' : 'none';
+}
+
+document.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', () => show(b.dataset.map)));
+document.querySelectorAll('input').forEach(i => i.addEventListener('change', apply));
+(async () => {
+  [route, offsets] = await Promise.all([
+    fetch('route/ino1800_hakodate_matsumae.geojson').then(r => r.json()),
+    fetch('painted/offset_results.json').then(r => r.json()),
+  ]);
+  const q = new URLSearchParams(location.search);  // ?map=mid&coast=1 で開ける
+  $('coast').checked = q.has('coast');
+  show(q.get('map') || 'large');
+})();
+</script>
+</body>
+</html>
