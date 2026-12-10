@@ -1,0 +1,411 @@
+{
+ "type": "FeatureCollection",
+ "name": "ino1800_hakodate_matsumae",
+ "sources": {
+  "測量日記": "伊能忠敬『測量日記』(寛政12年、著作権切れ)。宿泊地と日付はこれを元にした公開資料から取った。原本の該当箇所は未確認",
+  "ルート図": "測量回次別ルート図(第一次測量) https://ss357894.stars.ne.jp/images/inoh-route.pdf : 吉岡上陸、同じ道を引き返して松前城下まで測線をのばした",
+  "宿泊表": "伊能忠敬研究会 inopedia 第1次測量の宿泊地(検索結果の抜粋で確認。ページは2026-12-11に開けなかった) https://www.inopedia.tokyo/",
+  "新聞": "函館新聞デジタル「伊能忠敬の蝦夷地測量開始地点福島町で町おこし」 https://digital.hakoshin.jp/news/travel/15628 : 吉岡峠(白神山道)、松前弁天を最後に蝦夷地測量を終えた",
+  "座標": "国土地理院 住所検索API(今の地名の代表点)。昔の村の正確な位置ではない"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      140.704285,
+      41.777077
+     ],
+     [
+      140.73378,
+      41.795479
+     ],
+     [
+      140.707596,
+      41.812401
+     ],
+     [
+      140.654999,
+      41.82373
+     ],
+     [
+      140.622513,
+      41.806084
+     ],
+     [
+      140.596863,
+      41.758026
+     ],
+     [
+      140.544342,
+      41.768215
+     ],
+     [
+      140.52829,
+      41.728985
+     ],
+     [
+      140.506104,
+      41.701378
+     ],
+     [
+      140.462906,
+      41.711185
+     ],
+     [
+      140.43605,
+      41.676731
+     ],
+     [
+      140.41832,
+      41.571499
+     ],
+     [
+      140.245895,
+      41.482704
+     ],
+     [
+      140.222656,
+      41.447079
+     ],
+     [
+      140.188004,
+      41.41235
+     ],
+     [
+      140.111603,
+      41.431828
+     ]
+    ]
+   },
+   "properties": {
+    "name": "第1次測量 箱館〜松前 だいたいの道",
+    "kind": "route",
+    "certainty": "推定(点を直線でつないだだけ。実際の道筋ではない)",
+    "direction": "往路は吉岡→箱館(1800-07-10〜13)。帰路は箱館→吉岡→松前(日付は未確認、1800年秋)。この線は箱館→松前の順"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.704285,
+     41.777077
+    ]
+   },
+   "properties": {
+    "name": "箱館",
+    "old_name": "箱館",
+    "kind": "宿泊地",
+    "certainty": "日記に宿泊の記録",
+    "outbound_stay_date": "1800-07-13",
+    "outbound_stay_wareki": "寛政12年5月22日",
+    "note": "往路の宿は伊藤茂左衛門忰幸治郎。座標は今の函館市弁天町",
+    "order": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.73378,
+     41.795479
+    ]
+   },
+   "properties": {
+    "name": "亀田",
+    "old_name": "亀田",
+    "kind": "通過点",
+    "certainty": "推定",
+    "outbound_stay_date": null,
+    "outbound_stay_wareki": null,
+    "note": "箱館から有川へ出る道筋として推定。今の函館市亀田町",
+    "order": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.707596,
+     41.812401
+    ]
+   },
+   "properties": {
+    "name": "七重浜",
+    "old_name": "七重浜",
+    "kind": "通過点",
+    "certainty": "推定",
+    "outbound_stay_date": null,
+    "outbound_stay_wareki": null,
+    "note": "函館湾ぞいの浜。今の北斗市七重浜",
+    "order": 2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.654999,
+     41.82373
+    ]
+   },
+   "properties": {
+    "name": "有川",
+    "old_name": "有川",
+    "kind": "通過点",
+    "certainty": "推定",
+    "outbound_stay_date": null,
+    "outbound_stay_wareki": null,
+    "note": "今の北斗市中央あたりを有川村とみなした(推定)",
+    "order": 3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.622513,
+     41.806084
+    ]
+   },
+   "properties": {
+    "name": "富川",
+    "old_name": "富川",
+    "kind": "通過点",
+    "certainty": "推定",
+    "outbound_stay_date": null,
+    "outbound_stay_wareki": null,
+    "note": "今の北斗市富川",
+    "order": 4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.596863,
+     41.758026
+    ]
+   },
+   "properties": {
+    "name": "茂辺地",
+    "old_name": "茂辺地",
+    "kind": "通過点",
+    "certainty": "推定",
+    "outbound_stay_date": null,
+    "outbound_stay_wareki": null,
+    "note": "今の北斗市茂辺地",
+    "order": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.544342,
+     41.768215
+    ]
+   },
+   "properties": {
+    "name": "当別",
+    "old_name": "当別",
+    "kind": "通過点",
+    "certainty": "推定",
+    "outbound_stay_date": null,
+    "outbound_stay_wareki": null,
+    "note": "今の北斗市当別",
+    "order": 6
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.52829,
+     41.728985
+    ]
+   },
+   "properties": {
+    "name": "釜谷",
+    "old_name": "釜谷",
+    "kind": "通過点",
+    "certainty": "推定",
+    "outbound_stay_date": null,
+    "outbound_stay_wareki": null,
+    "note": "今の木古内町釜谷",
+    "order": 7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.506104,
+     41.701378
+    ]
+   },
+   "properties": {
+    "name": "泉沢",
+    "old_name": "泉沢",
+    "kind": "通過点",
+    "certainty": "推定",
+    "outbound_stay_date": null,
+    "outbound_stay_wareki": null,
+    "note": "今の木古内町泉沢",
+    "order": 8
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.462906,
+     41.711185
+    ]
+   },
+   "properties": {
+    "name": "札苅",
+    "old_name": "札苅",
+    "kind": "通過点",
+    "certainty": "推定",
+    "outbound_stay_date": null,
+    "outbound_stay_wareki": null,
+    "note": "今の木古内町札苅",
+    "order": 9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.43605,
+     41.676731
+    ]
+   },
+   "properties": {
+    "name": "木古内",
+    "old_name": "喜古内",
+    "kind": "宿泊地",
+    "certainty": "日記に宿泊の記録",
+    "outbound_stay_date": "1800-07-12",
+    "outbound_stay_wareki": "寛政12年5月21日",
+    "note": "資料では「喜古内」。座標は今の木古内町本町",
+    "order": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.41832,
+     41.571499
+    ]
+   },
+   "properties": {
+    "name": "知内",
+    "old_name": "知内",
+    "kind": "通過点",
+    "certainty": "日記・書簡に地名あり(位置は推定)",
+    "outbound_stay_date": null,
+    "outbound_stay_wareki": null,
+    "note": "書簡に「知内川前後で測量」。座標は今の知内町元町",
+    "order": 11
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.245895,
+     41.482704
+    ]
+   },
+   "properties": {
+    "name": "福島",
+    "old_name": "福島",
+    "kind": "宿泊地",
+    "certainty": "日記に宿泊の記録",
+    "outbound_stay_date": "1800-07-11",
+    "outbound_stay_wareki": "寛政12年5月20日",
+    "note": "知内〜福島の間は山越えの道で、線は直線で代用(推定)",
+    "order": 12
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.222656,
+     41.447079
+    ]
+   },
+   "properties": {
+    "name": "吉岡",
+    "old_name": "吉岡",
+    "kind": "宿泊地",
+    "certainty": "日記に宿泊の記録",
+    "outbound_stay_date": "1800-07-10",
+    "outbound_stay_wareki": "寛政12年5月19日",
+    "note": "三厩から渡海し、逆風で箱館に行けず吉岡に上陸。蝦夷地の最初の宿。帰路もここを通り松前へ",
+    "order": 13
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.188004,
+     41.41235
+    ]
+   },
+   "properties": {
+    "name": "白神",
+    "old_name": "白神",
+    "kind": "通過点",
+    "certainty": "推定",
+    "outbound_stay_date": null,
+    "outbound_stay_wareki": null,
+    "note": "帰路、吉岡峠(白神山道)を越えて松前へ。位置は今の松前町白神で代用",
+    "order": 14
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.111603,
+     41.431828
+    ]
+   },
+   "properties": {
+    "name": "松前",
+    "old_name": "松前(福山)",
+    "kind": "終点",
+    "certainty": "資料に記述あり(日付は不明)",
+    "outbound_stay_date": null,
+    "outbound_stay_wareki": null,
+    "note": "帰路の最後に松前城下まで測線をのばした。座標は今の松前町福山",
+    "order": 15
+   }
+  }
+ ]
+}

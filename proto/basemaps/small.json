@@ -1,0 +1,33 @@
+{
+  "name": "small",
+  "title": "小図(日本全体)",
+  "image": "small.png",
+  "landmask": "small_landmask.png",
+  "width": 1996,
+  "height": 2048,
+  "projection": "EPSG:3857 Web Mercator(緯線・経線はまっすぐ。経度は横に比例、緯度はメルカトル)",
+  "bounds": {
+    "west": 122.5,
+    "east": 149.0,
+    "south": 24.0,
+    "north": 46.0
+  },
+  "to_pixel": "x = (lon - west) / (east - west) * width;  y = (merc(north) - merc(lat)) / (merc(north) - merc(south)) * height;  merc(lat) = ln(tan(pi/4 + lat_rad/2))",
+  "to_lonlat": "lon = west + x / width * (east - west);  lat = degrees(2*atan(exp(m)) - pi/2),  m = merc(north) - y / height * (merc(north) - merc(south))",
+  "meters_per_pixel_at_center": 1210.7,
+  "lines": {
+    "coast_px": 2.0,
+    "river_px": 1.0,
+    "contour_px": 0.7,
+    "contour_levels_m": [
+      500,
+      1000,
+      2000
+    ],
+    "index_contour_every_m": 1000
+  },
+  "sources": {
+    "dem": "国土地理院 標高タイル demgm_png z7",
+    "river": "国土地理院 ベクトルタイル experimental_bvmap river z6"
+  }
+}
