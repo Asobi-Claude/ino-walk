@@ -205,7 +205,12 @@ function bind() {
     $('dlgTag').textContent = `${x.place}の${x.kind}`;
     $('dlgTitle').textContent = x.title;
     $('dlgBody').textContent = x.body;
-    $('dlgSrc').textContent = x.sources?.length ? `出典: ${x.sources.join('、')}` : '';
+    $('dlgSrc').replaceChildren(...(x.sources.length ? ['出典:', ...x.sources.map(u => {
+      const el = document.createElement('a');
+      if (/^https?:\/\//.test(u)) { el.href = u; el.target = '_blank'; el.rel = 'noopener'; }
+      el.textContent = u;
+      return el;
+    })] : []));
     $('storyDlg').showModal();
   };
   $('stride').onchange = e => { const v = Number(e.target.value); if (v >= 30 && v <= 150) update(s => { s.strideCm = v; }); else render(); };
@@ -264,8 +269,9 @@ async function main() {
   [route, candidates, stories] = await Promise.all([
     fetch(chapter.route).then(r => r.json()).then(g => L.buildRoute(g, chapter.distance_km)),
     fetch(chapter.candidates).then(r => r.json()),
-    chapter.stories ? fetch(chapter.stories).then(r => r.json()) : [],
+    Promise.all((chapter.story_batches || []).map(u => fetch(u).then(r => r.json()))),
   ]);
+  stories = stories.flatMap(b => L.storiesFromBatch(b, candidates));
   // 最初に出す図: 今いる所が入っている、いちばん細かい図
   await Promise.all(Object.keys(chapter.maps).map(async n => { metas[n] ||= await (await fetch(chapter.maps[n])).json(); }));
   const [lon, lat] = L.pointAt(route, Math.min(L.kmThrough(state, L.dayKey()), route.total));

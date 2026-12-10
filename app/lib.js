@@ -75,6 +75,22 @@ export function pickLabels(items, w = 24) {
   return kept;
 }
 
+// 名産・エピソードの下書き(data/chapter1/stories/batchNN.json)をカードの形にする。
+// item.index は candidates の何番目か(1から)。地名が合えば、その候補地の visit(何回目に通ったか)を付ける。中身の無い話は出さない
+export function storiesFromBatch(batch, candidates) {
+  const out = [];
+  for (const it of batch.items) {
+    const c = candidates[it.index - 1];
+    const visit = c && c.name === it.place ? c.visit : undefined;
+    for (const [key, kind] of [['specialty', '名産'], ['episode', 'エピソード']]) {
+      const x = it[key];
+      if (!x?.title || !x.body) continue;
+      out.push({ place: it.place, visit, kind, title: x.title, sub: x.sub || '', body: x.body, sources: x.sources || [] });
+    }
+  }
+  return out;
+}
+
 // ---- 倍速 ----
 // speedLog: [{from: "YYYY-MM-DD", mult}] の古い順。その日の倍率は from <= 日 の最後の記録
 export function multFor(date, speedLog = []) {

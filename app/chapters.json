@@ -5,7 +5,7 @@
   "distance_km": 3225,
   "route": "../data/chapter1/route.geojson",
   "candidates": "../data/chapter1/candidates.json",
-  "stories": "sample/stories.json",
+  "story_batches": ["../data/chapter1/stories/batch01.json"],
   "maps": { "small": "maps/small.json", "mid": "maps/mid.json", "large": "maps/large.json" }
  }
 ]

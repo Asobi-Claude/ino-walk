@@ -90,3 +90,5 @@ dialog .tag { position: static; display: inline; writing-mode: horizontal-tb; tr
 dialog h2 { font-family: var(--serif); font-weight: 500; font-size: 24px; margin: 12px 0 8px; }
 
 @media (prefers-reduced-motion: no-preference) { .fill, .bar .f { transition: width .5s, height .5s; } }
+#dlgSrc { display: flex; flex-direction: column; gap: 4px; overflow-wrap: anywhere; margin-top: 12px; }
+#dlgSrc a { color: var(--shu-dark); }

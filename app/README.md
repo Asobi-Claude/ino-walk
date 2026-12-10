@@ -25,7 +25,6 @@ python -m http.server 8000
 | `sw.js` `manifest.webmanifest` `icon.svg` | PWA(ホーム画面に置ける、オフラインでも前に開いた物は出る) |
 | `chapters.json` | 章の一覧と、各章のデータの場所 |
 | `maps/` | 小図・中図・大図の絵(**仮置き**: `proto/painted/` を 1400px の JPEG にしたもの)と、座標の式の JSON(`proto/basemaps/` の写し) |
-| `sample/stories.json` | 名産・エピソードの**仮のカード**(中身ができたら差しかえる) |
 
 ## 出典の表示
 
@@ -51,7 +50,7 @@ python -m http.server 8000
   "route": "../data/chapter1/route.geojson",
   "distance_km": 3225,  // 省略できる。進む距離の合計。線の形はそのままで、全体を同じ割合で縮める(伊能忠敬の測量全歩程 3,224.89km に合わせる。データの線は今の道で 3,853.9km)
   "candidates": "../data/chapter1/candidates.json",  // カードを出す場所
-  "stories": "sample/stories.json",                    // 省略できる。カードの中身
+  "story_batches": ["../data/chapter1/stories/batch01.json"],  // 名産・エピソードの下書き。第2弾ができたら足す
   "maps": { "small": "maps/small.json", "mid": "maps/mid.json", "large": "maps/large.json" }
 }
 ```
@@ -73,18 +72,12 @@ python -m http.server 8000
 
 - 線を通る順(往路と帰路など)は線の並びで決める。同じ所を2回通る道なら、地点も2つ置く(`km` が違う)。
 
-### candidates.json(カードを出す場所)と stories.json(カードの中身)
+### candidates.json(カードを出す場所)と名産・エピソード
 
 - candidates.json の形は `data/chapter1/README.md` のとおり(`name`, `km`, `visit` を使う)。いちばん最近通った候補地(`km` <= 今の位置)のカードを出す。
-- stories.json:
-
-```json
-[
-  { "place": "木古内", "visit": 1, "kind": "名産", "title": "…", "sub": "一行の説明", "body": "本文", "sources": ["出典1", "出典2"] }
-]
-```
-
-- `place` は候補地の `name` と同じ文字にする。`visit` は何回目に通ったときか(省略すると何回目でも出す)。`kind` は `名産` か `エピソード`(画面に「木古内の名産」と出る)。
+- 名産・エピソードは `data/chapter1/stories/batchNN.json`(`items[]` に `index`(candidates の何番目か、1から)、`place`、`specialty`・`episode` の `title` `sub` `body` `sources`)。アプリが読むときに、1つの話を1枚のカードにする(`lib.js` の `storiesFromBatch`)。
+- 地名が候補地と合えば、その候補地の `visit`(何回目に通ったか)のときだけ出す。`title` か `body` が空の話は出さない。
+- カードを開くと本文と出典(URL はリンク)が出る。
 - 中身の無い候補地は、地名だけのカード(「名産とエピソードは準備中です」)を出す。
 
 ### 地図の JSON(`maps/*.json`)
