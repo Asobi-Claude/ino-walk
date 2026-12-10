@@ -30,7 +30,11 @@
       <button type="button" class="chip" data-map="mid">中図</button>
       <button type="button" class="chip" data-map="large" aria-pressed="true">大図</button>
     </div>
-    <div class="map" id="map"><img id="mapImg" alt=""><svg id="mapSvg" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+    <div class="map-wrap">
+      <div class="map" id="map"><div class="inner" id="mapInner"><img id="mapImg" alt=""><svg id="mapSvg" preserveAspectRatio="none" aria-hidden="true"></svg></div></div>
+      <div class="map-note" id="mapNote" hidden><span id="mapNoteText"></span><button type="button" class="btn" id="mapHereBtn">今いる所の図へ</button></div>
+    </div>
+    <p class="meta map-hint">地図は指で動かせます。赤い札を押すと、その土地の昔と今が出ます。</p>
     <p class="credit">地図の絵: 国土地理院の標高タイル・ベクトルタイルを加工して作成(絵は試作の仮置き)。道の線: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>(ODbL)をもとに推定</p>
   </section>
 
@@ -109,12 +113,24 @@
   </details>
 </main>
 
+<dialog id="placeDlg" aria-labelledby="placeName2">
+  <form method="dialog"><button class="close" aria-label="閉じる">×</button></form>
+  <p class="tag" id="placeKind"></p>
+  <h2 id="placeName2"></h2>
+  <div class="seg two" role="tablist" aria-label="時代">
+    <button type="button" role="tab" data-side="then" aria-pressed="true">忠敬の時代(江戸後期)</button>
+    <button type="button" role="tab" data-side="now" aria-pressed="false">現在</button>
+  </div>
+  <div id="placeSide" class="side"></div>
+  <div id="placeOthers"></div>
+</dialog>
+
 <dialog id="storyDlg">
   <form method="dialog"><button class="close" aria-label="閉じる">×</button></form>
   <p class="tag" id="dlgTag"></p>
   <h2 id="dlgTitle"></h2>
   <p id="dlgBody"></p>
-  <p class="meta" id="dlgSrc"></p>
+  <div id="dlgSrc"></div>
 </dialog>
 
 <script type="module" src="app.js"></script>

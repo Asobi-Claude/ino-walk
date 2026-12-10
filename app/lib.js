@@ -76,20 +76,40 @@ export function pickLabels(items, w = 24) {
 }
 
 // 名産・エピソードの下書き(data/chapter1/stories/batchNN.json)をカードの形にする。
-// item.index は candidates の何番目か(1から)。地名が合えば、その候補地の visit(何回目に通ったか)を付ける。中身の無い話は出さない
+// item.index は candidates の何番目か(1から)。地名が合えば、その候補地の visit(何回目に通ったか)を付ける。中身(body)の無い話は出さない。
+// then / now は、札を押したときのシートの「忠敬の時代(江戸後期)」と「現在」の面
+export const STORY_KINDS = [['specialty', '名産'], ['episode', 'エピソード'], ['then', '忠敬の時代'], ['now', '現在']];
 export function storiesFromBatch(batch, candidates) {
   const out = [];
   for (const it of batch.items) {
     const c = candidates[it.index - 1];
     const visit = c && c.name === it.place ? c.visit : undefined;
-    for (const [key, kind] of [['specialty', '名産'], ['episode', 'エピソード']]) {
+    for (const [key, kind] of STORY_KINDS) {
       const x = it[key];
-      if (!x?.title || !x.body) continue;
-      out.push({ place: it.place, visit, kind, title: x.title, sub: x.sub || '', body: x.body, sources: x.sources || [] });
+      if (!x?.body) continue;
+      out.push({ place: it.place, visit, kind, title: x.title || '', sub: x.sub || '', body: x.body, sources: x.sources || [] });
     }
   }
   return out;
 }
+
+// 札を押したときのシートの中身。then / now が無ければ null(画面は「準備中」)。名産・エピソードは何回目に通ったときの分もすべて
+export function placeSheet(stories, name) {
+  const mine = stories.filter(x => x.place === name);
+  return {
+    then: mine.find(x => x.kind === '忠敬の時代') || null,
+    now: mine.find(x => x.kind === '現在') || null,
+    others: mine.filter(x => x.kind === '名産' || x.kind === 'エピソード'),
+  };
+}
+
+// ---- 地図の選び方 ----
+export const inBounds = (meta, [lon, lat]) => {
+  const b = meta?.bounds;
+  return !!b && lon >= b.west && lon <= b.east && lat >= b.south && lat <= b.north;
+};
+// 今いる所が入っている、いちばん細かい図。どれにも入らなければ小図
+export const bestMap = (metas, ll) => ['large', 'mid', 'small'].find(n => inBounds(metas[n], ll)) || 'small';
 
 // ---- 倍速 ----
 // speedLog: [{from: "YYYY-MM-DD", mult}] の古い順。その日の倍率は from <= 日 の最後の記録

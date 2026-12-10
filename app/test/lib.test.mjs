@@ -157,6 +157,37 @@ test('距離を記録の 3,225km に合わせる: 線の形はそのまま、進
   assert.ok(w.next.at <= hako.at);
 });
 
+test('札のシート: 忠敬の時代と現在の2面、無いときは null', () => {
+  const cands = [{ name: '箱館', visit: 1 }, { name: '箱館', visit: 2 }];
+  const batch = { items: [
+    { index: 1, place: '箱館', specialty: { title: '昆布', body: 'b1' }, then: { title: '江戸後期の箱館', body: 't', sources: ['s'] } },
+    { index: 2, place: '箱館', episode: { title: '帰り道', body: 'b2' }, now: { body: '今の函館' } },
+    { index: 2, place: '箱館', specialty: { title: '空', body: '' } },
+  ] };
+  const st = L.storiesFromBatch(batch, cands);
+  const s = L.placeSheet(st, '箱館');
+  assert.equal(s.then.body, 't');
+  assert.deepEqual(s.then.sources, ['s']);
+  assert.equal(s.now.body, '今の函館');
+  assert.equal(s.now.title, '');
+  assert.deepEqual(s.others.map(x => x.title), ['昆布', '帰り道'], '何回目に通ったときの分もすべて、空の話は出さない');
+  const none = L.placeSheet(st, '松前');
+  assert.equal(none.then, null);
+  assert.equal(none.now, null);
+  assert.equal(none.others.length, 0);
+});
+
+test('今いる所の図: 入っている図のうちいちばん細かい図、無ければ小図', () => {
+  const read = p => JSON.parse(readFileSync(new URL(p, import.meta.url), 'utf8'));
+  const metas = { small: read('../maps/small.json'), mid: read('../maps/mid.json'), large: read('../maps/large.json') };
+  assert.equal(L.bestMap(metas, [139.80, 35.75]), 'small', '千住は道南の図の外');
+  assert.equal(L.bestMap(metas, [140.43, 41.68]), 'large', '木古内');
+  assert.equal(L.bestMap(metas, [141.0, 42.5]), 'mid', '大図の外、中図の中');
+  assert.equal(L.bestMap(metas, [100, 10]), 'small', 'どれにも入らない');
+  assert.equal(L.bestMap({}, [140, 41]), 'small', '図がまだ読めていない');
+  assert.ok(!L.inBounds(metas.large, [139.8, 35.75]));
+});
+
 test('名産・エピソードの下書き(batch01)をカードにする', () => {
   const read = p => JSON.parse(readFileSync(new URL(p, import.meta.url), 'utf8'));
   const batch = read('../../data/chapter1/stories/batch01.json'), cands = read('../../data/chapter1/candidates.json');

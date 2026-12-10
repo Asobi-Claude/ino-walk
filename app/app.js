@@ -9,7 +9,7 @@ const fmtKm = km => `${km < 10 ? km.toFixed(1) : Math.round(km).toLocaleString()
 const fmtDay = k => { const d = L.parseDay(k); return `${d.getMonth() + 1}/${d.getDate()}`; };
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 
-let state, chapter, route, stories, candidates, mapName = 'large', period = 'week';
+let state, chapter, route, stories, candidates, mapName = 'small', autoMap = true, period = 'week';
 const metas = {};
 
 // ---- 歩数の取り込み ----
@@ -98,7 +98,7 @@ function render() {
 
   renderStories(w);
   renderPeriod();
-  renderMap(w.pos);
+  renderMap(w);
 
   $('stride').value = s.strideCm;
   $('startDate').value = s.startDate;
@@ -109,7 +109,7 @@ function render() {
 function renderStories(w) {
   const place = candidates.filter(c => c.km <= w.pos).at(-1);
   if (!place) { $('stories').innerHTML = '<div class="story empty">最初の町に着くと、ここにカードが出ます</div>'; return; }
-  const list = stories.filter(x => x.place === place.name && (x.visit == null || x.visit === place.visit));
+  const list = stories.filter(x => x.place === place.name && (x.visit == null || x.visit === place.visit) && (x.kind === '名産' || x.kind === 'エピソード'));
   $('stories').innerHTML = list.length
     ? list.map(x => `<button type="button" class="story" data-i="${stories.indexOf(x)}">
         <span class="k">${esc(place.name)}の${esc(x.kind)}</span><h3>${esc(x.title)}</h3><p>${esc(x.sub || '')}</p></button>`).join('')
@@ -137,39 +137,100 @@ function toPx(m, [lon, lat]) {
   return [(lon - b.west) / (b.east - b.west) * m.width, (merc(b.north) - merc(lat)) / (merc(b.north) - merc(b.south)) * m.height];
 }
 
-async function renderMap(pos) {
+// 今いる所の図・中心に出す。図を選ぶたびと、歩数を取り込むたびに呼ぶ
+const ZOOM = { small: 3, mid: 1.6, large: 1 }; // 小図は日本全体なので、拡大して今いる所のまわりを出す
+async function renderMap(w) {
+  const pos = w.pos, here = L.pointAt(route, pos);
+  if (autoMap) mapName = L.bestMap(metas, here);
+  document.querySelectorAll('.tabs .chip').forEach(x => x.setAttribute('aria-pressed', x.dataset.map === mapName));
   const name = mapName;
   const m = metas[name] ||= await (await fetch(chapter.maps[name])).json();
   if (name !== mapName) return;
+  const box = $('map'), inner = $('mapInner');
+  inner.style.width = `${ZOOM[name] * 100}%`;
+  inner.style.aspectRatio = `${m.width} / ${m.height}`; // 絵が読みこまれる前から高さを決め、真ん中に動かせるようにする
+  box.style.height = `${Math.min(box.clientWidth * ZOOM[name] * m.height / m.width, box.clientWidth * 0.95)}px`;
   const base = chapter.maps[name].replace(/[^/]*$/, '');
   $('mapImg').src = base + m.image;
   $('mapImg').alt = `${m.title}の絵地図`;
   const svg = $('mapSvg');
   svg.setAttribute('viewBox', `0 0 ${m.width} ${m.height}`);
-  const u = m.width / ($('map').clientWidth || 400); // 画面の 1px にあたる絵の px
+  const u = m.width / (inner.clientWidth || 400); // 画面の 1px にあたる絵の px
   const pts = line => line.map(c => toPx(m, c).map(v => v.toFixed(1)).join(',')).join(' ');
-  const [fx, fy] = toPx(m, L.pointAt(route, pos));
   // 札は出発・終点・宿泊地(泊数の多い順)。画面で重なる札は出さない(拡大した図でだけ出る)
-  const tagged = L.pickLabels(route.places
+  const [fx, fy] = toPx(m, here), inside = L.inBounds(m, here);
+  // 人形と「いまここ」の所はいちばん先に場所を取り、札がかぶらないようにする
+  const tagged = L.pickLabels([{ here: true, sx: fx / u, sy: fy / u + 4, h: 70, prio: Infinity }, ...route.places
     .filter(p => p.kind !== '通過点')
     .map(p => { const [x, y] = toPx(m, p.coord); return { p, x, y, sx: x / u, sy: y / u, h: p.name.length * 16 + 12,
       prio: p.kind === '宿泊地' ? p.nights || 1 : 1000 }; })
-    .filter(t => t.x >= 0 && t.y >= 0 && t.x <= m.width && t.y <= m.height));
+    .filter(t => t.x >= 0 && t.y >= 0 && t.x <= m.width && t.y <= m.height)], 40).filter(t => !t.here);
   svg.innerHTML = `
     <polyline points="${pts(route.line)}" fill="none" stroke="#fbf4e2" stroke-width="${4 * u}" stroke-linejoin="round" opacity=".8"/>
     <polyline points="${pts(route.line)}" fill="none" stroke="#8f2a1a" stroke-width="${1.6 * u}" stroke-dasharray="${5 * u} ${4 * u}" stroke-linejoin="round" opacity=".7"/>
     <polyline points="${pts(L.lineUpTo(route, pos))}" fill="none" stroke="#c8402a" stroke-width="${3.2 * u}" stroke-linejoin="round" stroke-linecap="round"/>
     ${tagged.map(({ x, y }) => { return `<circle cx="${x}" cy="${y}" r="${3.5 * u}" fill="#c8402a" stroke="#2b2118" stroke-width="${u}"/>`; }).join('')}
-    <g transform="translate(${fx} ${fy}) scale(${u})">${FIGURE}</g>`;
-  document.querySelectorAll('#map .tag').forEach(e => e.remove());
+    ${inside ? `<circle cx="${fx}" cy="${fy - 10 * u}" r="0" fill="none" stroke="#c8402a" stroke-width="${3 * u}" style="animation:ping 1.6s ease-out infinite"/>
+    <g transform="translate(${fx} ${fy}) scale(${1.5 * u})">${FIGURE}</g>` : ''}`;
+  inner.querySelectorAll('.tag, .here').forEach(e => e.remove());
   for (const { p, x, y } of tagged) {
-    const el = document.createElement('div');
+    const el = document.createElement('button');
+    el.type = 'button';
     el.className = 'tag';
     el.textContent = p.name;
+    el.setAttribute('aria-label', `${p.name}の昔と今`);
     el.style.left = `${x / m.width * 100}%`;
     el.style.top = `${y / m.height * 100}%`;
-    $('map').appendChild(el);
+    el.onclick = () => openPlace(p);
+    inner.appendChild(el);
   }
+  const placeName = w.last ? w.last.name : route.places[0].name;
+  $('mapNote').hidden = inside;
+  $('mapNoteText').textContent = `今いる所(${placeName}あたり)は、この図の外です`;
+  if (!inside) return;
+  const el = document.createElement('div');
+  el.className = 'here';
+  el.textContent = `いまここ ${placeName}`;
+  el.style.left = `${fx / m.width * 100}%`;
+  el.style.top = `${(fy - 30 * u) / m.height * 100}%`;
+  inner.appendChild(el);
+  // 今いる所を真ん中に
+  box.scrollLeft = fx / u - box.clientWidth / 2;
+  box.scrollTop = fy / u - box.clientHeight / 2;
+}
+
+// 赤札を押したとき: その土地の「忠敬の時代」と「現在」の2面、名産・エピソード
+const srcList = sources => {
+  const div = document.createElement('div');
+  div.className = 'src';
+  if (sources?.length) div.append('出典:', ...sources.map(s => {
+    const a = document.createElement('a');
+    if (/^https?:\/\//.test(s)) { a.href = s; a.target = '_blank'; a.rel = 'noopener'; }
+    a.textContent = s;
+    return a;
+  }));
+  return div;
+};
+const block = (title, body, sources) => {
+  const d = document.createElement('div'), h = document.createElement('h3'), p = document.createElement('p');
+  h.textContent = title; p.textContent = body;
+  d.append(...(title ? [h] : []), p, srcList(sources));
+  return d;
+};
+function openPlace(p) {
+  const sheet = L.placeSheet(stories, p.name);
+  $('placeKind').textContent = p.kind === '宿泊地' ? `宿場${p.nights > 1 ? `・${p.nights}泊` : ''}` : p.kind;
+  $('placeName2').textContent = p.name + (p.old_name && p.old_name !== p.name ? `(${p.old_name})` : '');
+  const show = side => {
+    document.querySelectorAll('#placeDlg [data-side]').forEach(b => b.setAttribute('aria-pressed', b.dataset.side === side));
+    const x = sheet[side];
+    $('placeSide').replaceChildren(x ? block(x.title, x.body, x.sources)
+      : block('', side === 'then' ? '忠敬が通ったころ(江戸後期)のこの土地の話は、準備中です。' : 'この土地の今の話は、準備中です。'));
+  };
+  document.querySelectorAll('#placeDlg [data-side]').forEach(b => b.onclick = () => show(b.dataset.side));
+  show('then');
+  $('placeOthers').replaceChildren(...sheet.others.map(x => block(`${x.kind}: ${x.title}`, x.body, x.sources)));
+  $('placeDlg').showModal();
 }
 // 笠をかぶって杖を持つ人形(足もとが原点)
 const FIGURE = `<ellipse cx="0" cy="2" rx="9" ry="3" fill="#28241e" opacity=".25"/>
@@ -187,9 +248,11 @@ function bind() {
   $('importBtn').onclick = () => DEV ? importMissing(devFetcher, 'dev').catch(e => say(e.message)) : importFromGoogle(false);
   document.querySelectorAll('.tabs .chip').forEach(b => b.onclick = () => {
     mapName = b.dataset.map;
-    document.querySelectorAll('.tabs .chip').forEach(x => x.setAttribute('aria-pressed', x === b));
-    renderMap(Math.min(L.kmThrough(state, L.dayKey()), route.total));
+    autoMap = false;
+    renderMap(L.whereAmI(route, L.kmThrough(state, L.dayKey())));
   });
+  addEventListener('resize', () => renderMap(L.whereAmI(route, L.kmThrough(state, L.dayKey())))); // 向きを変えたときも今いる所を真ん中に
+  $('mapHereBtn').onclick = () => { autoMap = true; renderMap(L.whereAmI(route, L.kmThrough(state, L.dayKey()))); };
   document.querySelectorAll('#speedBtns button').forEach(b => b.onclick = () =>
     update(s => { s.speedLog = L.setSpeed(s.speedLog, L.dayKey(), Number(b.dataset.mult)); }));
   document.querySelectorAll('#periodBtns button').forEach(b => b.onclick = () => {
@@ -205,12 +268,7 @@ function bind() {
     $('dlgTag').textContent = `${x.place}の${x.kind}`;
     $('dlgTitle').textContent = x.title;
     $('dlgBody').textContent = x.body;
-    $('dlgSrc').replaceChildren(...(x.sources.length ? ['出典:', ...x.sources.map(u => {
-      const el = document.createElement('a');
-      if (/^https?:\/\//.test(u)) { el.href = u; el.target = '_blank'; el.rel = 'noopener'; }
-      el.textContent = u;
-      return el;
-    })] : []));
+    $('dlgSrc').replaceChildren(srcList(x.sources));
     $('storyDlg').showModal();
   };
   $('stride').onchange = e => { const v = Number(e.target.value); if (v >= 30 && v <= 150) update(s => { s.strideCm = v; }); else render(); };
@@ -272,11 +330,7 @@ async function main() {
     Promise.all((chapter.story_batches || []).map(u => fetch(u).then(r => r.json()))),
   ]);
   stories = stories.flatMap(b => L.storiesFromBatch(b, candidates));
-  // 最初に出す図: 今いる所が入っている、いちばん細かい図
   await Promise.all(Object.keys(chapter.maps).map(async n => { metas[n] ||= await (await fetch(chapter.maps[n])).json(); }));
-  const [lon, lat] = L.pointAt(route, Math.min(L.kmThrough(state, L.dayKey()), route.total));
-  mapName = ['large', 'mid', 'small'].find(n => { const b = metas[n]?.bounds; return b && lon >= b.west && lon <= b.east && lat >= b.south && lat <= b.north; }) || 'small';
-  document.querySelectorAll('.tabs .chip').forEach(x => x.setAttribute('aria-pressed', x.dataset.map === mapName));
   candidates = candidates.map(c => ({ ...c, km: c.km * route.scale })).sort((a, b) => a.km - b.km);
   bind();
   render();
