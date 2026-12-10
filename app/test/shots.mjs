@@ -4,8 +4,8 @@
 // 使い方: node app/test/shots.mjs
 import { writeFileSync } from 'node:fs';
 
-const BASE = 'http://localhost:8123/app/?dev=1';
-const OUT = new URL('../../docs/screens/', import.meta.url);
+const BASE = process.env.BASE || 'http://localhost:8123/app/?dev=1'; // 公開版を見るなら BASE=https://asobi-claude.github.io/ino-walk/app/?dev=1
+const OUT = process.env.OUT ? new URL(`file:///${process.env.OUT}/`) : new URL('../../docs/screens/', import.meta.url); // OUT は C:/… の形
 const tab = await (await fetch('http://localhost:9335/json/new?about:blank', { method: 'PUT' })).json();
 const ws = new WebSocket(tab.webSocketDebuggerUrl);
 await new Promise(r => ws.onopen = r);
