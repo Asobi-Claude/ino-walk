@@ -1,0 +1,821 @@
+{
+  "batch": 2,
+  "description": "伊能歩記 第1章(蝦夷地編・第1次測量) 名産・エピソード下書き 第2弾 (31〜60番目)",
+  "range": [30, 59],
+  "count": 30,
+  "items": [
+    {
+      "index": 31,
+      "place": "金成",
+      "old_name": "金成",
+      "kind": "通過点",
+      "km": 497.5,
+      "date": "1800-06-21",
+      "diary": false,
+      "specialty": {
+        "title": "あぐりっこ金成の直売品と栗原の地酒",
+        "era": "現在（江戸末期創業の蔵元を含む）",
+        "sub": "国道沿いの直売所で人気の農産物・餅菓子と老舗の酒造り",
+        "body": "金成地区にある直売所「あぐりっこ金成」では、地元産の朝採り野菜や新米のほか、手作りジェラートや餅菓子などが年間を通して並びます。近くの萩野酒造は天保11年(1840)創業の蔵元で、伝統を守りながら現代の技術も取り入れた酒造りを続けています。",
+        "sources": [
+          "https://visit-kurihara.travel/spots/64"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 32,
+      "place": "有壁",
+      "old_name": "有壁宿",
+      "kind": "宿泊地",
+      "km": 507.6,
+      "date": "1800-06-21",
+      "diary": true,
+      "specialty": {
+        "title": "旧有壁宿本陣",
+        "era": "江戸時代から現在",
+        "sub": "東北唯一の書院造り上段の間を残す奥州街道の本陣遺構",
+        "body": "元和5年(1619)に奥州街道の宿駅として創設され、参勤交代で松前・八戸・盛岡・一関などの藩主が宿泊した本陣です。延享元年(1744)に改築された建造物が今も残り、御成門や東北では唯一となる典型的な書院造りの上段の間が、江戸の宿場の姿を伝えています。",
+        "sources": [
+          "https://visit-kurihara.travel/spots/89"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 33,
+      "place": "前沢",
+      "old_name": "前沢",
+      "kind": "通過点",
+      "km": 530.5,
+      "date": "1800-06-22",
+      "diary": false,
+      "specialty": {
+        "title": "前沢牛",
+        "era": "現在",
+        "sub": "「味の芸術品」と称される奥州市前沢の黒毛和牛",
+        "body": "奥州市前沢の豊かな環境で育てられる黒毛和種のブランド牛で、「味の芸術品」とも称されます。かつては稲作地帯の農耕・運搬用の牛馬が中心でしたが、昭和40年代以降に兵庫牛と島根牛の配合など地域一丸で品質改良を重ね、全国に知られる名産へと成長しました。",
+        "sources": [
+          "https://www.maesawagyu.net/maesawagyu_about.html",
+          "https://www.maesawagyu.net/history.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 34,
+      "place": "水沢",
+      "old_name": "水沢宿",
+      "kind": "宿泊地",
+      "km": 545.0,
+      "date": "1800-06-22",
+      "diary": true,
+      "specialty": {
+        "title": "南部鉄器",
+        "era": "平安時代・江戸時代から現在",
+        "sub": "近江から招いた鋳物師に始まる国の伝統的工芸品",
+        "body": "平安末期に藤原清衡が近江国から鋳物師を招いて鉄の鋳造を始めたのが起源と伝わる、国の伝統的工芸品です。水沢鋳物工業協同組合をはじめ多くの工房が伝統的な鉄瓶などを受け継ぎ、毎年秋には奥州市南部鉄器まつりも開かれています。",
+        "sources": [
+          "https://www.city.oshu.iwate.jp/kanko/osusume/5/3164.html",
+          "https://oshu-nambutekki.com/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 35,
+      "place": "金ケ崎",
+      "old_name": "金ケ崎",
+      "kind": "通過点",
+      "km": 561.3,
+      "date": "1800-06-23",
+      "diary": false,
+      "specialty": {
+        "title": "金ケ崎のアスパラガス",
+        "era": "現在",
+        "sub": "歯ごたえと甘みが強い重点推進の特産野菜",
+        "body": "金ケ崎地域を生産拠点として県内一の産地を目指し、JAの重点推進品目にも指定されている特産品です。4月中旬から出荷が始まり、太く真っ直ぐに伸びたシャキシャキとした歯ごたえと強い甘みが人気を集めています。",
+        "sources": [
+          "https://www.ow.jafurusato.or.jp/yasai05"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 36,
+      "place": "黒沢尻",
+      "old_name": "黒沢尻",
+      "kind": "通過点",
+      "km": 577.9,
+      "date": "1800-06-23",
+      "diary": false,
+      "specialty": {
+        "title": "二子さといも",
+        "era": "現在（古くから受け継がれる在来文化）",
+        "sub": "強い粘り気と濃いうま味を持つ地理的表示(GI)登録の里芋",
+        "body": "北上川の氾濫によって生まれた水はけのよい肥沃な土壌で育てられる、北上市特産の里芋です。味が濃く滑らかで強い粘り気があり、先祖代々種芋を守り続けてきた地域性から国の地理的表示(GI)保護制度にも登録されています。",
+        "sources": [
+          "https://www.maff.go.jp/j/shokusan/gi_act/register/0068/index.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 37,
+      "place": "花巻",
+      "old_name": "花巻宿",
+      "kind": "宿泊地",
+      "km": 590.9,
+      "date": "1800-06-23",
+      "diary": true,
+      "specialty": {
+        "title": "花巻のわんこそば",
+        "era": "現在（明治期創業の老舗が受け継ぐ）",
+        "sub": "お給仕と会話を楽しみながら味わうおもてなしの名物そば",
+        "body": "湯がきたてのおそばを一口ずつお椀によそい、食べるペースに合わせて給仕される花巻発祥の名物料理です。明治37年(1904)創業の老舗「嘉司屋」などがあり、全国にその名が広まるきっかけとなった「わんこそば全日本大会」の発祥地としても知られています。",
+        "sources": [
+          "https://iwatetabi.jp/spots/71666/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 38,
+      "place": "石鳥谷",
+      "old_name": "石鳥谷",
+      "kind": "通過点",
+      "km": 602.5,
+      "date": "1800-06-24",
+      "diary": false,
+      "specialty": {
+        "title": "南部杜氏の酒造り",
+        "era": "現在（古くからの伝統技術）",
+        "sub": "石鳥谷に拠点を置く日本三大杜氏・最大の酒造り集団",
+        "body": "新潟の越後杜氏、兵庫の丹波杜氏とともに「日本三大杜氏」に数えられる南部杜氏は、花巻市石鳥谷町を拠点に活動しています。美しい自然とうまい米・水に恵まれた風土のなかで酒造りの技を磨き、現在も各地の酒蔵で活躍しています。",
+        "sources": [
+          "https://nanbutoji.jp/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 39,
+      "place": "日詰",
+      "old_name": "日詰",
+      "kind": "通過点",
+      "km": 620.9,
+      "date": "1800-06-24",
+      "diary": false,
+      "specialty": {
+        "title": "自園自醸ワイン紫波と南部杜氏発祥の地",
+        "era": "現在",
+        "sub": "農家が育てるぶどうワインと酒造りの発祥地",
+        "body": "日詰のある紫波町は南部杜氏発祥の地として古くから酒造りが盛んなまちです。近年はぶどう栽培とワインづくりでも知られ、紫波フルーツパークでは町産ぶどう100%のワインや無添加のぶどうジュースなどが造られています。",
+        "sources": [
+          "https://www.shiwa-fruitspark.co.jp/",
+          "https://nanbutoji.jp/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 40,
+      "place": "盛岡",
+      "old_name": "盛岡城下",
+      "kind": "宿泊地",
+      "km": 639.3,
+      "date": "1800-06-24",
+      "diary": true,
+      "specialty": {
+        "title": "盛岡三大麺",
+        "era": "江戸時代〜現在",
+        "sub": "麺どころ盛岡を代表するわんこそば・冷麺・じゃじゃ麺",
+        "body": "市民に麺類が深く愛される盛岡市では、「わんこそば」「盛岡冷麺」「盛岡じゃじゃ麺」が盛岡三大麺として知られています。江戸時代以来のおもてなしの心に根ざすわんこそばと、戦後以降に盛岡で定着した冷麺・じゃじゃ麺が名物として親しまれています。",
+        "sources": [
+          "http://moriokasandaimen.com/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 41,
+      "place": "渋民",
+      "old_name": "渋民",
+      "kind": "通過点",
+      "km": 659.2,
+      "date": "1800-06-25",
+      "diary": false,
+      "specialty": {
+        "title": "石川啄木のふるさとと記念館",
+        "era": "現在（近代文学のゆかり）",
+        "sub": "歌人・石川啄木の生誕と少年時代の記憶を伝える地",
+        "body": "渋民は近代日本を代表する歌人・石川啄木の故郷として知られています。1970年に開館し2025年に玉山歴史民俗資料館との複合施設へ生まれ変わった石川啄木記念館では、直筆書簡や日誌、遺品を通して啄木の生涯に触れることができます。",
+        "sources": [
+          "https://www.mfca.jp/takuboku/top/information"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 42,
+      "place": "沼宮内",
+      "old_name": "沼宮内宿",
+      "kind": "宿泊地",
+      "km": 684.8,
+      "date": "1800-06-25",
+      "diary": true,
+      "specialty": {
+        "title": "いわてまち焼きうどん",
+        "era": "現在",
+        "sub": "「宮古の塩」を練り込んだ麺と地元キャベツのグルメ",
+        "body": "沼宮内のある岩手町では、特産品を生かしたご当地グルメ「いわてまち焼きうどん」が親しまれています。生地に岩手県産の「宮古の塩」を練り込んだ塩味の白い生うどんを使い、地元産のキャベツなどと合わせてレストランや町内の飲食店で提供されています。",
+        "sources": [
+          "https://isigaminooka.jp/restaurantmenu/tomato_sauce_yakiudon/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 43,
+      "place": "小繋",
+      "old_name": "小繋",
+      "kind": "通過点",
+      "km": 708.3,
+      "date": "1800-06-26",
+      "diary": false,
+      "specialty": {
+        "title": "鳥越の竹細工",
+        "era": "現在（古くから受け継がれる伝統工芸）",
+        "sub": "スズタケを使って編み上げる一戸町の伝統手仕事",
+        "body": "小繋のある一戸町の鳥越地区に受け継がれる伝統工芸で、材料となるスズタケを細く割いてしなやかな籠やざるに編み上げます。地区の拠点「鳥越もみじ交遊舎」では作品の展示・販売とともに技術伝承の体験が行われています。",
+        "sources": [
+          "https://www.ichinohekankou.jp/sightseeing/activity-2/momiji-2/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 44,
+      "place": "一戸",
+      "old_name": "一戸",
+      "kind": "通過点",
+      "km": 723.5,
+      "date": "1800-06-26",
+      "diary": false,
+      "specialty": {
+        "title": "一戸のくるみもなかと奥中山高原の乳製品",
+        "era": "現在",
+        "sub": "町で愛される銘菓とジャージー牛乳のヨーグルト",
+        "body": "一戸町で長く親しまれる北舘菓子舗では、「くるみもなか」や世界遺産・御所野遺跡にちなんだ「はなまがりクッキー」などの銘菓が作られています。また奥中山高原のジャージー牛乳から造られるヨーグルトやアイスクリームも地域の人気特産品です。",
+        "sources": [
+          "https://www.ichinohekankou.jp/store/souvenir-2/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 45,
+      "place": "福岡",
+      "old_name": "福岡宿",
+      "kind": "宿泊地",
+      "km": 737.4,
+      "date": "1800-06-26",
+      "diary": true,
+      "specialty": {
+        "title": "南部せんべい",
+        "era": "江戸時代から現在",
+        "sub": "旧南部領で450年前から親しまれてきた素朴な焼き菓子",
+        "body": "二戸や盛岡など旧南部領では、450年ほど前から野戦食や日常の主食として、かまどや囲炉裏で蕎麦粉や小麦のせんべいが焼かれてきました。福岡のある二戸市に本社を置く昭和23年創業の「巖手屋」などが、「胡麻」「落花生」「醤油」といった伝統の味を守り続けています。",
+        "sources": [
+          "https://www.iwateya.co.jp/%e5%95%86%e5%93%81%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 46,
+      "place": "三戸",
+      "old_name": "三戸",
+      "kind": "通過点",
+      "km": 754.9,
+      "date": "1800-06-27",
+      "diary": false,
+      "specialty": {
+        "title": "三戸せんべい",
+        "era": "現在",
+        "sub": "薄くサクサクとした軽い食感が特徴の南部せんべい",
+        "body": "青森県南部地方から岩手県で親しまれる小麦粉と水で作る南部せんべいのなかでも、三戸町のものは特に薄くサクサクとした軽い食感が特徴です。焼き型の縁にできる薄い「みみ」の部分もおつまみとして好まれ、名物として親しまれています。",
+        "sources": [
+          "https://aomori-tourism.com/gourmet/detail_8774.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 47,
+      "place": "五戸",
+      "old_name": "五ノ戸宿",
+      "kind": "宿泊地",
+      "km": 779.2,
+      "date": "1800-06-27",
+      "diary": true,
+      "specialty": {
+        "title": "五戸の馬肉（桜鍋）となんばんみそ",
+        "era": "現在",
+        "sub": "みそ仕立ての桜鍋と季節の薬味として愛される郷土の味",
+        "body": "五戸町は馬肉料理の名所として知られ、老舗の尾形精肉店などが提供するみそ仕立ての桜鍋には、鍋用の南部せんべいを入れて味わう文化があります。薬味やご飯のお供として親しまれる「なんばんみそ」も五戸の特産品として人気です。",
+        "sources": [
+          "https://aomori-tourism.com/blog/2006/10/2110.html",
+          "https://www.banikuya-ogata-shop.com/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 48,
+      "place": "七戸",
+      "old_name": "七戸",
+      "kind": "通過点",
+      "km": 812.3,
+      "date": "1800-06-28",
+      "diary": false,
+      "specialty": {
+        "title": "七戸のながいも・にんにく",
+        "era": "現在",
+        "sub": "ながいも栽培発祥の地が誇る青森の二大農産物",
+        "body": "出荷量全国1位を誇る青森県産ながいものなかでも、七戸町はながいも栽培発祥の地として知られています。地元の農協が低温貯蔵庫を活用して一年を通して出荷しているほか、同じく全国1位の青森県産にんにくの産地としても名高い町です。",
+        "sources": [
+          "https://aomori-tourism.com/gourmet/detail_2906.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 49,
+      "place": "野辺地",
+      "old_name": "野辺地",
+      "kind": "宿泊地",
+      "km": 827.4,
+      "date": "1800-06-28",
+      "diary": true,
+      "specialty": {
+        "title": "ぢまきほたて・かわらけつめい茶",
+        "era": "現在",
+        "sub": "海底で自由に育つホタテと特産の薬草を練り込んだ麺",
+        "body": "陸奥湾の海底に直接稚貝をまいて育てる野辺地特産「ぢまきほたて」は、海中を自由に泳ぎ回るため身が引き締まりプリッとした歯ごたえと甘みが特徴で、平成19年(2007)に商標登録されました。特産「カワラケツメイ」を麺に練り込みホタテ出汁を合わせた「のへじ北前ラーメン」も名物です。",
+        "sources": [
+          "https://noheji-kankou.com/specialty/",
+          "https://noheji-kankou.com/kawaraketsumei/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "星を測り続けた本州北部の測量拠点",
+        "sub": "寛政12年5月7日宿泊・天測、翌年の緯度1度算出の起点に",
+        "body": "寛政12年(1800)5月7日、忠敬は往路の野辺地に宿泊して夜に天体観測を行いました。帰路の9月24日にも再びこの地に宿をとっています。さらに翌年(享和元年)の第2次測量でも10月27日の雪の舞う夜に17個の恒星を観測しており、深川・喜連川と野辺地を結んだ距離から地球の緯度1度あたり約110.7kmを導く基準点となりました。",
+        "sources": [
+          "https://web.archive.org/web/20250718165602/https://www.inopedia.tokyo/database/searchName/entry.php?id=18",
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3",
+          "https://www.inopedia.tokyo/02dataRm/region/noheji-tensoku.html",
+          "https://www.aotabi.com/aomori/monogatari/inou.html"
+        ],
+        "checked": "直した"
+      }
+    },
+    {
+      "index": 50,
+      "place": "小湊",
+      "old_name": "小湊",
+      "kind": "通過点",
+      "km": 847.0,
+      "date": "1800-06-29",
+      "diary": false,
+      "specialty": {
+        "title": "平内のほたて",
+        "era": "現在",
+        "sub": "養殖ほたて生産量日本一を誇る「ほたての町」の恵み",
+        "body": "小湊を中心とする平内町は、養殖ほたての生産量日本一を誇る「ほたての町」です。陸奥湾を取り囲む緑豊かな山々から流れ込む水が栄養を運び、旨味たっぷりに育ったほたてを町の「ほたて広場」などで味わうことができます。",
+        "sources": [
+          "https://aomori-tourism.com/spot/detail_4449.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 51,
+      "place": "浅虫",
+      "old_name": "浅虫",
+      "kind": "通過点",
+      "km": 859.3,
+      "date": "1800-06-29",
+      "diary": false,
+      "specialty": {
+        "title": "久慈良餅（くじらもち）",
+        "era": "現在",
+        "sub": "浅虫温泉の名を冠した老舗の伝統蒸し菓子",
+        "body": "浅虫温泉の定番銘菓として知られる「永井久慈良餅店」の蒸し菓子です。「いく久しく慈しまれる良い餅であるように」との願いが込められた名前をもち、温泉街を訪れる人々の土産として親しまれています。",
+        "sources": [
+          "https://www.kujiramochi.jp/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 52,
+      "place": "青森",
+      "old_name": "青森",
+      "kind": "宿泊地",
+      "km": 875.2,
+      "date": "1800-06-29",
+      "diary": true,
+      "specialty": {
+        "title": "元祖 青森のっけ丼",
+        "era": "現在",
+        "sub": "市場の好きな魚介や惣菜を温かいご飯にのせる名物丼",
+        "body": "青森市内の市場で、青森ならではの新鮮な魚介類や惣菜、地元の特産物から好みの具材と量を選び、温かいご飯の上にのせて食べる名物グルメです。観光客から地元の人まで手軽に青森の海の幸を楽しめる食文化として人気を集めています。",
+        "sources": [
+          "https://nokkedon.jp/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "青森宿の宿泊と案内板をめぐる記録の違い",
+        "sub": "寛政12年5月8日・9月21日〜22日に宿泊",
+        "body": "寛政12年(1800)5月8日、奥州街道を北上した測量隊は青森へ入り宿泊しました。蝦夷地からの帰路にあたる9月21日・22日にも再び青森に2泊しています。なお青森市本町の解説板には寛政12年に大町の西沢善兵衛宅へ泊まったとありますが、測量日記では翌・享和元年(1801)11月の第2次測量時に米町の西沢善兵衛宅へ泊まったと記されています。",
+        "sources": [
+          "https://web.archive.org/web/20250618075731/https://www.inopedia.tokyo/database/searchName/entry.php?id=19",
+          "https://www.aotabi.com/aomori/monogatari/inou.html",
+          "https://note.com/aokomaki/n/nf7f91bc5dc42"
+        ],
+        "checked": "直した"
+      }
+    },
+    {
+      "index": 53,
+      "place": "蓬田",
+      "old_name": "蓬田",
+      "kind": "通過点",
+      "km": 895.6,
+      "date": "1800-06-30",
+      "diary": false,
+      "specialty": {
+        "title": "蓬田村のトマト",
+        "era": "現在",
+        "sub": "4つの厳選品種が育つ津軽のトマト名産地",
+        "body": "陸奥湾沿いの蓬田村は、青森県のなかでもトマトの栽培が盛んな地域です。「津軽の雫(桃太郎)」「北の雅」「サマーセレブ」「よもぎたbabybaby」の4品種が育てられており、玉松海岸の「よもぎた物産館マルシェよもぎた」では生鮮トマトやジャム・ソースなどの加工品も並びます。",
+        "sources": [
+          "https://aomori-tourism.com/spot/detail_375.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 54,
+      "place": "平舘",
+      "old_name": "平館",
+      "kind": "宿泊地",
+      "km": 909.9,
+      "date": "1800-06-30",
+      "diary": true,
+      "specialty": {
+        "title": "平舘の焼干し",
+        "era": "現在",
+        "sub": "陸奥湾の新鮮な魚を手作業で焼き上げる伝統のだし素材",
+        "body": "陸奥湾に面した外ヶ浜町平舘地区では、水揚げ直後の新鮮なイワシやアジなどを手作業で丁寧に焼き上げる「焼干し」が作られています。旨味をぎゅっと閉じ込めた焼干しに醤油を注いで仕上げる「焼干し醤油の素」などの特産品も人気です。",
+        "sources": [
+          "https://www.aomori-sangyo.or.jp/brand-info/sotogahama_bussan.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "村上三郎右衛門との出会いと平館での天測",
+        "sub": "寛政12年5月9日、蝦夷地御用の役人と道中で出会う",
+        "body": "寛政12年(1800)5月9日、青森を発った忠敬一行は平館に宿泊し、夜に天体観測を行いました。この日の測量日記には、途中で幕府の蝦夷地御用を務めていた役人・村上三郎右衛門と出会ったことが記されています。この一帯の測量はのちに大図39号「青森」にまとめられました。",
+        "sources": [
+          "https://web.archive.org/web/20250718170619/https://www.inopedia.tokyo/database/searchName/entry.php?id=20",
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3",
+          "https://www.aotabi.com/aomori/monogatari/inou.html"
+        ],
+        "checked": "合っている"
+      }
+    },
+    {
+      "index": 55,
+      "place": "袰月",
+      "old_name": "母衣月",
+      "kind": "通過点",
+      "km": 931.2,
+      "date": "1800-07-01",
+      "diary": true,
+      "specialty": {
+        "title": "袰月天然岩わかめ・岩もずく",
+        "era": "現在",
+        "sub": "津軽半島北端の荒波が育む豊かな海の恵み",
+        "body": "今別町袰月では、津軽海峡に面した豊かな海岸で採れる「袰月天然岩わかめ」「茎わかめ」「岩もずく」などの海産物が特産品として知られています。また美しい舎利石が拾える「舎利浜」や高野崎の景勝地としても名高い地域です。",
+        "sources": [
+          "https://fromvillage.org/articles/horoduki",
+          "https://aomori-tourism.com/spot/detail_2125.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "三厩へ向かう途中の中食地・母衣月",
+        "sub": "寛政12年5月10日、舎利浜で知られた浜辺で昼食",
+        "body": "寛政12年(1800)5月10日、平館を発って三厩へ向かう途中、一行は母衣月(袰月)で中食(昼食)をとったことが測量日記に記録されています。ここは古くから多くの旅行者が美しい石の浜「舎利浜」として記録を残した海岸沿いの村でした。忠敬は2年後の第3次測量(享和2年)の際には、袰月の名主・小倉四郎兵衛宅にも宿泊しています。",
+        "sources": [
+          "https://web.archive.org/web/20250324123253/https://www.inopedia.tokyo/database/searchName/entry.php?id=21",
+          "https://fromvillage.org/articles/horoduki"
+        ],
+        "checked": "直した"
+      }
+    },
+    {
+      "index": 56,
+      "place": "三厩",
+      "old_name": "三厩",
+      "kind": "宿泊地",
+      "km": 951.5,
+      "date": "1800-07-01",
+      "diary": true,
+      "specialty": {
+        "title": "三厩マグロ",
+        "era": "現在",
+        "sub": "「ダンブ流し」の一本釣りで獲られる津軽海峡のクロマグロ",
+        "body": "龍飛岬の沖に広がる津軽海峡では、日本海から流れ込む対馬暖流の速い潮と複雑な海底地形によってマグロの好漁場が形成されています。三厩では浮きを使う伝統の一本釣り漁「ダンブ流し」で釣り上げられる「三厩マグロ」が名産です。",
+        "sources": [
+          "https://www.aomorimaguro.jp/maguro/minmaya.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "ヤマセに阻まれた三厩9泊の風待ち",
+        "sub": "寛政12年5月10日〜18日、工藤忠兵衛宅に逗留",
+        "body": "寛政12年(1800)5月10日に三厩へ着いた測量隊は、庄屋・工藤忠兵衛方に宿をとり、蝦夷地への渡海を待って9泊にわたり逗留しました。冷たい東風(ヤマセ)や無風に行く手を阻まれ、5月17日には一度出船したものの風が止んで三厩へ引き返しています。その間も4日目・5日目の夜には天体観測を行い、渡海の好機を待ちました。",
+        "sources": [
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3",
+          "https://web.archive.org/web/20250324123253/https://www.inopedia.tokyo/database/searchName/entry.php?id=21",
+          "https://web.archive.org/web/20250521081204/https://www.inopedia.tokyo/database/searchName/entry.php?id=28",
+          "https://www.aotabi.com/aomori/monogatari/inou.html"
+        ],
+        "checked": "合っている"
+      }
+    },
+    {
+      "index": 57,
+      "place": "吉岡",
+      "old_name": "吉岡",
+      "kind": "宿泊地",
+      "km": 981.2,
+      "date": "1800-07-10",
+      "diary": true,
+      "specialty": {
+        "title": "福島町のするめ",
+        "era": "現在",
+        "sub": "全国最大級の生産量を誇る肉厚で新鮮な町の特産品",
+        "body": "吉岡のある北海道福島町は、全国でもするめの生産量が最大級を誇る海産物のまちです。道の駅「横綱の里ふくしま」には肉厚で新鮮なするめをはじめ南北海道の海の幸が並び、同町出身の大横綱・千代の山と千代の富士の記念館も併設されています。",
+        "sources": [
+          "https://be-happy-fukushima.com/attractions/michinoeki/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "逆風の末に踏み出した蝦夷地測量の第一歩",
+        "sub": "寛政12年5月19日、津軽侯の御船で吉岡に上陸",
+        "body": "寛政12年(1800)5月19日、9日間の風待ちの末に一行は津軽侯の御船で三厩から出帆しました。本来は箱館へ向かう予定でしたが強い東風(逆風)のため着船できず、松前藩領の吉岡へ上陸して一泊しています。ここが忠敬にとって北海道で最初の宿泊地・測量の起点となり、現在は記念公園に銅像が建っています。",
+        "sources": [
+          "https://web.archive.org/web/20250521082201/https://www.inopedia.tokyo/database/searchName/entry.php?id=30",
+          "https://www.town.fukushima.hokkaido.jp/kyouiku/%E7%A6%8F%E5%B3%B6%E7%94%BA%E3%81%AE%E6%96%87%E5%8C%96%E8%B2%A1/%E7%A6%8F%E5%B3%B6%E7%94%BA%E3%81%A8%E4%BC%8A%E8%83%BD%E5%BF%A0%E6%95%AC%E5%85%A8%E5%9B%BD%E6%B8%AC%E9%87%8F/"
+        ],
+        "checked": "合っている"
+      }
+    },
+    {
+      "index": 58,
+      "place": "一ノ渡",
+      "old_name": "一ノ渡",
+      "kind": "通過点",
+      "km": 998.1,
+      "date": "1800-07-12",
+      "diary": false,
+      "specialty": {
+        "title": "千軒そば",
+        "era": "現在",
+        "sub": "大千軒岳の麓で自然乾燥にこだわって育てられる十割そば",
+        "body": "一ノ渡のある福島町千軒地区では、昼夜の温度差が大きい大千軒岳の麓で栽培し、自然乾燥で仕上げた「千軒そば」が特産品です。そば本来の豊かな風味とつるっとした喉越しが特徴で、地区内の「千軒そば店」で味わうことができます。",
+        "sources": [
+          "https://be-happy-fukushima.com/foods/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "「四十八瀬」を幾度も渡った千軒の峠越え",
+        "sub": "寛政12年5月21日、福島から木古内へ向かう難路",
+        "body": "寛政12年(1800)5月21日、吉岡から福島を経て陸路で木古内へ向かった測量隊は、福島町千軒にある「四十八瀬」と呼ばれる小川を数十度も渡りながら測量を進めました。一ノ渡はその千軒の峠道にあたる通過点(帰路では中食地)として道中に位置しています。一行は険しい川と山道を越えて同日に木古内宿へ着き、夜には測量を行いました。",
+        "sources": [
+          "https://www.town.fukushima.hokkaido.jp/kyouiku/%E7%A6%8F%E5%B3%B6%E7%94%BA%E3%81%AE%E6%96%87%E5%8C%96%E8%B2%A1/%E7%A6%8F%E5%B3%B6%E7%94%BA%E3%81%A8%E4%BC%8A%E8%83%BD%E5%BF%A0%E6%95%AC%E5%85%A8%E5%9B%BD%E6%B8%AC%E9%87%8F/"
+        ],
+        "checked": "直した"
+      }
+    },
+    {
+      "index": 59,
+      "place": "知内",
+      "old_name": "知内",
+      "kind": "通過点",
+      "km": 1013.9,
+      "date": "1800-07-12",
+      "diary": false,
+      "specialty": {
+        "title": "知内のカキとニラ「北の華」",
+        "era": "現在",
+        "sub": "津軽海峡のカキと北海道一の生産量を誇るニラ",
+        "body": "知内町は「カキとニラ」を二大特産品として知られる道南のまちです。北海道一の生産量を誇る肉厚で甘みの強いニラ「北の華」と、津軽海峡で育った採れたてのカキが町内の飲食店などで味わえます。",
+        "sources": [
+          "https://www.town.shiriuchi.hokkaido.jp/about/keywords/tokusanhin.html",
+          "https://www.hokkaido-work-vacation.pref.hokkaido.lg.jp/model-list/shiriuchi/"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    },
+    {
+      "index": 60,
+      "place": "札苅",
+      "old_name": "札苅",
+      "kind": "通過点",
+      "km": 1027.1,
+      "date": "1800-07-13",
+      "diary": false,
+      "specialty": {
+        "title": "たこてんてん（木古内ブランド）",
+        "era": "現在",
+        "sub": "札苅地区で獲れたタコをふんだんに使った絶品かまぼこ",
+        "body": "道南産のスケトウダラをベースに、木古内町札苅地区で獲れたタコをたっぷり混ぜ込んで仕上げた、歯ごたえと旨味のあるかまぼこです。木古内ブランド特産品に認定されており、町内の店舗や道の駅「みそぎの郷きこない」で販売されています。",
+        "sources": [
+          "https://www.town.kikonai.hokkaido.jp/kanko/tokusanhin/tokusanhinninnteiitiran.html"
+        ],
+        "checked": "合っている"
+      },
+      "episode": {
+        "title": "",
+        "sub": "",
+        "body": "",
+        "sources": [],
+        "checked": "なし"
+      }
+    }
+  ]
+}
