@@ -2,14 +2,9 @@
  {
   "id": "chapter1",
   "title": "第1次測量・蝦夷地編",
-  "note": "仮: 道南(箱館〜松前)だけ。data/chapter1/ ができたら route と stories をそちらに向ける",
-  "route": "../proto/route/ino1800_hakodate_matsumae.geojson",
+  "route": "../data/chapter1/route.geojson",
+  "candidates": "../data/chapter1/candidates.json",
   "stories": "sample/stories.json",
-  "maps": { "small": "maps/small.json", "mid": "maps/mid.json", "large": "maps/large.json" },
-  "labels": {
-   "small": { "箱館": "east" },
-   "mid": { "箱館": "east", "木古内": "west", "松前": "west" },
-   "large": { "箱館": "", "木古内": "", "福島": "", "吉岡": "west", "松前": "" }
-  }
+  "maps": { "small": "maps/small.json", "mid": "maps/mid.json", "large": "maps/large.json" }
  }
 ]

@@ -16,13 +16,15 @@ export function haversineKm([lon1, lat1], [lon2, lat2]) {
   return 2 * 6371.0088 * Math.asin(Math.sqrt(a));
 }
 
-// GeoJSON(LineString 1本 + 地点の Point)から、道の累積距離と各地点の「道の上の位置(km)」を作る
+// GeoJSON(LineString 1本 + 地点の Point)から、道の累積距離と各地点の「道の上の位置(km)」を作る。
+// 位置は点の km(起点からの道のり)を使う。往路と帰路で同じ所を通るため、投影すると帰路の点が往路に付く。km の無い古いデータだけ投影する
 export function buildRoute(geojson) {
   const line = geojson.features.find(f => f.geometry.type === 'LineString').geometry.coordinates;
   const cum = [0];
   for (let i = 1; i < line.length; i++) cum.push(cum[i - 1] + haversineKm(line[i - 1], line[i]));
   const places = geojson.features.filter(f => f.geometry.type === 'Point')
-    .map(f => ({ ...f.properties, coord: f.geometry.coordinates, at: project(line, cum, f.geometry.coordinates) }))
+    .map(f => ({ ...f.properties, coord: f.geometry.coordinates,
+      at: Number.isFinite(f.properties.km) ? f.properties.km : project(line, cum, f.geometry.coordinates) }))
     .sort((a, b) => a.at - b.at);
   return { line, cum, total: cum[cum.length - 1], places };
 }
@@ -58,6 +60,15 @@ export function pointAt(route, km) {
 export function lineUpTo(route, km) {
   const pts = route.line.filter((_, i) => route.cum[i] < km);
   return [...pts, pointAt(route, km)];
+}
+
+// 札を重ならないように選ぶ。items: {sx, sy(画面の px、札の下端の点), h(札の高さ), prio}。prio の高い順に、先に置いた札と重なるものは捨てる
+export function pickLabels(items, w = 24) {
+  const kept = [];
+  for (const t of [...items].sort((a, b) => b.prio - a.prio)) {
+    if (!kept.some(k => Math.abs(k.sx - t.sx) < w && t.sy - t.h < k.sy && k.sy - k.h < t.sy)) kept.push(t);
+  }
+  return kept;
 }
 
 // ---- 倍速 ----

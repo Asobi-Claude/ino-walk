@@ -22,6 +22,7 @@
 | `stats.json` | 距離・点の数・検査の結果(build.py が書き出す) |
 | `stops.txt` | もとの行程表(宿泊地・中食地・推定の通過点)。**直すときはここを直して build.py を実行**します |
 | `build.py` | stops.txt から上の3つを作るスクリプト |
+| `largemaps.json` `midmaps.json` | 全行程を大図・中図で覆う枠の一覧と枚数の見積もり(`node data/chapter1/frames.mjs` で作る。画像は作っていない) |
 
 ```sh
 proto/.venv/Scripts/python -X utf8 data/chapter1/build.py

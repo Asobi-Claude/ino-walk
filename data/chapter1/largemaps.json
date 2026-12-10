@@ -1,0 +1,399 @@
+{
+ "note": "試作の大図(函館〜松前)と同じ大きさ(経度 0.9° × メルカトルの高さ同じ、画像 2048×1674px、1px 約 36.6m)の枠を、試作の図を基準にした格子に並べ、道(船の区間を除く)が通る枠を数えた。region は蝦夷地の道を含むか。stays はその枠の宿泊地・出発・終点",
+ "count": 26,
+ "by_region": {
+  "本州": 13,
+  "蝦夷地": 13
+ },
+ "frames": [
+  {
+   "id": "large-001",
+   "region": "本州",
+   "west": 139.05,
+   "east": 139.95,
+   "south": 35.5752,
+   "north": 36.1712,
+   "km_on_route": 138,
+   "first_km": 0,
+   "stays": [
+    "深川黒江町",
+    "大沢",
+    "幸手",
+    "草加"
+   ]
+  },
+  {
+   "id": "large-002",
+   "region": "本州",
+   "west": 139.05,
+   "east": 139.95,
+   "south": 36.1712,
+   "north": 36.7627,
+   "km_on_route": 138,
+   "first_km": 69,
+   "stays": [
+    "古河",
+    "宇都宮",
+    "間々田"
+   ]
+  },
+  {
+   "id": "large-003",
+   "region": "本州",
+   "west": 139.95,
+   "east": 140.85,
+   "south": 36.1712,
+   "north": 36.7627,
+   "km_on_route": 45,
+   "first_km": 138.5,
+   "stays": [
+    "喜連川"
+   ]
+  },
+  {
+   "id": "large-004",
+   "region": "本州",
+   "west": 139.95,
+   "east": 140.85,
+   "south": 36.7627,
+   "north": 37.3497,
+   "km_on_route": 196,
+   "first_km": 160.5,
+   "stays": [
+    "大田原",
+    "白河",
+    "須賀川",
+    "越堀"
+   ]
+  },
+  {
+   "id": "large-005",
+   "region": "本州",
+   "west": 139.95,
+   "east": 140.85,
+   "south": 37.3497,
+   "north": 37.9322,
+   "km_on_route": 184,
+   "first_km": 256.5,
+   "stays": [
+    "本宮",
+    "瀬上",
+    "越河",
+    "福島",
+    "二本松"
+   ]
+  },
+  {
+   "id": "large-006",
+   "region": "本州",
+   "west": 139.95,
+   "east": 140.85,
+   "south": 37.9322,
+   "north": 38.51,
+   "km_on_route": 88,
+   "first_km": 348,
+   "stays": [
+    "大河原",
+    "船迫"
+   ]
+  },
+  {
+   "id": "large-007",
+   "region": "本州",
+   "west": 140.85,
+   "east": 141.75,
+   "south": 37.9322,
+   "north": 38.51,
+   "km_on_route": 119.5,
+   "first_km": 392,
+   "stays": [
+    "仙台",
+    "吉岡(大和)"
+   ]
+  },
+  {
+   "id": "large-008",
+   "region": "本州",
+   "west": 140.85,
+   "east": 141.75,
+   "south": 38.51,
+   "north": 39.0833,
+   "km_on_route": 173,
+   "first_km": 451,
+   "stays": [
+    "古川",
+    "有壁",
+    "一関",
+    "築館"
+   ]
+  },
+  {
+   "id": "large-009",
+   "region": "本州",
+   "west": 140.85,
+   "east": 141.75,
+   "south": 39.0833,
+   "north": 39.652,
+   "km_on_route": 191,
+   "first_km": 536.5,
+   "stays": [
+    "水沢",
+    "花巻"
+   ]
+  },
+  {
+   "id": "large-010",
+   "region": "本州",
+   "west": 140.85,
+   "east": 141.75,
+   "south": 39.652,
+   "north": 40.216,
+   "km_on_route": 181,
+   "first_km": 632.5,
+   "stays": [
+    "盛岡",
+    "沼宮内"
+   ]
+  },
+  {
+   "id": "large-011",
+   "region": "本州",
+   "west": 140.85,
+   "east": 141.75,
+   "south": 40.216,
+   "north": 40.7753,
+   "km_on_route": 190.5,
+   "first_km": 722,
+   "stays": [
+    "福岡",
+    "五戸",
+    "七戸",
+    "三戸",
+    "一戸"
+   ]
+  },
+  {
+   "id": "large-012",
+   "region": "本州",
+   "west": 140.85,
+   "east": 141.75,
+   "south": 40.7753,
+   "north": 41.33,
+   "km_on_route": 94.5,
+   "first_km": 816.5,
+   "stays": [
+    "野辺地",
+    "小湊"
+   ]
+  },
+  {
+   "id": "large-013",
+   "region": "本州",
+   "west": 139.95,
+   "east": 140.85,
+   "south": 40.7753,
+   "north": 41.33,
+   "km_on_route": 176,
+   "first_km": 863.5,
+   "stays": [
+    "青森",
+    "平舘",
+    "三厩"
+   ]
+  },
+  {
+   "id": "large-014",
+   "region": "蝦夷地",
+   "west": 139.95,
+   "east": 140.85,
+   "south": 41.33,
+   "north": 41.88,
+   "km_on_route": 231,
+   "first_km": 981.5,
+   "stays": [
+    "吉岡",
+    "福島",
+    "木古内",
+    "箱館",
+    "茂辺地",
+    "知内",
+    "松前"
+   ],
+   "same_as_prototype": true
+  },
+  {
+   "id": "large-015",
+   "region": "蝦夷地",
+   "west": 139.95,
+   "east": 140.85,
+   "south": 41.88,
+   "north": 42.4253,
+   "km_on_route": 163.5,
+   "first_km": 1084.5,
+   "stays": [
+    "大野",
+    "鷲ノ木",
+    "山越内"
+   ]
+  },
+  {
+   "id": "large-016",
+   "region": "蝦夷地",
+   "west": 139.95,
+   "east": 140.85,
+   "south": 42.4253,
+   "north": 42.9659,
+   "km_on_route": 135.5,
+   "first_km": 1165.5,
+   "stays": [
+    "長万部",
+    "礼文華",
+    "虻田"
+   ]
+  },
+  {
+   "id": "large-017",
+   "region": "蝦夷地",
+   "west": 140.85,
+   "east": 141.75,
+   "south": 42.4253,
+   "north": 42.9659,
+   "km_on_route": 154,
+   "first_km": 1233.5,
+   "stays": [
+    "白老",
+    "勇払"
+   ]
+  },
+  {
+   "id": "large-018",
+   "region": "蝦夷地",
+   "west": 140.85,
+   "east": 141.75,
+   "south": 41.88,
+   "north": 42.4253,
+   "km_on_route": 91,
+   "first_km": 1241.5,
+   "stays": [
+    "室蘭",
+    "幌別",
+    "絵鞆"
+   ]
+  },
+  {
+   "id": "large-019",
+   "region": "蝦夷地",
+   "west": 141.75,
+   "east": 142.65,
+   "south": 42.4253,
+   "north": 42.9659,
+   "km_on_route": 112,
+   "first_km": 1344,
+   "stays": [
+    "門別"
+   ]
+  },
+  {
+   "id": "large-020",
+   "region": "蝦夷地",
+   "west": 141.75,
+   "east": 142.65,
+   "south": 41.88,
+   "north": 42.4253,
+   "km_on_route": 99,
+   "first_km": 1400,
+   "stays": [
+    "新冠",
+    "三石"
+   ]
+  },
+  {
+   "id": "large-021",
+   "region": "蝦夷地",
+   "west": 142.65,
+   "east": 143.55,
+   "south": 41.88,
+   "north": 42.4253,
+   "km_on_route": 283.5,
+   "first_km": 1449.5,
+   "stays": [
+    "向別",
+    "様似",
+    "幌泉",
+    "猿留",
+    "広尾"
+   ]
+  },
+  {
+   "id": "large-022",
+   "region": "蝦夷地",
+   "west": 142.65,
+   "east": 143.55,
+   "south": 42.4253,
+   "north": 42.9659,
+   "km_on_route": 82,
+   "first_km": 1591.5,
+   "stays": [
+    "当縁"
+   ]
+  },
+  {
+   "id": "large-023",
+   "region": "蝦夷地",
+   "west": 143.55,
+   "east": 144.45,
+   "south": 42.4253,
+   "north": 42.9659,
+   "km_on_route": 163,
+   "first_km": 1632.5,
+   "stays": [
+    "大津",
+    "尺別",
+    "白糠"
+   ]
+  },
+  {
+   "id": "large-024",
+   "region": "蝦夷地",
+   "west": 143.55,
+   "east": 144.45,
+   "south": 42.9659,
+   "north": 43.5018,
+   "km_on_route": 73,
+   "first_km": 1713,
+   "stays": [
+    "クスリ"
+   ]
+  },
+  {
+   "id": "large-025",
+   "region": "蝦夷地",
+   "west": 144.45,
+   "east": 145.35,
+   "south": 42.4253,
+   "north": 42.9659,
+   "km_on_route": 72.5,
+   "first_km": 1750.5,
+   "stays": [
+    "昆布森"
+   ]
+  },
+  {
+   "id": "large-026",
+   "region": "蝦夷地",
+   "west": 144.45,
+   "east": 145.35,
+   "south": 42.9659,
+   "north": 43.5018,
+   "km_on_route": 215,
+   "first_km": 1781,
+   "stays": [
+    "仙鳳趾",
+    "厚岸",
+    "ノコベリベツ",
+    "姉別",
+    "西別"
+   ]
+  }
+ ]
+}

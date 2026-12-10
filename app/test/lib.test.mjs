@@ -107,3 +107,37 @@ test('書き出し→読み込みで元に戻る・おかしいファイルは�
   assert.throws(() => L.importJson(L.exportJson({ ...state, settings: { ...state.settings, strideCm: 0 } })));
   assert.throws(() => L.importJson('not json'));
 });
+
+test('往復の道: 帰路の点は km の位置に付く(投影しない)', () => {
+  const line = [[140, 41], [140.1, 41], [140.2, 41]];
+  const geo = { features: [
+    { geometry: { type: 'LineString', coordinates: [...line, [140.1, 41.0001], [140, 41.0001]] }, properties: {} },
+    { geometry: { type: 'Point', coordinates: [140.1, 41] }, properties: { name: 'A', kind: '宿泊地', km: 8.4 } },
+    { geometry: { type: 'Point', coordinates: [140.1, 41] }, properties: { name: 'A', kind: '宿泊地', km: 25.2 } },
+  ] };
+  const r = L.buildRoute(geo);
+  assert.deepEqual(r.places.map(p => p.at), [8.4, 25.2]);
+});
+
+test('本番のデータ(data/chapter1): 地点の km、往路と帰路の箱館', () => {
+  const g = JSON.parse(readFileSync(new URL('../../data/chapter1/route.geojson', import.meta.url), 'utf8'));
+  const r = L.buildRoute(g);
+  const lineProps = g.features.find(f => f.geometry.type === 'LineString').properties;
+  near(r.total, lineProps.total_km, lineProps.total_km * 0.002, '線の長さとデータの total_km');
+  for (let i = 1; i < r.places.length; i++) assert.ok(r.places[i].order > r.places[i - 1].order, '行程の順のまま');
+  const hako = r.places.filter(p => p.name === '箱館');
+  assert.ok(hako.length >= 2, '箱館は2回以上');
+  assert.ok(hako[1].at - hako[0].at > 100, `往路と帰路が別の位置: ${hako.map(p => p.at)}`);
+  // km の位置の緯度経度は、その点の座標とほぼ同じ(船で着いた点も含めて 1km 以内)
+  for (const p of r.places) assert.ok(L.haversineKm(L.pointAt(r, p.at), p.coord) < 1, `${p.name} ${p.at}km`);
+});
+
+test('札の重なり: 優先の高い札を残し、重なる札は捨てる', () => {
+  const kept = L.pickLabels([
+    { id: 'a', sx: 100, sy: 100, h: 50, prio: 1 },
+    { id: 'b', sx: 110, sy: 120, h: 50, prio: 5 },  // a と重なる、優先が高い
+    { id: 'c', sx: 140, sy: 100, h: 50, prio: 1 },  // 横に離れている
+    { id: 'd', sx: 110, sy: 200, h: 50, prio: 1 },  // 縦に離れている
+  ]);
+  assert.deepEqual(kept.map(k => k.id).sort(), ['b', 'c', 'd']);
+});

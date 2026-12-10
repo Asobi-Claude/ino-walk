@@ -25,7 +25,11 @@ python -m http.server 8000
 | `sw.js` `manifest.webmanifest` `icon.svg` | PWA(ホーム画面に置ける、オフラインでも前に開いた物は出る) |
 | `chapters.json` | 章の一覧と、各章のデータの場所 |
 | `maps/` | 小図・中図・大図の絵(**仮置き**: `proto/painted/` を 1400px の JPEG にしたもの)と、座標の式の JSON(`proto/basemaps/` の写し) |
-| `sample/stories.json` | 名産・エピソードの**仮のカード** |
+| `sample/stories.json` | 名産・エピソードの**仮のカード**(中身ができたら差しかえる) |
+
+## 出典の表示
+
+地図の下に「地図の絵: 国土地理院の標高タイル・ベクトルタイルを加工」「道の線: © OpenStreetMap contributors(ODbL)」を出している。道の線(data/chapter1/route.geojson)は OSM 由来なので、公開するときはこのデータ自体も ODbL で提供する(data/chapter1/README.md)。
 
 ## 決まりごと
 
@@ -37,20 +41,20 @@ python -m http.server 8000
 
 ## データの形(data/chapter1/ を作る担当へ)
 
-`chapters.json` の1項目が1章。今は仮の道を指しているので、データができたら `route` と `stories` を `../data/chapter1/…` に向けかえるだけでよい。
+`chapters.json` の1項目が1章。今は `data/chapter1/` の本番の道を指している。
 
 ```jsonc
 {
   "id": "chapter1",
   "title": "第1次測量・蝦夷地編",
   "route": "../data/chapter1/route.geojson",
-  "stories": "../data/chapter1/stories.json",
-  "maps": { "small": "maps/small.json", "mid": "maps/mid.json", "large": "maps/large.json" },
-  // 省略できる。図ごとに札を出す地名と、札を点の左右どちらに出すか("" = 上, "west", "east")。
-  // 省略すると、小図は札なし、中図・大図は宿泊地と終点すべて
-  "labels": { "mid": { "箱館": "east", "松前": "west" } }
+  "candidates": "../data/chapter1/candidates.json",  // カードを出す場所
+  "stories": "sample/stories.json",                    // 省略できる。カードの中身
+  "maps": { "small": "maps/small.json", "mid": "maps/mid.json", "large": "maps/large.json" }
 }
 ```
+
+札(朱色の地名)は、出発・終点・宿泊地(泊数の多い順)から、画面の上で重ならないものだけを自動で出す。重なる札は拡大した図でだけ出る。開いたときの図は、今いる所が入っているいちばん細かい図。
 
 ### route.geojson(`proto/route/ino1800_hakodate_matsumae.geojson` と同じ形)
 
@@ -60,22 +64,26 @@ python -m http.server 8000
 | 項目 | 必須 | 意味 |
 | --- | --- | --- |
 | `name` | ○ | 札・画面に出す名前(今の表記でも昔の表記でも、画面に出したい方) |
-| `kind` | ○ | `宿泊地` / `通過点` / `終点`。「次の宿場」は `宿泊地` と `終点` だけを数える |
+| `kind` | ○ | `出発` / `宿泊地` / `通過点` / `終点`。「次の宿場」は `宿泊地` と `終点` だけを数える。札は `通過点` 以外 |
+| `km` | ○ | 起点からの道のり(km)。地点の位置はこの値をそのまま使う(往路と帰路で同じ地名が出るため、線への投影はしない。km の無い古いデータだけ投影する) |
+| `nights` | | 宿泊地の泊数。多いほど札を優先して出す |
 | `old_name` `certainty` `note` `outbound_stay_date` ほか | | アプリは使わない(確かめ用にそのまま持っておいてよい) |
 
-- 地点の「道の上の位置」は、アプリが点にいちばん近い線の上の位置を計算する。点は線の頂点に置くのがいちばん確実。
-- 線を通る順(往路と帰路など)は線の並びで決める。同じ所を2回通る道なら、地点も2つ置く。
+- 線を通る順(往路と帰路など)は線の並びで決める。同じ所を2回通る道なら、地点も2つ置く(`km` が違う)。
 
-### stories.json(名産とエピソードのカード)
+### candidates.json(カードを出す場所)と stories.json(カードの中身)
+
+- candidates.json の形は `data/chapter1/README.md` のとおり(`name`, `km`, `visit` を使う)。いちばん最近通った候補地(`km` <= 今の位置)のカードを出す。
+- stories.json:
 
 ```json
 [
-  { "place": "木古内", "kind": "名産", "title": "…", "sub": "一行の説明", "body": "本文", "sources": ["出典1", "出典2"] }
+  { "place": "木古内", "visit": 1, "kind": "名産", "title": "…", "sub": "一行の説明", "body": "本文", "sources": ["出典1", "出典2"] }
 ]
 ```
 
-- `place` は route の地点の `name` と同じ文字にする。`kind` は `名産` か `エピソード`(画面に「木古内の名産」と出る)。
-- いちばん最近通った地点のうち、カードのある所のカードを出す。
+- `place` は候補地の `name` と同じ文字にする。`visit` は何回目に通ったときか(省略すると何回目でも出す)。`kind` は `名産` か `エピソード`(画面に「木古内の名産」と出る)。
+- 中身の無い候補地は、地名だけのカード(「名産とエピソードは準備中です」)を出す。
 
 ### 地図の JSON(`maps/*.json`)
 
@@ -94,6 +102,7 @@ python -m http.server 8000
 ## 残っていること
 
 - オーナーの実機での確かめ: 自動ログイン、取り込み、出どころの比べ(上の件)、スマホ(Android Chrome)でのボタン無しログインが止められるか。
-- data/chapter1/ ができたら `chapters.json` を向けかえる。蝦夷地編の大図・中図の絵ができたら `maps/` を差しかえる(中図の札の重なりは、絵と地点が決まってから `labels` で直す)。
+- 絵は今も道南の試作の3枚だけ。本州の道を歩いている間は小図に出る。全行程に要る枚数は `data/chapter1/largemaps.json` `midmaps.json`(`node data/chapter1/frames.mjs` で作る)。1章に何枚もの大図を切りかえる作り(chapters.json の maps を枠の一覧にする)はまだ無い。
+- 船の区間(三厩〜吉岡、松前〜三厩 計64km)も歩数で進む。
 - 公開するとき: GitHub Pages の生成元(`https://<ユーザー名>.github.io`)を Google Cloud に足す。公開リポジトリはオーナーの OK を取ってから。
 - 2章目以降へ続ける仕組み(今は1章で止まる)。

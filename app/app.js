@@ -9,7 +9,7 @@ const fmtKm = km => `${km < 10 ? km.toFixed(1) : Math.round(km).toLocaleString()
 const fmtDay = k => { const d = L.parseDay(k); return `${d.getMonth() + 1}/${d.getDate()}`; };
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 
-let state, chapter, route, stories, mapName = 'large', period = 'week';
+let state, chapter, route, stories, candidates, mapName = 'large', period = 'week';
 const metas = {};
 
 // ---- 歩数の取り込み ----
@@ -105,15 +105,15 @@ function render() {
   $('source').value = s.sourceFamily;
 }
 
-// 着いた所(名産・話のある、いちばん最近通った地点)のカード
+// いちばん最近通った候補地(candidates.json)のカード。名産・話がまだ無い所は地名だけ
 function renderStories(w) {
-  const passed = route.places.filter(p => p.at <= w.pos).reverse();
-  const place = passed.find(p => stories.some(x => x.place === p.name));
-  const list = place ? stories.filter(x => x.place === place.name) : [];
+  const place = candidates.filter(c => c.km <= w.pos).at(-1);
+  if (!place) { $('stories').innerHTML = '<div class="story empty">最初の町に着くと、ここにカードが出ます</div>'; return; }
+  const list = stories.filter(x => x.place === place.name && (x.visit == null || x.visit === place.visit));
   $('stories').innerHTML = list.length
-    ? list.map((x, i) => `<button type="button" class="story" data-i="${stories.indexOf(x)}">
+    ? list.map(x => `<button type="button" class="story" data-i="${stories.indexOf(x)}">
         <span class="k">${esc(place.name)}の${esc(x.kind)}</span><h3>${esc(x.title)}</h3><p>${esc(x.sub || '')}</p></button>`).join('')
-    : '<div class="story empty">名産のある町に着くと、ここにカードが出ます</div>';
+    : `<div class="story"><span class="k">${place.visit > 1 ? 'ふたたび' : ''}着いた所</span><h3>${esc(place.name)}</h3><p>名産とエピソードは準備中です</p></div>`;
 }
 
 function renderPeriod() {
@@ -146,21 +146,25 @@ async function renderMap(pos) {
   $('mapImg').alt = `${m.title}の絵地図`;
   const svg = $('mapSvg');
   svg.setAttribute('viewBox', `0 0 ${m.width} ${m.height}`);
-  const u = m.width / 400; // 画面で 1px にあたる太さ(幅 400px くらいで見る前提)
+  const u = m.width / ($('map').clientWidth || 400); // 画面の 1px にあたる絵の px
   const pts = line => line.map(c => toPx(m, c).map(v => v.toFixed(1)).join(',')).join(' ');
   const [fx, fy] = toPx(m, L.pointAt(route, pos));
-  const labels = chapter.labels?.[name];
-  const tagged = route.places.filter(p => labels ? p.name in labels : (name !== 'small' && ['宿泊地', '終点'].includes(p.kind)));
+  // 札は出発・終点・宿泊地(泊数の多い順)。画面で重なる札は出さない(拡大した図でだけ出る)
+  const tagged = L.pickLabels(route.places
+    .filter(p => p.kind !== '通過点')
+    .map(p => { const [x, y] = toPx(m, p.coord); return { p, x, y, sx: x / u, sy: y / u, h: p.name.length * 16 + 12,
+      prio: p.kind === '宿泊地' ? p.nights || 1 : 1000 }; })
+    .filter(t => t.x >= 0 && t.y >= 0 && t.x <= m.width && t.y <= m.height));
   svg.innerHTML = `
     <polyline points="${pts(route.line)}" fill="none" stroke="#fbf4e2" stroke-width="${4 * u}" stroke-linejoin="round" opacity=".8"/>
     <polyline points="${pts(route.line)}" fill="none" stroke="#8f2a1a" stroke-width="${1.6 * u}" stroke-dasharray="${5 * u} ${4 * u}" stroke-linejoin="round" opacity=".7"/>
     <polyline points="${pts(L.lineUpTo(route, pos))}" fill="none" stroke="#c8402a" stroke-width="${3.2 * u}" stroke-linejoin="round" stroke-linecap="round"/>
-    ${tagged.map(p => { const [x, y] = toPx(m, p.coord); return `<circle cx="${x}" cy="${y}" r="${3.5 * u}" fill="#c8402a" stroke="#2b2118" stroke-width="${u}"/>`; }).join('')}
+    ${tagged.map(({ x, y }) => { return `<circle cx="${x}" cy="${y}" r="${3.5 * u}" fill="#c8402a" stroke="#2b2118" stroke-width="${u}"/>`; }).join('')}
     <g transform="translate(${fx} ${fy}) scale(${u})">${FIGURE}</g>`;
   document.querySelectorAll('#map .tag').forEach(e => e.remove());
-  for (const p of tagged) {
-    const [x, y] = toPx(m, p.coord), el = document.createElement('div');
-    el.className = `tag ${labels?.[p.name] || ''}`;
+  for (const { p, x, y } of tagged) {
+    const el = document.createElement('div');
+    el.className = 'tag';
     el.textContent = p.name;
     el.style.left = `${x / m.width * 100}%`;
     el.style.top = `${y / m.height * 100}%`;
@@ -257,10 +261,16 @@ const fresh = () => ({ settings: { ...L.DEFAULT_SETTINGS, startDate: L.dayKey() 
 async function main() {
   [state, [chapter]] = await Promise.all([store.load(), fetch('chapters.json').then(r => r.json())]);
   if (!state) { state = fresh(); await store.save(state); }
-  [route, stories] = await Promise.all([
+  [route, candidates, stories] = await Promise.all([
     fetch(chapter.route).then(r => r.json()).then(L.buildRoute),
-    fetch(chapter.stories).then(r => r.json()),
+    fetch(chapter.candidates).then(r => r.json()).then(c => c.sort((a, b) => a.km - b.km)),
+    chapter.stories ? fetch(chapter.stories).then(r => r.json()) : [],
   ]);
+  // 最初に出す図: 今いる所が入っている、いちばん細かい図
+  await Promise.all(Object.keys(chapter.maps).map(async n => { metas[n] ||= await (await fetch(chapter.maps[n])).json(); }));
+  const [lon, lat] = L.pointAt(route, Math.min(L.kmThrough(state, L.dayKey()), route.total));
+  mapName = ['large', 'mid', 'small'].find(n => { const b = metas[n]?.bounds; return b && lon >= b.west && lon <= b.east && lat >= b.south && lat <= b.north; }) || 'small';
+  document.querySelectorAll('.tabs .chip').forEach(x => x.setAttribute('aria-pressed', x.dataset.map === mapName));
   bind();
   render();
   if (!DEV) importFromGoogle(true);
