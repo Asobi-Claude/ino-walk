@@ -1,0 +1,864 @@
+{
+ "batch": 5,
+ "description": "伊能歩記 第1章(蝦夷地編・第1次測量) 名産・エピソード下書き 第5弾 (121〜150番目)",
+ "range": [
+  120,
+  149
+ ],
+ "count": 30,
+ "items": [
+  {
+   "index": 121,
+   "place": "湧洞",
+   "old_name": "ユウトウ",
+   "kind": "通過点",
+   "km": 2160.0,
+   "date": "1800-10-07",
+   "diary": true,
+   "specialty": {
+    "title": "豊頃の畑作と大津の漁",
+    "era": "現在",
+    "sub": "馬鈴薯・テンサイ・小麦・豆と、サケ・ホッキの町",
+    "body": "湧洞のある豊頃町は、畑作と酪農、漁業が盛んな町です。畑では馬鈴薯、テンサイ、小麦、豆、大根などを作り、大津漁港を拠点とする漁業ではサケ、カニ、ホッキ貝、シシャモなどがとれます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/豊頃町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 122,
+   "place": "当縁",
+   "old_name": "トウブイ",
+   "kind": "宿泊地",
+   "km": 2176.5,
+   "date": "1800-10-07",
+   "diary": true,
+   "specialty": {
+    "title": "大樹町の酪農と乳製品",
+    "era": "現在",
+    "sub": "雪印メグミルクの工場がある酪農の町",
+    "body": "トウブイ(当縁)のあった大樹町は、酪農と漁業を基幹産業とする町です。町内には雪印メグミルク(旧雪印乳業)の大樹工場が置かれ、十勝の牛乳が乳製品に加工されています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/大樹町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "トカチ場所の中の当縁",
+    "body": "江戸時代の当縁の地域は松前藩が開いたトカチ場所に含まれ、海ぞいには箱館から千島方面へ向かう道が通っていました。寛政11年(1799)には国防のため幕府の直轄地となり、忠敬は翌寛政12年(1800)の往きにトウブイの仮屋に2泊、帰りに1泊しています。明治2年(1869)には、この地域に当縁郡が置かれました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/当縁郡",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=84",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=85",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=119"
+    ]
+   },
+   "now": {
+    "title": "宇宙のまちづくりの大樹町",
+    "body": "当縁は今の大樹町の大字「当縁村」として名を残し、町内には当縁湿原や生花苗沼などの海岸の湿原や沼があります。大樹町は「宇宙のまちづくり」を掲げ、大樹町多目的航空公園でJAXAや大学などが実験を行っています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/大樹町"
+    ]
+   }
+  },
+  {
+   "index": 123,
+   "place": "豊似",
+   "old_name": "豊似",
+   "kind": "通過点",
+   "km": 2200.4,
+   "date": "1800-10-08",
+   "diary": false,
+   "specialty": {
+    "title": "広尾の酪農と畑作",
+    "era": "現在",
+    "sub": "牧草地の広がる十勝の南の農業",
+    "body": "豊似は広尾町の内陸の地区です。広尾町は漁業とならんで農業(畑作)と酪農を基幹産業としていて、内陸には牧草地が広がり、野塚の丸山はまわりをすべて牧草地に囲まれています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/広尾町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 124,
+   "place": "広尾",
+   "old_name": "広尾",
+   "kind": "宿泊地",
+   "km": 2214.4,
+   "date": "1800-10-08",
+   "diary": true,
+   "specialty": {
+    "title": "サンタランドの「ひろおサンタカード」",
+    "era": "現在",
+    "sub": "オスロ市認定のサンタランドから届くカード",
+    "body": "広尾町はノルウェーのオスロ市から認定された国内でただ一つの「サンタランド」です。町から心温まるカードが届く「ひろおサンタカード」の事業では、申込金の一部で児童養護施設の子どもたちに贈り物をする取り組みも行われています。",
+    "sources": [
+     "https://www.chisou.go.jp/tiiki/tiikisaisei/nintei_furusato/plan/01642.pdf"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 125,
+   "place": "猿留",
+   "old_name": "猿留",
+   "kind": "宿泊地",
+   "km": 2240.7,
+   "date": "1800-10-09",
+   "diary": true,
+   "specialty": {
+    "title": "えりもの松川かれい「王蝶」",
+    "era": "現在",
+    "sub": "活〆で届けるえりも産の白身の高級魚",
+    "body": "えりも漁協は、白身の高級魚といわれる松川カレイを、活〆にして「王蝶(おうちょう)」のブランド名で出しています。身は肉厚でほどよく脂がのり、甘さとコリコリした食感が特徴で、刺身のほか煮付けやムニエルでも好まれます。",
+    "sources": [
+     "https://hokkaido-hidaka-kankonavi.com/local-specialty/product/えりも産・活〆松川かれい（王蝶）/"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 126,
+   "place": "庶野",
+   "old_name": "庶野",
+   "kind": "通過点",
+   "km": 2258.4,
+   "date": "1800-10-10",
+   "diary": false,
+   "specialty": {
+    "title": "えりもの春ウニ",
+    "era": "現在",
+    "sub": "「ガンゼ」と呼ばれるエゾバフンウニ",
+    "body": "えりも町では、地元で「ガンゼ」とも呼ばれるエゾバフンウニが主に水揚げされます。えりも沖は北海道でも指おりのウニ漁場で、海藻をたくさん食べて育ったウニは身がぎっしり詰まり、磯の香りと甘みが評判です。毎年4月下旬には「春うに」を味わう「えりもうに祭り」が開かれてきました。",
+    "sources": [
+     "https://hokkaido-hidaka-kankonavi.com/local-specialty/product/テスト/"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 127,
+   "place": "幌泉",
+   "old_name": "幌泉",
+   "kind": "宿泊地",
+   "km": 2278.4,
+   "date": "1800-10-10",
+   "diary": true,
+   "specialty": {
+    "title": "えりものトキシラズ",
+    "era": "現在",
+    "sub": "5月〜7月上旬に揚がる脂ののった鮭",
+    "body": "えりも沖で5月から7月上旬ごろに定置網でとれるトキ鮭(トキシラズ)は、白子や卵が未成熟なため脂のりがとてもよい鮭です。季節外れにやって来ることから「時知らず」と呼ばれ、漁獲量が少ない貴重な鮭として、塩焼きや刺身、バター焼きで味わわれます。",
+    "sources": [
+     "https://hokkaido-hidaka-kankonavi.com/local-specialty/product/えりも産冷凍トキ鮭（トキシラズ）/"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 128,
+   "place": "幌満",
+   "old_name": "ホロマンベツ",
+   "kind": "通過点",
+   "km": 2293.2,
+   "date": "1800-10-11",
+   "diary": true,
+   "specialty": {
+    "title": "冬島のふのり・まつも",
+    "era": "現在",
+    "sub": "磯の香りとコリコリした食感の海藻",
+    "body": "幌満の西どなり、様似町冬島の浜では、えりも漁協冬島支所がふのりやまつもを乾燥させて出しています。どちらも磯の香りとコリコリした食感が特長の海藻で、味噌汁やそば・うどんの具、酢の物などに使われます。",
+    "sources": [
+     "https://hokkaido-hidaka-kankonavi.com/local-specialty/product/乾燥ふのり・乾燥まつも/",
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok031.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 129,
+   "place": "様似",
+   "old_name": "様似",
+   "kind": "宿泊地",
+   "km": 2305.9,
+   "date": "1800-10-11",
+   "diary": true,
+   "specialty": {
+    "title": "様似の真つぶ つぼ焼き",
+    "era": "現在",
+    "sub": "様似の昆布と鮭の魚醤で煮る真つぶ",
+    "body": "様似町の水産会社は、日高沖で揚がった最高級品の真つぶを、火を通しても柔らかく食べられるようにつぼ焼き用に加工しています。様似産の昆布と鮭の魚醤のだしを殻に入れて煮ることで、磯の香りとうま味を楽しめるつぼ焼きセットになっています。",
+    "sources": [
+     "https://hokkaido-hidaka-kankonavi.com/local-specialty/product/真つぶ-つぼ焼き/"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 130,
+   "place": "向別",
+   "old_name": "ムクチ",
+   "kind": "宿泊地",
+   "km": 2326.3,
+   "date": "1800-10-13",
+   "diary": true,
+   "specialty": {
+    "title": "浦河の「切り込み」",
+    "era": "現在",
+    "sub": "浦河沖の魚を塩と糀で漬けた発酵食品",
+    "body": "「切り込み(塩糀漬け)」は、日持ちしない鮮魚を塩と糀で漬けこんで保存しやすくした発酵海鮮食品です。浦河では浦河沖の新鮮な魚を使って一つ一つ手作りされ、酒の肴やご飯のお供にされています。",
+    "sources": [
+     "https://hokkaido-hidaka-kankonavi.com/local-specialty/product/切り込み/"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 131,
+   "place": "荻伏",
+   "old_name": "荻伏",
+   "kind": "通過点",
+   "km": 2337.7,
+   "date": "1800-10-14",
+   "diary": false,
+   "specialty": {
+    "title": "浦河の陸上養殖「蝦夷あわび」",
+    "era": "現在",
+    "sub": "完全閉鎖式の陸上養殖で育てたアワビの缶詰",
+    "body": "荻伏のある浦河町では、完全閉鎖式の陸上養殖で蝦夷あわびが育てられています。そのアワビをオリーブオイルとガーリックのアヒージョやバターソテー、白ワイン煮などに仕上げた缶詰が作られています。",
+    "sources": [
+     "https://hokkaido-hidaka-kankonavi.com/local-specialty/product/蝦夷あわび缶/"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 132,
+   "place": "三石",
+   "old_name": "三石",
+   "kind": "宿泊地",
+   "km": 2349.4,
+   "date": "1800-10-14",
+   "diary": true,
+   "specialty": {
+    "title": "元祖三石羊羹",
+    "era": "現在",
+    "sub": "十勝産小豆の自家製餡で練り上げたこしあんの羊羹",
+    "body": "三石の本町にある菓子店の「元祖三石羊羹」は、十勝産の小豆で作った自家製のこしあんを、添加物を使わずに練り上げた羊羹です。上品な甘さとなめらかな舌ざわりが特徴で、町には昆布を使った三石昆布羊羹や三石昆布もなかもあります。",
+    "sources": [
+     "https://hokkaido-hidaka-kankonavi.com/local-specialty/product/元祖三石羊羹/",
+     "https://hokkaido-hidaka-kankonavi.com/local-specialty/product/三石昆布羊羹（小豆餡・白餡）/"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 133,
+   "place": "静内",
+   "old_name": "静内",
+   "kind": "通過点",
+   "km": 2372.0,
+   "date": "1800-10-15",
+   "diary": false,
+   "specialty": {
+    "title": "しずない産ミニトマト「太陽の瞳」",
+    "era": "現在",
+    "sub": "軽種馬の堆肥で土づくりをするミニトマト",
+    "body": "静内のミニトマト「太陽の瞳」は、夏の涼しい気候と、軽種馬(競走馬)の生産で出る堆肥を生かした土づくりで育てられています。環境にやさしい農業を実践するエコファーマーの認定を受け、糖度と酸味のバランスがとれた味が特徴です。",
+    "sources": [
+     "https://hokkaido-hidaka-kankonavi.com/local-specialty/product/しずない産ミニトマト「太陽の瞳」/"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "壁のない新しい家で寒い夜",
+    "sub": "寛政12年8月27日、静内の先、新冠の新宅に泊まる",
+    "body": "寛政12年(1800)8月27日、三石を発った忠敬一行は、静内のあたりを過ぎてウセナイで昼食をとり、新冠に泊まりました。宿は「新宅」でしたが、日記には、粗く建てただけで造作も壁もない所に泊まり、夜はたいへん寒かったと記されています。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=127",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 134,
+   "place": "厚賀",
+   "old_name": "アツベツ",
+   "kind": "通過点",
+   "km": 2391.6,
+   "date": "1800-10-16",
+   "diary": true,
+   "specialty": {
+    "title": "日高町のタコとたこ飯",
+    "era": "現在",
+    "sub": "道内トップクラスの漁獲高を誇るタコ",
+    "body": "厚賀のある日高町は、タコの漁獲高が北海道内でもトップクラスです。地元のタコは町内の飲食店で出されるほか、たこ焼きそっくりのコロッケ「タコロッケ」や、タコのうま味がしみこんだ炊き込みご飯「たこ飯」にも使われています。",
+    "sources": [
+     "https://hokkaido-hidaka-kankonavi.com/local-specialty/product/タコ/",
+     "https://hokkaido-hidaka-kankonavi.com/local-specialty/product/たこ飯/"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 135,
+   "place": "門別",
+   "old_name": "サルモン別",
+   "kind": "宿泊地",
+   "km": 2404.8,
+   "date": "1800-10-16",
+   "diary": true,
+   "specialty": {
+    "title": "元祖 日高ジンギスカンと「馬舞米」",
+    "era": "現在",
+    "sub": "やわらかいラム肉のジンギスカンと優駿の里のお米",
+    "body": "門別のある日高町の富川では、厚さ5mmのやわらかいラム肉をオリジナルのたれに漬けこんだ「元祖 日高ジンギスカン」が作られています。また、JAもんべつのお米(ななつぼし)には、北海道弁の「おいしいよ」と、元気な馬が天を舞う姿を重ねた「馬舞米」という名前が付けられています。",
+    "sources": [
+     "https://hokkaido-hidaka-kankonavi.com/local-specialty/product/元祖　日高ジンギスカン/",
+     "https://hokkaido-hidaka-kankonavi.com/local-specialty/product/馬舞米/"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 136,
+   "place": "鵡川",
+   "old_name": "ムカワ",
+   "kind": "通過点",
+   "km": 2424.7,
+   "date": "1800-10-17",
+   "diary": true,
+   "specialty": {
+    "title": "鵡川シシャモを守る漁",
+    "era": "現在",
+    "sub": "遡上のピークの前に漁を打ち切る資源管理",
+    "body": "シシャモは約1か月の漁期の間にも魚体が変わる繊細な魚で、鵡川漁協は魚に合わせた干し加減で干したものを厳選しています。貴重な資源を守るため、川をきれいにする活動や人工ふ化に取り組み、道立の研究機関と協力して、遡上のピークと予測される日の前日に漁を打ち切っています。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok028.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 137,
+   "place": "勇払",
+   "old_name": "勇払",
+   "kind": "宿泊地",
+   "km": 2452.1,
+   "date": "1800-10-17",
+   "diary": true,
+   "specialty": {
+    "title": "苫小牧のマツカワ(王鰈)",
+    "era": "現在",
+    "sub": "活かしたまま港へ持ち帰る幻の高級魚",
+    "body": "苫小牧では、幻の高級魚といわれるマツカワ(王鰈)を、生きたまま港へ持ち帰って活魚や活締めにし、全道・全国へ出しています。苫小牧の海ではホッキ貝のほかにも秋サケ、スケトウダラ、毛ガニ、カレイ類など、年間100種類以上の魚が揚がります。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok027.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 138,
+   "place": "糸井",
+   "old_name": "コイトイ",
+   "kind": "通過点",
+   "km": 2471.3,
+   "date": "1800-10-18",
+   "diary": true,
+   "specialty": {
+    "title": "苫小牧の大ぶりなホッキ貝",
+    "era": "現在",
+    "sub": "9cm以上だけをとる水揚げ日本一のブランド",
+    "body": "苫小牧のホッキ貝は水揚げ量日本一で、北海道の基準より大きい9cm以上の大ぶりなものだけをとる厳しい資源管理のもとで漁獲されています。地域団体商標やプライドフィッシュ、マリン・エコラベルの認定も受け、肉厚でうま味の強いブランド食材として親しまれています。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok027.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 139,
+   "place": "白老",
+   "old_name": "白老",
+   "kind": "宿泊地",
+   "km": 2488.3,
+   "date": "1800-10-18",
+   "diary": true,
+   "specialty": {
+    "title": "白老港の朝市夕市",
+    "era": "現在",
+    "sub": "いぶり中央漁協が開く旬の魚介の市",
+    "body": "白老・虎杖浜・登別の3つの漁協が2004年に合併してできたいぶり中央漁協は、毎年5月から11月にかけて、白老港と登別漁港で朝市夕市を開いています。地元でとれた旬の魚介類や加工品が売られ、浜の魅力を伝える場になっています。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok026.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 140,
+   "place": "虎杖浜",
+   "old_name": "虎杖浜",
+   "kind": "通過点",
+   "km": 2505.2,
+   "date": "1800-10-19",
+   "diary": false,
+   "specialty": {
+    "title": "虎杖浜たらこ",
+    "era": "現在",
+    "sub": "前浜のスケトウダラの卵を加工したブランドたらこ",
+    "body": "虎杖浜の前浜で10月から2月にとれるスケトウダラの卵を加工した「虎杖浜たらこ」は、白老を代表する名産品です。味付けの前に冷凍・解凍の工程がないため味わいがよいとされ、見た目のきれいさと魚卵のうま味が評判のブランド水産加工品です。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok026.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 141,
+   "place": "幌別",
+   "old_name": "幌別",
+   "kind": "宿泊地",
+   "km": 2516.0,
+   "date": "1800-10-19",
+   "diary": true,
+   "specialty": {
+    "title": "登別の浜のスケトウダラと毛ガニ",
+    "era": "現在",
+    "sub": "いぶり中央漁協の漁の中心",
+    "body": "幌別のある登別市の浜を受け持ついぶり中央漁協では、スケトウダラ、サケ、ホッキ、毛ガニなどが漁の中心です。スケトウダラの卵はたらこに加工され、「虎杖浜産タラコ」として高い知名度をもっています。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok026.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "大風雨の中、濡れながら幌別へ",
+    "sub": "寛政12年9月2日、幌別の会所に泊まる",
+    "body": "寛政12年(1800)9月2日、白老を発った忠敬一行は、大風雨に見舞われました。アイロで昼食をとった際に濡れた着物を干して体を温め、その後も雨に濡れながら進み、夕方の七ツ半を過ぎてからようやくホロヘツ(幌別)の会所に着いています。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=131"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "会所の置かれた幌別と、知られた温泉",
+    "body": "江戸後期の幌別には会所があり、忠敬は寛政12年(1800)9月2日、大風雨の中をここへたどり着いて泊まりました。近くの登別温泉は江戸時代から知られ、最上徳内の『蝦夷草紙』にも記されています。幌別の名は、幌別川のアイヌ語名「ポロペッ」(大きな川)に由来します。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/登別市",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=131"
+    ]
+   },
+   "now": {
+    "title": "登別市の市役所がある幌別",
+    "body": "幌別は、大正8年(1919)に幌別村・登別村・鷲別村が合併して役場が置かれた所で、今も登別市の市役所があります。町の名は長く幌別町でしたが、温泉で全国に名の通った「登別」へ昭和36年(1961)に改められました。市の東部の登別温泉・カルルス温泉は支笏洞爺国立公園に含まれています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/登別市"
+    ]
+   }
+  },
+  {
+   "index": 142,
+   "place": "東室蘭",
+   "old_name": "東室蘭",
+   "kind": "通過点",
+   "km": 2527.5,
+   "date": "1800-10-20",
+   "diary": false,
+   "specialty": {
+    "title": "室蘭漁協の多種多様な漁",
+    "era": "現在",
+    "sub": "北海道でとれる魚はほとんどとれる浜",
+    "body": "太平洋と内浦湾(噴火湾)に面する室蘭漁協では、ほたて養殖、刺網、篭漁、採介藻、さけ定置網、沖合底曳網と、多種多様な漁業が営まれています。北海道でとれる魚介類でとれない種類はないといえるほど、さまざまな魚介が揚がります。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok025.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 143,
+   "place": "絵鞆",
+   "old_name": "エトモ",
+   "kind": "宿泊地",
+   "km": 2540.3,
+   "date": "1800-10-20",
+   "diary": true,
+   "specialty": {
+    "title": "「鉄のまち」室蘭",
+    "era": "現在(明治後期から)",
+    "sub": "製鋼所と製鉄所が並ぶ北海道の重化学工業の町",
+    "body": "室蘭では明治後期に、日英3社の合弁で今の日本製鋼所室蘭製作所が、続いて今の日本製鉄北日本製鉄所室蘭地区が設けられ、「鉄のまち」として発展しました。東北・北海道を代表する重化学工業と港の町となり、今では工場の夜景も観光の見どころになっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/室蘭市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "エトモ場所と外国船の来た湾",
+    "body": "室蘭に和人が住みついたのは、1600年ごろの慶長年間に松前藩がアイヌとの取引のため「エトモ場所」を置いたのがはじまりです。寛政8年(1796)にはイギリス船プロビデンス号(ブロートン船長)が絵鞆に入港し、事故で亡くなった水兵を大黒島に葬りました。その4年後の寛政12年(1800)、忠敬は鷲別で小休してエトモの会所に入り、2泊しています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/室蘭市",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=132",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=133"
+    ]
+   },
+   "now": {
+    "title": "絵鞆半島と白鳥大橋の港町",
+    "body": "室蘭の市街は、太平洋と内浦湾の境に突き出た絵鞆半島と、そのつけ根の砂州を中心に広がっています。半島に抱かれた室蘭港は天然の良港で、港をまたぐ東日本最大のつり橋、白鳥大橋がかかっています。半島の外側に約14km続く断崖の海岸は、国の名勝「ピリカノカ」に指定されています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/室蘭市"
+    ]
+   }
+  },
+  {
+   "index": 144,
+   "place": "本輪西",
+   "old_name": "本輪西",
+   "kind": "通過点",
+   "km": 2556.7,
+   "date": "1800-10-22",
+   "diary": false,
+   "specialty": {
+    "title": "「むろらん産直市場」の旬の海産物",
+    "era": "現在",
+    "sub": "ホタテ・あわび・毛ガニ・ほっき貝・秋サケ",
+    "body": "室蘭漁協はオンラインショップ「むろらん産直市場」で、その時期にとれた旬の海産物を売っています。これまでにホタテ、あわび、毛ガニ、ほっき貝、秋サケなどを出し、道内外から注文を集めてきました。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok025.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 145,
+   "place": "紋鼈",
+   "old_name": "紋鼈",
+   "kind": "通過点",
+   "km": 2576.5,
+   "date": "1800-10-22",
+   "diary": false,
+   "specialty": {
+    "title": "噴火湾の赤ガレイ",
+    "era": "現在",
+    "sub": "産卵場でもある漁場でとれる身の締まったカレイ",
+    "body": "川からミネラルなどの養分が多く流れこむ噴火湾は、もともとカレイ類のよい漁場です。いぶり噴火湾漁協で揚がるカレイは身が引き締まって味がよいと評判で、特に産卵場でもある漁場でとれる赤ガレイは質がよく、おいしさが特筆ものとされています。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok024.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 146,
+   "place": "虻田",
+   "old_name": "虻田",
+   "kind": "宿泊地",
+   "km": 2589.5,
+   "date": "1800-10-22",
+   "diary": true,
+   "specialty": {
+    "title": "噴火湾のサクラマスとヒラメ",
+    "era": "現在",
+    "sub": "洞爺湖と有珠山のふもとの漁協の幸",
+    "body": "洞爺湖温泉と有珠山をかかえるいぶり噴火湾漁協では、ホタテのほか、サクラマスやヒラメ、イシガレイ、クロガシラ、タコ、サケなど、さまざまな魚介がとれます。季節によってはアンコウやカスベが揚がることもあります。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok024.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 147,
+   "place": "礼文華",
+   "old_name": "礼文華",
+   "kind": "宿泊地",
+   "km": 2610.9,
+   "date": "1800-10-23",
+   "diary": true,
+   "specialty": {
+    "title": "道の駅とようらの冬の活ホタテ・活カキ",
+    "era": "現在",
+    "sub": "噴火湾ぞいの道の駅の直売",
+    "body": "噴火湾ぞいに建つ「道の駅とようら」には、町内でとれた野菜や水産加工品が並びます。春から夏には豊浦産のいちご、冬には水槽に入った活ホタテや活カキが売られ、豊浦特産のいちごとホタテはテイクアウトでも楽しめます。",
+    "sources": [
+     "https://www.gutabi.jp/event/detail/2906"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 148,
+   "place": "静狩",
+   "old_name": "シツカリ",
+   "kind": "通過点",
+   "km": 2623.6,
+   "date": "1800-10-24",
+   "diary": true,
+   "specialty": {
+    "title": "長万部の毛ガニ",
+    "era": "現在",
+    "sub": "「毛ガニの町」の内浦湾の幸",
+    "body": "長万部は「毛ガニの町」というイメージが定着した町で、太平洋の潮が流れこむ内浦湾は、毛ガニだけでなくホタテやホッキ、カレイなどおいしい魚介の宝庫です。カニの水揚げも多く、長万部名物の弁当「かにめし」は全国的に有名です。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok023.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 149,
+   "place": "長万部",
+   "old_name": "長万部",
+   "kind": "宿泊地",
+   "km": 2634.1,
+   "date": "1800-10-24",
+   "diary": true,
+   "specialty": {
+    "title": "長万部の活ホタテ・活ホッキ",
+    "era": "現在",
+    "sub": "マイクロバブルで活力を与えてから出荷する貝",
+    "body": "長万部漁協は、水揚げした活ホッキや活ホタテを水槽に一時たくわえ、紫外線で殺菌し、細かい泡(マイクロバブル)で貝に活力を与えてから出荷しています。本所のとなりには季節営業の直売店「マリノス長万部」があり、ブランドホタテ「湾宝(わんぽう)」なども扱っています。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok023.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "天領になった交通の要所",
+    "body": "長万部は渡島半島のくびれにあり、日本海側と太平洋側を行き来する交通の要所でした。安永2年(1773)に番屋が建てられ、寛政11年(1799)には幕府の命令で松前藩が長万部と虻田の間の道(今の国道37号のもと)を開き、長万部は天領(幕府の直轄地)となりました。忠敬はその翌年の寛政12年(1800)9月7日、シツカリで昼食をとって長万部の仮家に泊まっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/長万部町",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=136"
+    ]
+   },
+   "now": {
+    "title": "かにめしとホタテの町 長万部",
+    "body": "今の長万部町は酪農、林業、漁業(ホタテ、カニ)が盛んな町です。旧長万部駅構内の立売商会から続く「かにめし本舗かなや」の駅弁「かにめし」で全国に知られています。町内の国縫漁港は、平成6年(1994)に日本初のワイングラス型漁港として完成しました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/長万部町",
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok023.html"
+    ]
+   }
+  },
+  {
+   "index": 150,
+   "place": "山越内",
+   "old_name": "山越内",
+   "kind": "宿泊地",
+   "km": 2670.6,
+   "date": "1800-10-25",
+   "diary": true,
+   "specialty": {
+    "title": "八雲の木彫り熊",
+    "era": "現在(大正13年から)",
+    "sub": "北海道の郷土玩具「木彫りの熊」の発祥地",
+    "body": "八雲町は北海道の郷土玩具「木彫りの熊」の発祥地です。尾張徳川家の徳川義親がスイスで土産品の木彫り熊を買い求め、八雲の農民の副業にしようと持ち帰って、大正13年(1924)に第1号が作られました。肩の盛り上がりから放射状に毛が流れる「菊型毛」は八雲の木彫り熊の特徴です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/八雲町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  }
+ ]
+}
