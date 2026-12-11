@@ -1,0 +1,90 @@
+{
+  "mid-004": {
+    "map": "mid-004",
+    "painted": "mid-004_painted.png",
+    "meters_per_pixel": 120.8,
+    "warning": null,
+    "color": {
+      "coast_to_painted_border": {
+        "median": {
+          "px": 3.2,
+          "km": 0.38
+        },
+        "p90": {
+          "px": 34.0,
+          "km": 4.11
+        },
+        "max": {
+          "px": 258.2,
+          "km": 31.2
+        }
+      },
+      "mismatch_percent": 0.95
+    },
+    "edge": {
+      "coast_to_nearest_edge": {
+        "median": {
+          "px": 1.0,
+          "km": 0.12
+        },
+        "p90": {
+          "px": 2.0,
+          "km": 0.24
+        },
+        "max": {
+          "px": 3.0,
+          "km": 0.36
+        }
+      }
+    },
+    "overlay": "maps/chapter1/mid/mid-004_check.png",
+    "image_size": [
+      2048,
+      1843
+    ]
+  },
+  "mid-005": {
+    "map": "mid-005",
+    "painted": "mid-005_painted.png",
+    "meters_per_pixel": 119.9,
+    "warning": null,
+    "color": {
+      "coast_to_painted_border": {
+        "median": {
+          "px": 2.2,
+          "km": 0.27
+        },
+        "p90": {
+          "px": 26.9,
+          "km": 3.23
+        },
+        "max": {
+          "px": 242.3,
+          "km": 29.06
+        }
+      },
+      "mismatch_percent": 0.61
+    },
+    "edge": {
+      "coast_to_nearest_edge": {
+        "median": {
+          "px": 1.4,
+          "km": 0.17
+        },
+        "p90": {
+          "px": 2.0,
+          "km": 0.24
+        },
+        "max": {
+          "px": 3.6,
+          "km": 0.43
+        }
+      }
+    },
+    "overlay": "maps/chapter1/mid/mid-005_check.png",
+    "image_size": [
+      2048,
+      1843
+    ]
+  }
+}

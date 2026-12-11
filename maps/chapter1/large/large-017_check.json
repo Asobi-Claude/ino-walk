@@ -1,0 +1,44 @@
+{
+  "map": "large-017",
+  "painted": "large-017_painted.png",
+  "meters_per_pixel": 36.0,
+  "warning": null,
+  "color": {
+    "coast_to_painted_border": {
+      "median": {
+        "px": 2.0,
+        "km": 0.07
+      },
+      "p90": {
+        "px": 2.8,
+        "km": 0.1
+      },
+      "max": {
+        "px": 45.0,
+        "km": 1.62
+      }
+    },
+    "mismatch_percent": 0.59
+  },
+  "edge": {
+    "coast_to_nearest_edge": {
+      "median": {
+        "px": 1.4,
+        "km": 0.05
+      },
+      "p90": {
+        "px": 2.0,
+        "km": 0.07
+      },
+      "max": {
+        "px": 3.0,
+        "km": 0.11
+      }
+    }
+  },
+  "overlay": "maps/chapter1/large/large-017_check.png",
+  "image_size": [
+    2048,
+    1674
+  ]
+}
