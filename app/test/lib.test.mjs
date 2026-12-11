@@ -1,7 +1,7 @@
 // node --test app/test/   (依存なし)
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import * as L from '../lib.js';
 
 const geo = JSON.parse(readFileSync(new URL('../../proto/route/ino1800_hakodate_matsumae.geojson', import.meta.url), 'utf8'));
@@ -179,13 +179,21 @@ test('札のシート: 忠敬の時代と現在の2面、無いときは null', 
 
 test('今いる所の図: 入っている図のうちいちばん細かい図、無ければ小図', () => {
   const read = p => JSON.parse(readFileSync(new URL(p, import.meta.url), 'utf8'));
-  const metas = { small: read('../maps/small.json'), mid: read('../maps/mid.json'), large: read('../maps/large.json') };
-  assert.equal(L.bestMap(metas, [139.80, 35.75]), 'small', '千住は道南の図の外');
-  assert.equal(L.bestMap(metas, [140.43, 41.68]), 'large', '木古内');
-  assert.equal(L.bestMap(metas, [141.0, 42.5]), 'mid', '大図の外、中図の中');
-  assert.equal(L.bestMap(metas, [100, 10]), 'small', 'どれにも入らない');
-  assert.equal(L.bestMap({}, [140, 41]), 'small', '図がまだ読めていない');
-  assert.ok(!L.inBounds(metas.large, [139.8, 35.75]));
+  const index = read('../maps/index.json');
+  const metas = Object.fromEntries(Object.entries(index).map(([lv, files]) => [lv, files.map(f => read(`../maps/${f}`))]));
+  const best = ll => { const r = L.bestMap(metas, ll); return r.meta && `${r.level}:${r.meta.name || 'small'}`; };
+  assert.equal(best([139.80, 35.75]), 'small:small', '千住は蝦夷地の図の外');
+  assert.equal(best([140.43, 41.68]), 'large:large-014', '木古内');
+  assert.equal(best([140.60, 42.20]), 'large:large-015', '別の大図(森のあたり)');
+  assert.equal(best([143.20, 42.30]), 'mid:mid-005', '絵のある大図の外、中図の中(十勝)');
+  assert.equal(best([100, 10]), 'small:small', 'どれにも入らない');
+  assert.equal(L.bestMap({}, [140, 41]).level, 'small', '図がまだ読めていない');
+  assert.ok(!L.inBounds(metas.large[0], [139.8, 35.75]));
+  // 自分で大図を選んだとき: 入る図が無ければ、いちばん近い大図
+  assert.equal(L.mapIn(metas, 'large', [143.2, 42.3]).name, 'large-018');
+  assert.equal(L.mapIn(metas, 'large', [140.43, 41.68]).name, 'large-014');
+  // 一覧の図は、塗った絵があるものだけ
+  for (const f of [...index.mid, ...index.large]) assert.ok(existsSync(new URL(`../../maps/chapter1/${f.split('-')[0]}/${f.replace('.json', '_painted.png')}`, import.meta.url)), f);
 });
 
 test('名産・エピソードの下書き(batch01)をカードにする', () => {

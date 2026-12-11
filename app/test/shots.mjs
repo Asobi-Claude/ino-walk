@@ -57,5 +57,16 @@ await js(`document.querySelector('.story[data-i]')?.click()`);
 await shot('06-story-card.png', false);
 await js(`document.getElementById('storyDlg').close(); document.querySelector('.settings').open = true; document.querySelector('.settings').scrollIntoView()`);
 await shot('07-settings.png', false);
+// 蝦夷地(箱館の少し先)まで進めて、塗った大図が出るか
+await js(`(async () => {
+  const store = await import('./store.js'), L = await import('./lib.js');
+  const s = await store.load();
+  s.days[L.addDays(s.settings.startDate, 0)] = { steps: 1300000, fetchedAt: Date.now(), src: 'dev' };
+  await store.save(s);
+})()`);
+await cmd('Page.reload');
+await sleep(3000);
+await js(`document.querySelector('.map-panel').scrollIntoView()`);
+await shot('09-map-ezo.png', false);
 console.log('エラー表示:', await js(`document.getElementById('syncMsg').textContent`));
 ws.close();

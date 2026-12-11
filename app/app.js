@@ -141,16 +141,16 @@ function toPx(m, [lon, lat]) {
 const ZOOM = { small: 3, mid: 1.6, large: 1 }; // 小図は日本全体なので、拡大して今いる所のまわりを出す
 async function renderMap(w) {
   const pos = w.pos, here = L.pointAt(route, pos);
-  if (autoMap) mapName = L.bestMap(metas, here);
+  let m;
+  if (autoMap) ({ level: mapName, meta: m } = L.bestMap(metas, here));
+  else m = L.mapIn(metas, mapName, here);
   document.querySelectorAll('.tabs .chip').forEach(x => x.setAttribute('aria-pressed', x.dataset.map === mapName));
   const name = mapName;
-  const m = metas[name] ||= await (await fetch(chapter.maps[name])).json();
-  if (name !== mapName) return;
   const box = $('map'), inner = $('mapInner');
   inner.style.width = `${ZOOM[name] * 100}%`;
   inner.style.aspectRatio = `${m.width} / ${m.height}`; // 絵が読みこまれる前から高さを決め、真ん中に動かせるようにする
   box.style.height = `${Math.min(box.clientWidth * ZOOM[name] * m.height / m.width, box.clientWidth * 0.95)}px`;
-  const base = chapter.maps[name].replace(/[^/]*$/, '');
+  const base = m.src.replace(/[^/]*$/, '');
   $('mapImg').src = base + m.image;
   $('mapImg').alt = `${m.title}の絵地図`;
   const svg = $('mapSvg');
@@ -330,7 +330,11 @@ async function main() {
     Promise.all((chapter.story_batches || []).map(u => fetch(u).then(r => r.json()))),
   ]);
   stories = stories.flatMap(b => L.storiesFromBatch(b, candidates));
-  await Promise.all(Object.keys(chapter.maps).map(async n => { metas[n] ||= await (await fetch(chapter.maps[n])).json(); }));
+  // 図の一覧(絵のある図だけ。app/make_maps.py が作る)を読み、図ごとの JSON を読む
+  const index = await (await fetch(chapter.maps)).json(), dir = chapter.maps.replace(/[^/]*$/, '');
+  await Promise.all(Object.entries(index).map(async ([level, files]) => {
+    metas[level] = await Promise.all(files.map(async f => ({ ...await (await fetch(dir + f)).json(), src: dir + f })));
+  }));
   candidates = candidates.map(c => ({ ...c, km: c.km * route.scale })).sort((a, b) => a.km - b.km);
   bind();
   render();

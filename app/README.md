@@ -51,7 +51,7 @@ python -m http.server 8000
   "distance_km": 3225,  // 省略できる。進む距離の合計。線の形はそのままで、全体を同じ割合で縮める(伊能忠敬の測量全歩程 3,224.89km に合わせる。データの線は今の道で 3,853.9km)
   "candidates": "../data/chapter1/candidates.json",  // カードを出す場所
   "story_batches": ["../data/chapter1/stories/batch01.json"],  // 名産・エピソードの下書き。第2弾ができたら足す
-  "maps": { "small": "maps/small.json", "mid": "maps/mid.json", "large": "maps/large.json" }
+  "maps": "maps/index.json"  // 図の一覧。app/make_maps.py が作る
 }
 ```
 
@@ -92,9 +92,12 @@ python -m http.server 8000
   - シートの下に、その地名の名産・エピソードを(何回目に通ったときの分も)すべて出す。
 - 中身の無い候補地は、地名だけのカード(「名産とエピソードは準備中です」)を出す。
 
-### 地図の JSON(`maps/*.json`)
+### 地図(`maps/`)
 
-`proto/basemaps/*.json` の形のまま(`image`, `width`, `height`, `bounds`、Web メルカトル)。アプリは `image` を JSON と同じフォルダから読む。絵の大きさは JSON の `width`/`height` と縦横比が同じなら、何 px でもよい。
+- 蝦夷地の大図・中図は `maps/chapter1/{large,mid}/<id>_painted.png`(塗った絵)があるものだけを使う。塗った絵が増えたら `python -X utf8 app/make_maps.py` を実行して commit する。長い辺 1600px の WebP(1枚 130〜310KB)と座標の JSON を `app/maps/` に作り、一覧 `app/maps/index.json`(`{"small": [...], "mid": [...], "large": [...]}`)を書き直す。
+- 小図はまだ試作の `proto/painted/small`(`maps/small.jpg`)。試作の道南の中図・大図は、新しい mid-004・large-014 に置きかえた。
+- 図の JSON は `proto/basemaps/*.json` と同じ形(`width`, `height`, `bounds`、Web メルカトル)に `image`(同じフォルダの絵)を足したもの。
+- 今いる所の図は、絵のある図のうち今いる所が入るいちばん細かいもの(大図 → 中図 → 小図)。図の段を自分で選んだときは、その段で今いる所が入る図、無ければ中心がいちばん近い図を出す(枠の外ならそう知らせる)。
 
 ## 歩数が Google Health アプリと数%ずれる件
 

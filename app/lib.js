@@ -108,8 +108,21 @@ export const inBounds = (meta, [lon, lat]) => {
   const b = meta?.bounds;
   return !!b && lon >= b.west && lon <= b.east && lat >= b.south && lat <= b.north;
 };
-// 今いる所が入っている、いちばん細かい図。どれにも入らなければ小図
-export const bestMap = (metas, ll) => ['large', 'mid', 'small'].find(n => inBounds(metas[n], ll)) || 'small';
+// metas: { small: [図…], mid: [図…], large: [図…] }(絵のある図だけ)。
+// 今いる所が入っている、いちばん細かい図 { level, meta }。どれにも入らなければ小図
+export function bestMap(metas, ll) {
+  for (const level of ['large', 'mid', 'small']) {
+    const meta = metas[level]?.find(m => inBounds(m, ll));
+    if (meta) return { level, meta };
+  }
+  return { level: 'small', meta: metas.small?.[0] };
+}
+// 図の段を自分で選んだとき: その段で今いる所が入る図、無ければ中心がいちばん近い図
+export function mapIn(metas, level, [lon, lat]) {
+  const list = metas[level] || [];
+  const d = m => { const b = m.bounds; return ((b.west + b.east) / 2 - lon) ** 2 + ((b.south + b.north) / 2 - lat) ** 2; };
+  return list.find(m => inBounds(m, [lon, lat])) || [...list].sort((a, b) => d(a) - d(b))[0];
+}
 
 // ---- 倍速 ----
 // speedLog: [{from: "YYYY-MM-DD", mult}] の古い順。その日の倍率は from <= 日 の最後の記録
