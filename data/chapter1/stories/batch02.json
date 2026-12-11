@@ -123,11 +123,14 @@
         "checked": "合っている"
       },
       "episode": {
-        "title": "",
-        "sub": "",
-        "body": "",
-        "sources": [],
-        "checked": "なし"
+        "title": "水沢宿に泊まる",
+        "sub": "寛政12年5月1日",
+        "body": "寛政12年5月1日(1800年6月22日)、忠敬一行は有壁宿を発ち、水沢宿(今の奥州市)に泊まりました。",
+        "sources": [
+          "https://web.archive.org/web/20241004170913/https://www.inopedia.tokyo/database/searchName/entry.php?id=12",
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+        ],
+        "checked": "合っている"
       },
       "then": {
         "title": "仙台藩北辺の水沢城下と手漉き漁網の町",
@@ -217,11 +220,14 @@
         "checked": "合っている"
       },
       "episode": {
-        "title": "",
-        "sub": "",
-        "body": "",
-        "sources": [],
-        "checked": "なし"
+        "title": "軍学者の来訪を受けた花巻宿",
+        "sub": "寛政12年5月2日",
+        "body": "寛政12年5月2日(1800年6月23日)、忠敬一行は水沢宿を発ち、花巻宿(今の花巻市)に泊まりました。夜には南部家の家臣で軍学者の向井宦治が訪ねてきました。",
+        "sources": [
+          "https://web.archive.org/web/20241004183434/https://www.inopedia.tokyo/database/searchName/entry.php?id=13",
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+        ],
+        "checked": "合っている"
       },
       "then": {
         "title": "北松斉が築いた南部藩南端の城下・花巻",
@@ -311,11 +317,14 @@
         "checked": "合っている"
       },
       "episode": {
-        "title": "",
-        "sub": "",
-        "body": "",
-        "sources": [],
-        "checked": "なし"
+        "title": "盛岡城下に泊まる",
+        "sub": "寛政12年5月3日",
+        "body": "寛政12年5月3日(1800年6月24日)、忠敬一行は花巻宿を発ち、盛岡城下(今の盛岡市)に泊まりました。",
+        "sources": [
+          "https://web.archive.org/web/20190920120256/https://www.inopedia.tokyo/database/searchName/entry.php?id=14",
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+        ],
+        "checked": "合っている"
       },
       "then": {
         "title": "三重の堀と城下町に開かれた盛岡藩の拠点",
@@ -382,11 +391,14 @@
         "checked": "合っている"
       },
       "episode": {
-        "title": "",
-        "sub": "",
-        "body": "",
-        "sources": [],
-        "checked": "なし"
+        "title": "沼宮内宿に泊まる",
+        "sub": "寛政12年5月4日",
+        "body": "寛政12年5月4日(1800年6月25日)、忠敬一行は盛岡城下を発ち、沼宮内宿(今の岩手町)に泊まりました。",
+        "sources": [
+          "https://web.archive.org/web/20241004185140/https://www.inopedia.tokyo/database/searchName/entry.php?id=15",
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+        ],
+        "checked": "合っている"
       },
       "now": {
         "title": "新幹線駅とホッケー・石彫が息づく岩手町",
@@ -468,11 +480,14 @@
         "checked": "合っている"
       },
       "episode": {
-        "title": "",
-        "sub": "",
-        "body": "",
-        "sources": [],
-        "checked": "なし"
+        "title": "福岡宿に泊まる",
+        "sub": "寛政12年5月5日",
+        "body": "寛政12年5月5日(1800年6月26日)、忠敬一行は沼宮内宿を発ち、福岡宿(今の二戸市)に泊まりました。",
+        "sources": [
+          "https://web.archive.org/web/20241004175202/https://www.inopedia.tokyo/database/searchName/entry.php?id=16",
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+        ],
+        "checked": "合っている"
       },
       "then": {
         "title": "五日町検断所が住民を支えた奥州街道の福岡",
@@ -536,11 +551,14 @@
         "checked": "合っている"
       },
       "episode": {
-        "title": "",
-        "sub": "",
-        "body": "",
-        "sources": [],
-        "checked": "なし"
+        "title": "五ノ戸宿に泊まる",
+        "sub": "寛政12年5月6日",
+        "body": "寛政12年5月6日(1800年6月27日)、忠敬一行は福岡宿を発ち、五ノ戸宿(今の五戸町)に泊まりました。",
+        "sources": [
+          "https://web.archive.org/web/20241004165831/https://www.inopedia.tokyo/database/searchName/entry.php?id=17",
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+        ],
+        "checked": "合っている"
       },
       "then": {
         "title": "五戸代官所が地域を統括した奥州街道の宿場",

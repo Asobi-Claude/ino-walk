@@ -592,11 +592,15 @@
         "checked": "合っている"
       },
       "episode": {
-        "title": "",
-        "sub": "",
-        "body": "",
-        "sources": [],
-        "checked": "なし"
+        "title": "白老に泊まる",
+        "sub": "寛政12年6月19日から2泊",
+        "body": "寛政12年6月19日(1800年8月9日)、忠敬一行は幌別を発ち、白老(今の白老町)に泊まりました。ここには2晩泊まっています。宿は会所の本陣で、長嶋新左衛門の名が記されています。",
+        "sources": [
+          "https://web.archive.org/web/20190920072314/https://www.inopedia.tokyo/database/searchName/entry.php?id=60",
+          "https://web.archive.org/web/20241004171429/https://www.inopedia.tokyo/database/searchName/entry.php?id=61",
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+        ],
+        "checked": "合っている"
       },
       "then": {
         "title": "会所本陣と道内最大規模の仙台藩白老元陣屋",
@@ -735,11 +739,14 @@
         "checked": "合っている"
       },
       "episode": {
-        "title": "",
-        "sub": "",
-        "body": "",
-        "sources": [],
-        "checked": "なし"
+        "title": "サルモン別に泊まる",
+        "sub": "寛政12年6月23日",
+        "body": "寛政12年6月23日(1800年8月13日)、忠敬一行は勇払を発ち、サルモン別(今の日高町)に泊まりました。宿は比企市郎右衛門の仮屋でした。",
+        "sources": [
+          "https://web.archive.org/web/20260414041024/https://www.inopedia.tokyo/database/searchName/entry.php?id=64",
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+        ],
+        "checked": "合っている"
       },
       "then": {
         "title": "沙流場所の運上屋から会所へと移り変わった地",
@@ -805,11 +812,15 @@
         "checked": "合っている"
       },
       "episode": {
-        "title": "",
-        "sub": "",
-        "body": "",
-        "sources": [],
-        "checked": "なし"
+        "title": "雨で足止めの新冠",
+        "sub": "寛政12年6月24日から2泊",
+        "body": "寛政12年6月24日(1800年8月14日)、忠敬一行はサルモン別を発ち、新冠(今の新冠町)に泊まりました。ここには2晩泊まっています。宿は会所でした。翌日は雨のため、ここにとどまりました。",
+        "sources": [
+          "https://web.archive.org/web/20241004180102/https://www.inopedia.tokyo/database/searchName/entry.php?id=65",
+          "https://web.archive.org/web/20190917225002/https://www.inopedia.tokyo/database/searchName/entry.php?id=66",
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+        ],
+        "checked": "合っている"
       },
       "then": {
         "title": "会所と旅宿・蔵が集まった「会所前」の新冠",
@@ -850,11 +861,15 @@
         "checked": "合っている"
       },
       "episode": {
-        "title": "",
-        "sub": "",
-        "body": "",
-        "sources": [],
-        "checked": "なし"
+        "title": "三石に泊まる",
+        "sub": "寛政12年6月26日から2泊",
+        "body": "寛政12年6月26日(1800年8月16日)、忠敬一行は新冠を発ち、ウセナイで昼食をとって、三石(今の新ひだか町)に泊まりました。ここには2晩泊まっています。宿は、幕府の役人(御普請役元締格)宮本源治郎の仮屋でした。",
+        "sources": [
+          "https://web.archive.org/web/20241008093648/https://www.inopedia.tokyo/database/searchName/entry.php?id=67",
+          "https://web.archive.org/web/20241004172153/https://www.inopedia.tokyo/database/searchName/entry.php?id=68",
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+        ],
+        "checked": "合っている"
       },
       "then": {
         "title": "運上屋を改めて宿駅を担った江戸の三石会所",
@@ -921,11 +936,14 @@
         "checked": "合っている"
       },
       "episode": {
-        "title": "",
-        "sub": "",
-        "body": "",
-        "sources": [],
-        "checked": "なし"
+        "title": "ムクチに泊まる",
+        "sub": "寛政12年6月28日",
+        "body": "寛政12年6月28日(1800年8月18日)、忠敬一行は三石を発ち、ウラカワで昼食をとって、ムクチ(今の浦河町)に泊まりました。宿は会所でした。",
+        "sources": [
+          "https://web.archive.org/web/20260414033333/https://www.inopedia.tokyo/database/searchName/entry.php?id=69",
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+        ],
+        "checked": "合っている"
       },
       "then": {
         "title": "会所が移され南部藩士300人が駐屯した浦河・ムコチ",

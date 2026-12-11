@@ -227,11 +227,15 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "大津内に泊まる",
+    "sub": "寛政12年7月16日から2泊",
+    "body": "寛政12年7月16日(1800年9月4日)、忠敬一行はトウブイを発ち、ユウトウで昼食をとって、大津内(今の豊頃町)に泊まりました。ここには2晩泊まっています。宿は仮家でした。",
+    "sources": [
+     "https://web.archive.org/web/20241004180552/https://www.inopedia.tokyo/database/searchName/entry.php?id=86",
+     "https://web.archive.org/web/20190920113950/https://www.inopedia.tokyo/database/searchName/entry.php?id=87",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    },
    "then": {
     "title": "十勝の玄関口になった大津の番屋",
@@ -462,11 +466,15 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "昆布森に泊まる",
+    "sub": "寛政12年7月25日から2泊",
+    "body": "寛政12年7月25日(1800年9月13日)、忠敬一行はクスリを発ち、カチロコイで昼食をとって、昆布森(今の釧路町)に泊まりました。ここには2晩泊まっています。宿は日記で「本宅」と記された家でした。",
+    "sources": [
+     "https://web.archive.org/web/20241004183229/https://www.inopedia.tokyo/database/searchName/entry.php?id=95",
+     "https://web.archive.org/web/20260414023403/https://www.inopedia.tokyo/database/searchName/entry.php?id=96",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    },
    "then": {
     "title": "番屋が旅人の宿になった浜",
@@ -877,11 +885,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "昆布森に泊まる",
+    "sub": "寛政12年8月13日、帰り道",
+    "body": "寛政12年8月13日(1800年10月1日)、江戸へ帰る道の忠敬一行は厚岸を発ち、ションデキで昼食をとって、昆布森(今の釧路町)に泊まりました。宿は本番屋でした。",
+    "sources": [
+     "https://web.archive.org/web/20190917223839/https://www.inopedia.tokyo/database/searchName/entry.php?id=113",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    }
   },
   {
@@ -903,11 +914,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "クスリに泊まる",
+    "sub": "寛政12年8月14日、帰り道",
+    "body": "寛政12年8月14日(1800年10月2日)、江戸へ帰る道の忠敬一行は昆布森を発ち、クスリ(今の釧路市)に泊まりました。宿は会所でした。",
+    "sources": [
+     "https://web.archive.org/web/20190917141903/https://www.inopedia.tokyo/database/searchName/entry.php?id=114",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    }
   },
   {
@@ -957,11 +971,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "白糠に泊まる",
+    "sub": "寛政12年8月15日、帰り道",
+    "body": "寛政12年8月15日(1800年10月3日)、江戸へ帰る道の忠敬一行はクスリを発ち、オタノシケで昼食をとって、白糠(今の白糠町)に泊まりました。宿は会所でした。",
+    "sources": [
+     "https://web.archive.org/web/20241008090253/https://www.inopedia.tokyo/database/searchName/entry.php?id=115",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    }
   },
   {
@@ -1035,11 +1052,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "大津内に泊まる",
+    "sub": "寛政12年8月18日、帰り道",
+    "body": "寛政12年8月18日(1800年10月6日)、江戸へ帰る道の忠敬一行は尺別を発ち、アツナイの岬で昼食をとって、大津内(今の豊頃町)に泊まりました。宿は仮家でした。",
+    "sources": [
+     "https://web.archive.org/web/20241004174018/https://www.inopedia.tokyo/database/searchName/entry.php?id=118",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    }
   }
  ]

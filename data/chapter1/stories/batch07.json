@@ -52,11 +52,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "花巻宿に泊まる",
+    "sub": "寛政12年10月2日、帰り道",
+    "body": "寛政12年10月2日(1800年11月18日)、江戸へ帰る道の忠敬一行は盛岡城下を発ち、石鳥谷で昼食をとって、花巻宿(今の花巻市)に泊まりました。",
+    "sources": [
+     "https://web.archive.org/web/20190916105810/https://www.inopedia.tokyo/database/searchName/entry.php?id=161",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    }
   },
   {
@@ -135,11 +138,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "水沢宿に泊まる",
+    "sub": "寛政12年10月3日、帰り道",
+    "body": "寛政12年10月3日(1800年11月19日)、江戸へ帰る道の忠敬一行は花巻宿を発ち、鬼柳で昼食をとって、水沢宿(今の奥州市)に泊まりました。",
+    "sources": [
+     "https://web.archive.org/web/20191019031405/https://www.inopedia.tokyo/database/searchName/entry.php?id=162",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    }
   },
   {
@@ -187,11 +193,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "一関町に泊まる",
+    "sub": "寛政12年10月4日、帰り道",
+    "body": "寛政12年10月4日(1800年11月20日)、江戸へ帰る道の忠敬一行は水沢宿を発ち、一関町(今の一関市)に泊まりました。",
+    "sources": [
+     "https://web.archive.org/web/20241004180131/https://www.inopedia.tokyo/database/searchName/entry.php?id=163",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    },
    "then": {
     "title": "忠敬の時代",
@@ -562,11 +571,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "越河に泊まる",
+    "sub": "寛政12年10月10日、帰り道",
+    "body": "寛政12年10月10日(1800年11月26日)、江戸へ帰る道の忠敬一行は舟廻を発ち、白石で昼食をとって、越河(今の白石市)に泊まりました。",
+    "sources": [
+     "https://web.archive.org/web/20190917142516/https://www.inopedia.tokyo/database/searchName/entry.php?id=169",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    },
    "then": {
     "title": "忠敬の時代",
@@ -629,11 +641,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "二本松城下に泊まる",
+    "sub": "寛政12年10月12日、帰り道",
+    "body": "寛政12年10月12日(1800年11月28日)、江戸へ帰る道の忠敬一行は福島城下を発ち、二本松城下(今の二本松市)に泊まりました。",
+    "sources": [
+     "https://web.archive.org/web/20191019021001/https://www.inopedia.tokyo/database/searchName/entry.php?id=171",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    },
    "then": {
     "title": "忠敬の時代",
@@ -765,11 +780,15 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "行きの白河で出会った佐原の人",
+    "sub": "寛政12年10月14日、帰り道",
+    "body": "寛政12年10月14日(1800年11月30日)、江戸へ帰る道の忠敬一行は須賀川を発ち、小田川で昼食をとって、白河城下(今の白河市)に泊まりました。行きの閏4月23日にも白河城下に泊まっており、そのときの宿の主人は、忠敬のふるさと下総佐原で酒造りをしていた人でした。思いがけない対面に、主人は酒と肴でもてなしてくれたと日記にあります。",
+    "sources": [
+     "https://web.archive.org/web/20190920115808/https://www.inopedia.tokyo/database/searchName/entry.php?id=173",
+     "https://web.archive.org/web/20241004183511/https://www.inopedia.tokyo/database/searchName/entry.php?id=5",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    },
    "then": {
     "title": "忠敬の時代",
@@ -883,11 +902,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "喜連川に泊まる",
+    "sub": "寛政12年10月16日、帰り道",
+    "body": "寛政12年10月16日(1800年12月2日)、江戸へ帰る道の忠敬一行は越堀宿を発ち、佐久山で昼食をとって、喜連川(今のさくら市)に泊まりました。",
+    "sources": [
+     "https://web.archive.org/web/20241004190546/https://www.inopedia.tokyo/database/searchName/entry.php?id=175",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    },
    "then": {
     "title": "忠敬の時代",
@@ -951,11 +973,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "宇都宮城下に泊まる",
+    "sub": "寛政12年10月17日、帰り道",
+    "body": "寛政12年10月17日(1800年12月3日)、江戸へ帰る道の忠敬一行は喜連川を発ち、宇都宮城下(今の宇都宮市)に泊まりました。",
+    "sources": [
+     "https://web.archive.org/web/20190916104649/https://www.inopedia.tokyo/database/searchName/entry.php?id=176",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    }
   },
   {
@@ -1029,11 +1054,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "間々田宿に泊まる",
+    "sub": "寛政12年10月18日、帰り道",
+    "body": "寛政12年10月18日(1800年12月4日)、江戸へ帰る道の忠敬一行は宇都宮城下を発ち、新田で昼食をとって、間々田宿(今の小山市)に泊まりました。",
+    "sources": [
+     "https://web.archive.org/web/20190915204128/https://www.inopedia.tokyo/database/searchName/entry.php?id=177",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    },
    "then": {
     "title": "忠敬の時代",

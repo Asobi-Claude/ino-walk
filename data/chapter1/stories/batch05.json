@@ -52,11 +52,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "トウブイに泊まる",
+    "sub": "寛政12年8月19日、帰り道",
+    "body": "寛政12年8月19日(1800年10月7日)、江戸へ帰る道の忠敬一行は大津内を発ち、ユウトウで昼食をとって、トウブイ(今の大樹町)に泊まりました。宿は仮家でした。",
+    "sources": [
+     "https://web.archive.org/web/20190920080643/https://www.inopedia.tokyo/database/searchName/entry.php?id=119",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    },
    "then": {
     "title": "トカチ場所の中の当縁",
@@ -150,11 +153,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "猿留に泊まる",
+    "sub": "寛政12年8月21日、帰り道",
+    "body": "寛政12年8月21日(1800年10月9日)、江戸へ帰る道の忠敬一行は広尾を発ち、ルベシベツで昼食をとって、猿留(今のえりも町)に泊まりました。宿は本番屋でした。",
+    "sources": [
+     "https://web.archive.org/web/20190915202829/https://www.inopedia.tokyo/database/searchName/entry.php?id=121",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    }
   },
   {
@@ -202,11 +208,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "幌泉に泊まる",
+    "sub": "寛政12年8月22日、帰り道",
+    "body": "寛政12年8月22日(1800年10月10日)、江戸へ帰る道の忠敬一行は猿留を発ち、アツヒで昼食をとって、幌泉(今のえりも町)に泊まりました。宿は仮家でした。",
+    "sources": [
+     "https://web.archive.org/web/20250717060456/https://www.inopedia.tokyo/database/searchName/entry.php?id=122",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    }
   },
   {
@@ -255,11 +264,15 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "様似に泊まる",
+    "sub": "寛政12年8月23日から2泊、帰り道",
+    "body": "寛政12年8月23日(1800年10月11日)、江戸へ帰る道の忠敬一行は幌泉を発ち、ホロマンベツで昼食をとって、様似(今の様似町)に泊まりました。ここには2晩泊まっています。",
+    "sources": [
+     "https://web.archive.org/web/20190917231935/https://www.inopedia.tokyo/database/searchName/entry.php?id=123",
+     "https://web.archive.org/web/20260415063314/https://www.inopedia.tokyo/database/searchName/entry.php?id=124",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    }
   },
   {
@@ -281,11 +294,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "ムクチに泊まる",
+    "sub": "寛政12年8月25日、帰り道",
+    "body": "寛政12年8月25日(1800年10月13日)、江戸へ帰る道の忠敬一行は様似を発ち、ムクチ(今の浦河町)に泊まりました。宿は日記で「新宅」と記された家でした。",
+    "sources": [
+     "https://web.archive.org/web/20190917233041/https://www.inopedia.tokyo/database/searchName/entry.php?id=125",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    }
   },
   {
@@ -417,11 +433,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "サルモン別に泊まる",
+    "sub": "寛政12年8月28日、帰り道",
+    "body": "寛政12年8月28日(1800年10月16日)、江戸へ帰る道の忠敬一行は新冠を発ち、アツベツで昼食をとって、サルモン別(今の日高町)に泊まりました。",
+    "sources": [
+     "https://web.archive.org/web/20190917223701/https://www.inopedia.tokyo/database/searchName/entry.php?id=128",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    }
   },
   {
@@ -469,11 +488,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "勇払に泊まる",
+    "sub": "寛政12年8月29日、帰り道",
+    "body": "寛政12年8月29日(1800年10月17日)、江戸へ帰る道の忠敬一行はサルモン別を発ち、ムカワで昼食をとって、勇払(今の苫小牧市)に泊まりました。",
+    "sources": [
+     "https://web.archive.org/web/20241004185526/https://www.inopedia.tokyo/database/searchName/entry.php?id=129",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    }
   },
   {
@@ -742,11 +764,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "虻田に泊まる",
+    "sub": "寛政12年9月5日、帰り道",
+    "body": "寛政12年9月5日(1800年10月22日)、江戸へ帰る道の忠敬一行はエトモを発ち、サルベツで昼食をとって、虻田(今の洞爺湖町)に泊まりました。宿は仮宿でした。",
+    "sources": [
+     "https://web.archive.org/web/20190915200705/https://www.inopedia.tokyo/database/searchName/entry.php?id=134",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    }
   },
   {
@@ -768,11 +793,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "礼文華に泊まる",
+    "sub": "寛政12年9月6日、帰り道",
+    "body": "寛政12年9月6日(1800年10月23日)、江戸へ帰る道の忠敬一行は虻田を発ち、ベンベで昼食をとって、礼文華(今の豊浦町)に泊まりました。宿は仮家でした。",
+    "sources": [
+     "https://web.archive.org/web/20190916102200/https://www.inopedia.tokyo/database/searchName/entry.php?id=135",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    }
   },
   {
@@ -820,11 +848,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "長万部に泊まる",
+    "sub": "寛政12年9月7日、帰り道",
+    "body": "寛政12年9月7日(1800年10月24日)、江戸へ帰る道の忠敬一行は礼文華を発ち、シツカリで昼食をとって、長万部(今の長万部町)に泊まりました。宿は仮家でした。",
+    "sources": [
+     "https://web.archive.org/web/20191019150023/https://www.inopedia.tokyo/database/searchName/entry.php?id=136",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    },
    "then": {
     "title": "天領になった交通の要所",
@@ -862,11 +893,14 @@
     "checked": "合っている"
    },
    "episode": {
-    "title": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "山越内に泊まる",
+    "sub": "寛政12年9月8日、帰り道",
+    "body": "寛政12年9月8日(1800年10月25日)、江戸へ帰る道の忠敬一行は長万部を発ち、山越内(今の八雲町)に泊まりました。宿は甚之丞の家でした。",
+    "sources": [
+     "https://web.archive.org/web/20241008091018/https://www.inopedia.tokyo/database/searchName/entry.php?id=137",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
    }
   }
  ]
