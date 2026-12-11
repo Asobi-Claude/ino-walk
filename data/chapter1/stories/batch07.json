@@ -727,14 +727,16 @@
    "date": "1800-11-30",
    "diary": false,
    "specialty": {
-    "title": "矢吹の酒蔵",
+    "title": "矢吹の地酒「自然郷」",
     "era": "現在",
-    "sub": "町の酒造会社",
-    "body": "矢吹町には、酒造会社の大木代吉本店があります。町内には福島県農業総合センターも置かれ、農業短期大学校で農業者の研修が行われています。",
+    "sub": "矢吹町本町の蔵元・大木代吉本店",
+    "body": "矢吹町本町には、酒蔵の大木代吉本店があり、日本酒「自然郷」を造っています。平成26年(2014)には、JR矢吹駅にいちばん近い貯酒蔵の修復工事も行われました。町内には福島県農業総合センターも置かれ、農業短期大学校で農業者の研修が行われています。",
     "sources": [
+     "https://www.securite.jp/data/blog/pdf/bc038f44ceb332383f25eb144c3518d1.pdf",
+     "https://ousu.securite.jp/data/blog/pdf/026687c3a525ff971c79a49eba73c3a9.pdf",
      "https://ja.wikipedia.org/wiki/矢吹町"
     ],
-    "checked": "合っている"
+    "checked": "直した"
    },
    "episode": {
     "title": "",

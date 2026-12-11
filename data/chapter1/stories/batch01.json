@@ -444,11 +444,13 @@
         "title": "矢吹の漬物「いいなづけ」と地酒",
         "era": "現在",
         "sub": "無農薬の白うり・キュウリの漬物と地元の銘酒",
-        "body": "矢吹町の特産品「いいなづけ」は、無農薬で育てた白うりとキュウリを塩漬けにした郷土の味です。町内の蔵元・大木代吉本店では日本酒「自然郷」「楽器正宗」も醸造されており、農産物の加工品とともに地元の名産として知られています。",
+        "body": "矢吹町の特産品「いいなづけ」は、無農薬で育てた白うりとキュウリを塩漬けにした郷土の味です。町内の蔵元・大木代吉本店では日本酒「自然郷」も醸造されており、農産物の加工品とともに地元の名産として知られています。",
         "sources": [
-          "https://www.takusan.net/link/furusato/fukushima/07057.html"
+          "https://www.takusan.net/link/furusato/fukushima/07057.html",
+          "https://www.securite.jp/data/blog/pdf/bc038f44ceb332383f25eb144c3518d1.pdf",
+          "https://ousu.securite.jp/data/blog/pdf/026687c3a525ff971c79a49eba73c3a9.pdf"
         ],
-        "checked": "合っている"
+        "checked": "直した"
       },
       "episode": {
         "title": "",
