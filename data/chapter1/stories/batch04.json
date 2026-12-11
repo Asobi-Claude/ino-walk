@@ -1,0 +1,1044 @@
+{
+ "batch": 4,
+ "description": "伊能歩記 第1章(蝦夷地編・第1次測量) 名産・エピソード下書き 第4弾 (91〜120番目)",
+ "range": [
+  90,
+  119
+ ],
+ "count": 30,
+ "items": [
+  {
+   "index": 91,
+   "place": "猿留",
+   "old_name": "猿留",
+   "kind": "宿泊地",
+   "km": 1547.1,
+   "date": "1800-08-23",
+   "diary": true,
+   "specialty": {
+    "title": "えりものフノリ・ウニと毛ガニ・タコ",
+    "era": "現在",
+    "sub": "日高昆布の6割を生むえりも漁協の浅い海と沖の幸",
+    "body": "猿留(今のえりも町目黒)の浜を受け持つえりも漁協は、コンブやフノリ、ウニなどをとる浅い海の漁と、サケ定置網・つぶかご・けがにかご・たこ漁などの船の漁を営んでいます。目黒には漁協の事業所が置かれ、直売店ではえりも岬産の昆布や真ツブなどが売られています。日高昆布の約6割を生む浜らしく、夏から秋にはコンブ干しの風景が広がります。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok031.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "夜ふけまで星を測った猿留の4日間",
+    "sub": "寛政12年7月4日〜7日、猿留に4泊",
+    "body": "寛政12年(1800)7月4日、幌泉を発った忠敬一行は、岩場の続く襟裳岬の先端を通らず、前年に普請役の最上徳内らが開いたとみられる新しい山道を越えて猿留に着きました。そのため第1次測量の地図では、襟裳岬のあたりは絵で描かれ「不測量」と記されています。猿留には4泊し、6日には勾陳(北極星を含む星の並び)や奎宿の星を測り、7日は前の晩に夜ふけまで測量したため逗留したと日記に残っています。",
+    "sources": [
+     "https://www.inopedia.tokyo/salon01/erimo/images/erimo.pdf",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=76",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=77"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "幕府が開いた猿留山道の出口",
+    "body": "猿留は、寛政11年(1799)に江戸幕府が北方警備のために開いた、北海道で最初の官営道路の一つ「猿留山道」が海岸へ下りてくる土地です。岩場が続いて潮が引いても通りにくい襟裳岬まわりの海岸を避けるための道でした。開かれた翌年の寛政12年(1800)には忠敬もこの山道を通って猿留に入り、4泊して天体観測を行っています。",
+    "sources": [
+     "https://www.mlit.go.jp/sogoseisaku/region/tedukuri/pdf/Part26_H23/H23_ippan_01.pdf",
+     "https://www.inopedia.tokyo/salon01/erimo/images/erimo.pdf",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=76"
+    ]
+   },
+   "now": {
+    "title": "国の史跡になった山道の残る えりも町目黒",
+    "body": "猿留は今のえりも町目黒にあたり、目黒神社の境内には江戸時代に建てられた石碑群が残って町の文化財になっています。猿留山道は平成9年(1997)から町民有志が調べて復元を進め、フットパスとして歩けるようになり、平成30年(2018)に国の史跡に指定されました。浜ではえりも漁協の目黒事業所を拠点に、コンブやウニなどの漁が続いています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/えりも町",
+     "https://www.mlit.go.jp/sogoseisaku/region/tedukuri/pdf/Part26_H23/H23_ippan_01.pdf",
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok031.html"
+    ]
+   }
+  },
+  {
+   "index": 92,
+   "place": "音調津",
+   "old_name": "音調津",
+   "kind": "通過点",
+   "km": 1566.1,
+   "date": "1800-08-27",
+   "diary": false,
+   "specialty": {
+    "title": "広尾の毛ガニ・ツブ・ホッキ",
+    "era": "現在",
+    "sub": "広尾漁協の前浜でとれる種類豊富な旬の幸",
+    "body": "音調津は広尾町の南の浜で、広尾漁協の前浜ではサケやシシャモのほか、ケガニ、ツブ、タコ、ホッキ、昆布、フノリなど種類豊富な旬の幸が揚がります。漁協は毎月第4日曜日を「魚の日」として直売を行い、電話注文での発送にも応じています。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok032.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 93,
+   "place": "広尾",
+   "old_name": "広尾",
+   "kind": "宿泊地",
+   "km": 1573.4,
+   "date": "1800-08-27",
+   "diary": true,
+   "specialty": {
+    "title": "広尾の秋サケとシシャモ",
+    "era": "現在",
+    "sub": "親潮と黒潮が混じり合う十勝の南の漁場",
+    "body": "広尾町では、親潮と黒潮が混じり合う漁場で秋サケ、シシャモ、コンブなど北海道を代表する海の幸が揚がります。いちばん大きな漁であるサケマス漁の資源を安定させるため、管内で草分けとなる民営のサケマスふ化場も建てられました。漁協ではシシャモやサケを鮮魚や加工品として売っています。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok032.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "江戸からの手紙が届いた広尾の6日間",
+    "sub": "寛政12年7月8日〜13日、詰合の宿舎に6泊",
+    "body": "寛政12年(1800)7月8日、猿留からルベシベツで昼食をとって広尾に着いた忠敬は、支配勘定格の三浦善三や御小人目付の田口久治郎ら、幕府の役人が詰める宿舎に泊まりました。翌9日は雨で逗留し、10日には5月17日に江戸を出た手紙が届いたと日記に記しています。広尾には13日まで6泊し、14日にトウブイへ向けて出発しました。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=78",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=79",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=80",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=84"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "トカチ場所の会所があった広尾",
+    "body": "寛政のころ、十勝一帯はトカチ場所と呼ばれ、広尾に会所が置かれて、支配人が納税や宿泊などを取り扱いました。忠敬も寛政12年(1800)にここで幕府の詰合役人の宿舎に6泊しています。幕末の安政6年(1859)には仙台藩が丸山のふもとに陣屋を構え、その跡(仙台藩トカチ陣屋跡)は町の文化財になっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/広尾町",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=78"
+    ]
+   },
+   "now": {
+    "title": "十勝港とサンタランドの町 広尾町",
+    "body": "今の広尾町は十勝地方の南の端にあり、漁業、畑作、酪農を中心とする町です。国の重要港湾である十勝港があり、秋サケやシシャモなどが揚がります。昭和59年(1984)にノルウェーのオスロ市からサンタランドの認定を受け、冬にはイルミネーションのイベントが開かれます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/広尾町",
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok032.html"
+    ]
+   }
+  },
+  {
+   "index": 94,
+   "place": "豊似",
+   "old_name": "豊似",
+   "kind": "通過点",
+   "km": 1587.5,
+   "date": "1800-09-02",
+   "diary": false,
+   "specialty": {
+    "title": "広尾漁協の一夜干しと海の加工品",
+    "era": "現在",
+    "sub": "シシャモ・ホッケ・カレイなど前浜の魚の一夜干し",
+    "body": "豊似は広尾町の内陸寄りの集落です。町の広尾漁協食品部では、シシャモ、ホッケ、カレイ、八角、イカなどの一夜干しや、たらこ、タコ、筋子といった加工品を作っています。電話注文やインターネットでの注文にも応じ、前浜の味を各地へ届けています。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok032.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 95,
+   "place": "歴舟",
+   "old_name": "歴舟",
+   "kind": "通過点",
+   "km": 1602.4,
+   "date": "1800-09-02",
+   "diary": false,
+   "specialty": {
+    "title": "大樹のブランド鮭「樹煌士」",
+    "era": "現在",
+    "sub": "700〜800匹に1匹の若いオスの銀毛鮭",
+    "body": "歴舟川の流れる大樹町の大樹漁協がブランド化を進める「樹煌士(きこうし)」は、定置網漁の解禁後のわずかな時期にしか揚がらない若いオスの銀毛鮭です。水揚げされるサケのおよそ700〜800匹に1匹という貴重な鮭で、ほどよい脂と身のうま味が評価されています。新しい加工場ではシシャモやツブ、ホッキの加工も始まりました。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok033.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 96,
+   "place": "湧洞",
+   "old_name": "ユウトウ",
+   "kind": "通過点",
+   "km": 1627.8,
+   "date": "1800-09-04",
+   "diary": true,
+   "specialty": {
+    "title": "十勝の浜のサケとホッキ",
+    "era": "現在",
+    "sub": "豊頃町・浦幌町の沿岸を受け持つ大津漁協の漁",
+    "body": "湧洞は豊頃町の海ぞいで、太平洋岸に連なる潟湖の一つ、湧洞沼があります。豊頃町と浦幌町の沿岸を受け持つ大津漁協では、水揚げの7〜8割ほどを占めるサケ定置網漁のほか、ホッキ桁網漁、ししゃもこぎ網漁、つぶ籠漁などが営まれています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/湧洞沼",
+     "https://www.jfa.maff.go.jp/j/bousai/hamaplan/hokkaido_area/attach/pdf/hokkaido_area-59.pdf"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 97,
+   "place": "大津",
+   "old_name": "大津内",
+   "kind": "宿泊地",
+   "km": 1640.5,
+   "date": "1800-09-04",
+   "diary": true,
+   "specialty": {
+    "title": "大津の秋サケ",
+    "era": "現在",
+    "sub": "浜値の即売会がすぐ売り切れる人気の秋の味",
+    "body": "十勝川の河口にある豊頃町大津は、大津漁港を拠点にサケ定置網漁が盛んで、地域の水揚げの7〜8割ほどをサケが占めています。秋の「とよころ産業まつり」では大津の前浜でとれた秋サケが浜値で売られ、数量限定の即売会はすぐ売り切れるほどの人気です。",
+    "sources": [
+     "https://www.jfa.maff.go.jp/j/bousai/hamaplan/hokkaido_area/attach/pdf/hokkaido_area-59.pdf",
+     "https://www.gutabi.jp/event/detail/2753"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "十勝の玄関口になった大津の番屋",
+    "body": "大津は十勝川の河口にあり、寛政10年(1798)ごろから番屋や駅逓が置かれて、十勝の開拓とアイヌとの交易の拠点になりました。寛政12年(1800)、忠敬は往きに2泊、帰りに1泊し、宿を「仮家」と記しています。のちの十勝の開拓も十勝川を河口からさかのぼる形で進んだため、豊頃町は十勝発祥の地とされています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/豊頃町",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=86",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=118"
+    ]
+   },
+   "now": {
+    "title": "ジュエリーアイスの浜 豊頃町大津",
+    "body": "今の大津は豊頃町の漁業の拠点で、十勝発祥の地を示す碑が立っています。大津海岸は、厳しい寒さの時期に砂浜へ「ジュエリーアイス」と呼ばれる氷のかたまりが現れることで知られるようになりました。ハルニレの木を町のシンボルとし、十勝川の河口周辺は生物多様性の観点から重要度の高い海域にも選ばれています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/豊頃町"
+    ]
+   }
+  },
+  {
+   "index": 98,
+   "place": "厚内",
+   "old_name": "アツナイ",
+   "kind": "通過点",
+   "km": 1670.8,
+   "date": "1800-09-06",
+   "diary": true,
+   "specialty": {
+    "title": "厚内漁港のサケとシシャモ",
+    "era": "現在",
+    "sub": "大津漁協厚内支所の浜の漁",
+    "body": "浦幌町厚内は大津漁協の厚内支所がある漁村で、第1種漁港の厚内漁港から漁に出ます。前浜では水揚げの多くを占めるサケ定置網漁のほか、シシャモこぎ網漁やホッキ桁網漁も行われています。",
+    "sources": [
+     "https://www.jfa.maff.go.jp/j/bousai/hamaplan/hokkaido_area/attach/pdf/hokkaido_area-59.pdf",
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok034.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 99,
+   "place": "尺別",
+   "old_name": "尺別",
+   "kind": "宿泊地",
+   "km": 1684.7,
+   "date": "1800-09-06",
+   "diary": true,
+   "specialty": {
+    "title": "音別の蕗(ふき)",
+    "era": "現在(北海道開拓のころからの特産)",
+    "sub": "瑞々しくシャキッとした音別の蕗",
+    "body": "尺別のある釧路市音別町では、蕗が北海道開拓に貢献してきた特産品とされ、水のよい土地に自生する蕗は瑞々しくシャキッとしていると評判です。自生の蕗が減ったため、一般社団法人「音別ふき蕗団」が減農薬・無農薬での栽培に取り組み、アクの少ない蕗を育てています。",
+    "sources": [
+     "https://www.hkd.mlit.go.jp/ky/ns/nou_sin/splaat000001hup1-att/splaat000001hvge.pdf"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "「蝦夷地往来中の大波濤」",
+    "sub": "寛政12年7月18日〜21日、尺別の仮家に4泊",
+    "body": "寛政12年(1800)7月18日、大津内を発った忠敬一行はオコツペアツナイで昼食をとり、尺別の仮家に入りました。翌19日には波が高く、丘の上へ30間(約55m)ほども打ち上げたと記し、「蝦夷地往来中の大波濤なり」と書き残しています。一行は尺別に4泊し、22日に白糠へ向かいました。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=88",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=89",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=92"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "白糠と十勝を結ぶ海ぞいの宿",
+    "body": "江戸後期の尺別は、白糠から十勝へ向かう海ぞいの道の途中にあり、忠敬は寛政12年(1800)の往きに4泊、帰りに2泊した宿を「仮家」と記しています。音別の歴史では、和人による開発が始まったのは1800年ごろとされ、ちょうど忠敬が通った時期にあたります。往きの滞在中には、丘の上まで波が打ち上がる大荒れの海も経験しました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/音別町",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=88",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=89",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=116",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=117"
+    ]
+   },
+   "now": {
+    "title": "釧路市音別町の尺別",
+    "body": "尺別は今の釧路市音別町の一部です。大正4年(1915)に白糠村から分かれて尺別村ができ、大正11年(1922)に音別村へ名を改めたのち、平成17年(2005)に釧路市と合併しました。かつて1万人をこえた音別の人口は2千人ほどに減り、尺別は住む人が20人に満たない地区の一つになっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/音別町"
+    ]
+   }
+  },
+  {
+   "index": 100,
+   "place": "白糠",
+   "old_name": "白糠",
+   "kind": "宿泊地",
+   "km": 1708.3,
+   "date": "1800-09-10",
+   "diary": true,
+   "specialty": {
+    "title": "白糠の柳だこ",
+    "era": "現在",
+    "sub": "正月用にプロが指名する人気の高級品",
+    "body": "白糠は太平洋の暖流と寒流が交わる漁場に面し、名産の「柳だこ」は正月用品として築地市場のプロから指名を受けてきた人気の品です。たこキムチやたこ串、まんまの塩辛など加工品も豊富で、国道38号ぞいの「道の駅しらぬか 恋問館」で水産加工品が売られています。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok035.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "千人同心の仮屋で天文を語る",
+    "sub": "寛政12年7月22日〜23日、原半左衛門仮屋に2泊",
+    "body": "寛政12年(1800)7月22日、パシクロで昼食をとって白糠に着いた忠敬は、この年に八王子千人同心を率いて白糠に入った原半左衛門の仮屋に泊まりました。その日、原の手付で同心の吉田元治が宿を訪れ、忠敬と天文について語り合っています。翌23日には肝煎の前島新兵衛ら原の手付の人々も見舞いに訪れました。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=92",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=93",
+     "https://ja.wikipedia.org/wiki/白糠町"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "八王子千人同心が入った白糠場所",
+    "body": "白糠には寛永9年(1632)に白糠場所が開かれ、寛政12年(1800)には八王子千人同心の原半左衛門(原胤敦)ら50人が入植しました。忠敬はちょうどその年に原の仮屋に泊まり、同心たちと交流しています。のちの安政年間には箱館の開港をきっかけに幕府がここで石炭を掘りはじめ、北海道での石炭採掘のはじまりといわれます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/白糠町",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=92"
+    ]
+   },
+   "now": {
+    "title": "柳だこと恋問海岸の白糠町",
+    "body": "今の白糠町は酪農と漁業が盛んな町で、海産物を中心とした返礼品により、ふるさと納税の寄付額が全国でも指おりです。港の東には採炭の歴史を伝える「石炭岬」の地名が残ります。道の駅しらぬか恋問館の展望デッキからは、恋問海岸の景色を眺められます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/白糠町",
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok035.html"
+    ]
+   }
+  },
+  {
+   "index": 101,
+   "place": "大楽毛",
+   "old_name": "オタノシケ",
+   "kind": "通過点",
+   "km": 1726.2,
+   "date": "1800-09-12",
+   "diary": true,
+   "specialty": {
+    "title": "釧路のシシャモ",
+    "era": "現在",
+    "sub": "北海道の太平洋の一部にしかいない希少な魚",
+    "body": "大楽毛は昭和24年(1949)に白糠町から釧路市へ編入された地区です。釧路市漁協は、北海道の太平洋側の一部にしかすまない希少なシシャモを漁獲していて、資源を守るためにシシャモやホッキ、ウニを増やす取り組みも進めています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/白糠町",
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok036.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 102,
+   "place": "クスリ",
+   "old_name": "クスリ",
+   "kind": "宿泊地",
+   "km": 1743.2,
+   "date": "1800-09-12",
+   "diary": true,
+   "specialty": {
+    "title": "釧路の昆布巻",
+    "era": "現在",
+    "sub": "地元の魚を厚葉昆布で巻いた郷土の味",
+    "body": "釧路では、サケやサンマ、ニシン、シシャモなど地元で揚がった魚を厚葉昆布で巻いた昆布巻が人気です。釧路東部の浜では、棹前昆布から始まる昆布漁が営まれ、結び昆布やとろろ昆布などの加工品も作られています。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok037.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "幕府の役人がそろうクスリ",
+    "sub": "寛政12年7月24日、クスリに1泊",
+    "body": "寛政12年(1800)7月24日、白糠を発った忠敬はオタノシケ(今の大楽毛)で昼食をとり、クスリ(今の釧路)に着きました。この日の記録には、詰合として支配勘定の菊池宗内と普請役の庵原久作、さらに巡視中の勘定組頭村田鉄太郎の名が残っています。幕府が東蝦夷地を直轄した翌年で、多くの役人がこの地に入っていたことがわかります。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=94"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "松前藩が置いたクスリ場所",
+    "body": "今の釧路は江戸時代には「クスリ」と呼ばれ、寛永年間(1600年代)に松前藩がクスリ場所を置きました。寛政11年(1799)ごろには厳島神社がまつられ、幕府が東蝦夷地を直轄したことがきっかけだという説があります。忠敬は寛政12年(1800)の往きと帰りに1泊ずつし、帰りは会所に泊まりました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/釧路市",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=94",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=114"
+    ]
+   },
+   "now": {
+    "title": "道東の中心都市 釧路市",
+    "body": "明治2年(1869)に「クスリ」から「釧路」へ名が改められ、今の釧路市は道東の政治・経済の中心都市になっています。国際バルク戦略港湾の釧路港をもつ臨海工業都市でもあり、港は北洋漁業の基地として歩んできました。市内の米町には、大正から昭和の初めの暮らしを伝える米町ふるさと館があります。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/釧路市",
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok036.html"
+    ]
+   }
+  },
+  {
+   "index": 103,
+   "place": "昆布森",
+   "old_name": "昆布森",
+   "kind": "宿泊地",
+   "km": 1757.9,
+   "date": "1800-09-13",
+   "diary": true,
+   "specialty": {
+    "title": "昆布森の天然コンブ",
+    "era": "現在",
+    "sub": "「昆布の森」とも呼ばれる豊かなコンブ漁場",
+    "body": "「昆布の森」とも呼ばれる昆布森は、その名のとおりコンブ資源に恵まれた前浜をもち、コンブ漁業と定置網漁業が漁の中心です。太平洋で育った天然のコンブはブランドとして品質の向上が図られ、さお前昆布やだし昆布などが漁協で売られています。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok038.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "番屋が旅人の宿になった浜",
+    "body": "江戸後期の昆布森は、クスリから厚岸へ向かう海ぞいの道の途中にある浜でした。忠敬は寛政12年(1800)の往きに2泊、帰りに1泊し、日記の記録では往きの宿を「本宅」、帰りの宿を「本番屋」としています。漁場の番屋が、幕府の御用で旅をする人の宿にもなっていました。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=95",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=96",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=113"
+    ]
+   },
+   "now": {
+    "title": "釧路町昆布森と国定公園の海岸",
+    "body": "昆布森村は昭和30年(1955)に釧路村と合併し、今は昭和55年(1980)に町になった釧路町の一部です。海岸は厚岸霧多布昆布森国定公園に含まれます。昆布森漁協はコンブ漁や定置網漁を営み、仙鳳趾地区のカキ養殖ではブランド化も進めています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/釧路町",
+     "https://ja.wikipedia.org/wiki/浜中町",
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok038.html"
+    ]
+   }
+  },
+  {
+   "index": 104,
+   "place": "仙鳳趾",
+   "old_name": "仙凰趾",
+   "kind": "宿泊地",
+   "km": 1781.2,
+   "date": "1800-09-15",
+   "diary": true,
+   "specialty": {
+    "title": "仙鳳趾のカキ",
+    "era": "現在",
+    "sub": "冷たい海で一年中食べられる厚岸湾のカキ",
+    "body": "厚岸湾に面した仙鳳趾は牡蠣の名産地として知られ、近年はカキ養殖が盛んでブランド化も進んでいます。年間を通じて涼しく水温が低いため、一年中カキが食べられるのも魅力です。地名はアイヌ語の「魚のわきたつところ」「小魚がたくさんいるところ」に由来するといわれます。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok038.html",
+     "https://ja.wikipedia.org/wiki/仙鳳趾村"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "雨で足止めの仙鳳趾",
+    "sub": "寛政12年7月27日〜28日、仙鳳趾に2泊",
+    "body": "寛政12年(1800)7月27日、昆布森を発った忠敬一行は、ションデキで昼食をとって仙鳳趾に着き、昆布森と同じく「本宅」と記された宿に泊まりました。翌28日は雨で動けず、仙鳳趾に逗留しています。29日に厚岸へ向かいました。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=97",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=98",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=99"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "魚のわきたつ浜",
+    "body": "仙鳳趾の地名は、アイヌ語の「魚のわきたつところ」「小魚がたくさんいるところ」に由来するといわれ、魚の多い浜でした。忠敬は寛政12年(1800)の往きにここで2泊し、帰りにもションデキで昼食をとっています。宿は昆布森と同じく、日記の記録で「本宅」と呼ばれる建物でした。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/仙鳳趾村",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=97",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=113"
+    ]
+   },
+   "now": {
+    "title": "カキの名産地 釧路町仙鳳趾村",
+    "body": "今の仙鳳趾は釧路町の東の端にある大字「仙鳳趾村」で、牡蠣の名産地として知られています。昆布森漁協の仙鳳趾地区ではカキ養殖が盛んで、ブランド化が進められています。地区には厚岸湾に突き出す尻羽岬もあります。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/仙鳳趾村",
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok038.html"
+    ]
+   }
+  },
+  {
+   "index": 105,
+   "place": "門静",
+   "old_name": "門静",
+   "kind": "通過点",
+   "km": 1804.9,
+   "date": "1800-09-17",
+   "diary": false,
+   "specialty": {
+    "title": "厚岸のアサリとホッキ",
+    "era": "現在",
+    "sub": "湿原と森の栄養が育てる厚岸の貝",
+    "body": "門静は厚岸町の西部、厚岸湾ぞいの地区です。厚岸湾とそれにつながる厚岸湖には、別寒辺牛湿原や森林から豊富な栄養分が流れ込むため、カキだけでなくアサリやホッキなどの貝類も味、質ともに定評があります。貝類は「○○えもん」シリーズとしてブランド化されています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/門静",
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok039.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 106,
+   "place": "厚岸",
+   "old_name": "厚岸",
+   "kind": "宿泊地",
+   "km": 1812.6,
+   "date": "1800-09-17",
+   "diary": true,
+   "specialty": {
+    "title": "厚岸のカキ「かきえもん」",
+    "era": "現在",
+    "sub": "国内で唯一、一年中出荷できるカキの産地",
+    "body": "厚岸は国内で唯一、一年中カキを出荷できる産地です。低温で成長が遅くなるカキの性質を生かして養殖の時期を調整でき、海水と淡水がまじる厚岸湖・厚岸湾で育つカキは甘みが濃いのが特徴です。シングルシードカキ「かきえもん」は厚岸のブランドとして全国で高い評価を得ています。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok039.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "役所の便に江戸への手紙を託す",
+    "sub": "寛政12年7月29日〜8月1日、厚岸の仮家に3泊",
+    "body": "寛政12年(1800)7月29日、仙鳳趾から厚岸に着いた忠敬は仮家に泊まり、記録には御勘定の大田十右衛門、普請役の戸田又大夫・木津半之丞といった詰合の役人の名が残っています。8月1日には、役所へ送る公用の手紙のついでに、江戸への手紙も届けてもらうよう願い出ました。3泊したのち、2日にノコベリ別へ向けて東へ進みました。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=99",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=101",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=102"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "外国船も訪れた良港 アッケシ場所",
+    "body": "厚岸は天然の良港で、寛永20年(1643)にはオランダ東インド会社の船カストリクム号が寄港して記録を残しました。松前藩のアッケシ場所が置かれ、アイヌと和人の交易や、箱館と根室・千島を結ぶ中継地となりましたが、寛政元年(1789)にはクナシリ・メナシの戦いも起こっています。寛政11年(1799)に東蝦夷地が幕府の直轄となり、忠敬が訪れた4年後の文化元年(1804)には蝦夷三官寺の一つ、国泰寺が建てられました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/厚岸町"
+    ]
+   },
+   "now": {
+    "title": "カキの町 厚岸町",
+    "body": "今の厚岸町は、天然の良港をつくる厚岸湾と、その奥の厚岸湖を抱える漁業の町です。古くからカキの産地として知られ、湖の奥に広がる別寒辺牛湿原や森からの栄養が貝を育てています。漁協の直売店には殻かきやアサリ、さんまなど前浜の幸が並びます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/厚岸町",
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok039.html"
+    ]
+   }
+  },
+  {
+   "index": 107,
+   "place": "糸魚沢",
+   "old_name": "糸魚沢",
+   "kind": "通過点",
+   "km": 1830.3,
+   "date": "1800-09-20",
+   "diary": false,
+   "specialty": {
+    "title": "厚岸の「大黒さんま」",
+    "era": "現在",
+    "sub": "味と鮮度を誇る厚岸の「大黒」シリーズ",
+    "body": "糸魚沢は厚岸町の内陸、旧糸魚沢駅のあたりの集落です。厚岸漁協では、味と鮮度を誇る「大黒さんま」などの「大黒」シリーズがブランドとして全国的に評価され、糠さんまやピリ辛さんま、わさび漬けさんまといった加工品も作られています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/糸魚沢",
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok039.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 108,
+   "place": "姉別",
+   "old_name": "姉別",
+   "kind": "宿泊地",
+   "km": 1860.6,
+   "date": "1800-09-21",
+   "diary": true,
+   "specialty": {
+    "title": "浜中の牛乳",
+    "era": "現在",
+    "sub": "ハーゲンダッツやカルピスの原料になる高品質の生乳",
+    "body": "姉別のある浜中町では、北部の内陸で酪農が盛んです。ここで生産される生乳は高品質で、高級アイスクリーム「ハーゲンダッツ」や乳酸菌飲料「カルピス」の原料に使われています。町には高梨乳業の地域子会社の本社も置かれています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/浜中町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "来ない迎えの舟を待つ",
+    "sub": "寛政12年8月3日〜6日、姉別の番屋に4泊",
+    "body": "寛政12年(1800)8月3日、ノコベリ別からオイナオシで昼食をとって姉別の番屋に着いた忠敬は、ネムロからの迎えの舟を待ちました。4日も5日も舟は来ずに逗留が続き、6日になってようやくニシベツから迎えの舟が来たものの、遅い迎えだったためその日も逗留しています。一行は7日に西別へ向かいました。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=103",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=104",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=105",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=106",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=107"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "キイタップ場所の奥の番屋",
+    "body": "姉別のある浜中町の地域は、元禄14年(1701)に厚岸場所から分かれてできたキイタップ場所(のちの霧多布場所)にはじまります。忠敬が寛政12年(1800)に泊まった姉別の宿は番屋で、ここで根室方面からの迎えの舟を4泊して待ちました。西別から引き返した帰りにも、ここに1泊しています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/浜中町",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=103",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=104",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=109"
+    ]
+   },
+   "now": {
+    "title": "酪農と湿原の町 浜中町",
+    "body": "今の姉別は浜中町の内陸の集落で、町の北部の内陸は酪農が盛んな地域です。浜中町の生乳はハーゲンダッツやカルピスの原料になるほど高品質と評価されています。町の南部には約3,168haの霧多布湿原が広がり、厚岸霧多布昆布森国定公園に含まれています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/浜中町"
+    ]
+   }
+  },
+  {
+   "index": 109,
+   "place": "西別",
+   "old_name": "西別",
+   "kind": "宿泊地",
+   "km": 1894.0,
+   "date": "1800-09-25",
+   "diary": true,
+   "specialty": {
+    "title": "献上の伝統を継ぐ西別鮭",
+    "era": "江戸時代(寛政12年)から現在",
+    "sub": "寛政12年に幕府への献上品となった塩引き鮭",
+    "body": "摩周湖の伏流水を源とする西別川に帰ってくるサケは「西別サケ」と呼ばれ、丹念に塩引きされたものが寛政12年(1800)に徳川幕府への献上品となりました。別海漁協は今もその伝統を受け継ぎ、山漬け・塩抜き・寒風干しの製法で1尾ずつ手作りした「献上造り」を売っています。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok046.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "鮭漁のさなか、西別で引き返す",
+    "sub": "寛政12年8月7日〜8日、西別の仮屋に2泊",
+    "body": "寛政12年(1800)8月7日、迎えの舟で西別の仮屋に着いた忠敬に、ネムロ詰合の役人から相談がありました。鮭の引網漁の最中で人手がなく、迎えや送りの舟を出すと漁にも差し支えるので、ネムロまで行かずにここで済ませてほしいというのです。忠敬はこれを受けて引き返すことにし、人足と渡し船を願い出たうえで、7日と8日にクナシリ島やネムロなどの方位を測りました。ここが第1次測量のいちばん東の地点です。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=107",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=108"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "献上鮭がはじまった年の西別",
+    "body": "「西別」の名はアイヌ語の「ヌウㇱペッ」(豊漁の川)に由来するとされ、その名のとおり鮭のよくとれる川でした。この川の塩引き鮭は寛政12年(1800)に徳川幕府への献上品となり、忠敬が訪れたのは、ちょうどその年の秋の鮭漁の最中でした。役人たちが漁の人手不足を理由に、ここで測量を切り上げるよう忠敬に頼んだほどです。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/別海町",
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok046.html",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=107"
+    ]
+   },
+   "now": {
+    "title": "酪農の町 別海町の本別海",
+    "body": "忠敬が泊まった西別は今の別海町本別海のあたりで、大正12年(1923)に別海村ができたときには、はじめ役場がここに置かれました。町は昭和31年(1956)からの根釧パイロットファームや新酪農村の建設によって、広大な酪農地帯になりました。本別海の別海漁港では、毎年10月の第2日曜日に「西別川あきあじまつり」が開かれます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/別海町",
+     "https://www.visit-hokkaido.jp/event/detail_11144.html"
+    ]
+   }
+  },
+  {
+   "index": 110,
+   "place": "厚床",
+   "old_name": "厚床",
+   "kind": "通過点",
+   "km": 1919.8,
+   "date": "1800-09-27",
+   "diary": false,
+   "specialty": {
+    "title": "風蓮湖のコマイと貝",
+    "era": "現在",
+    "sub": "氷に穴をあけてとる冬の「氷下魚」",
+    "body": "厚床は根室市の西部、風蓮湖に近い内陸の地区です。根室湾中部漁協の受け持つ風蓮湖や温根沼では、アサリやホッキ、カキなど季節ごとの貝がとれます。冬には氷に穴をあけて網をしかける伝統の「氷下待網漁」でコマイ(氷下魚)が揚がり、一匹ずつ生干しにされます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/根室市",
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok045.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 111,
+   "place": "ノコベリベツ",
+   "old_name": "ノコベリ別",
+   "kind": "宿泊地",
+   "km": 1949.5,
+   "date": "1800-09-28",
+   "diary": true,
+   "specialty": {
+    "title": "霧多布の昆布しょうゆと浜中養殖うに",
+    "era": "現在",
+    "sub": "四季を通じて魚介が揚がる霧多布の浜",
+    "body": "ノコベリ別のある浜中町の霧多布では、コンブ、サケ、サンマ、カニ、エビと四季を通じて魚介が揚がり、加工品でいちばん人気なのは昆布しょうゆです。近年は「浜中養殖うに」の評価が高まり、令和5年(2023)にGI(地理的表示)保護制度に登録されました。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok041.html",
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok040.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "帰り道の夕暮れの地震",
+    "sub": "寛政12年8月2日と8月10日、ノコベリ別の番屋に泊まる",
+    "body": "忠敬は寛政12年(1800)8月2日、厚岸からヤブイで昼食をとってノコベリ別の番屋に泊まり、翌日姉別へ進みました。西別から引き返した帰りの8月10日には、オイナオシで昼食をとって再びノコベリ別に泊まり、その夕方、暮六ツ(日の入りのころ)を少し過ぎたころに小さな地震があったと記しています。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=102",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=110"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "霧多布場所の番屋",
+    "body": "ノコベリ別はアイヌ語の地名で、場所ははっきりせず、このアプリでは今の浜中町茶内のあたりと推定しています。元禄14年(1701)に厚岸場所から分かれたキイタップ場所(のちの霧多布場所)の地域にあり、忠敬は寛政12年(1800)の往きと帰りにここの番屋に泊まりました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/浜中町",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=102",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ]
+   },
+   "now": {
+    "title": "浜中町の内陸 茶内",
+    "body": "茶内は浜中町の内陸の集落で、町の北部の内陸では酪農が盛んです。海側の霧多布には約3,168haの霧多布湿原が広がり、浜中町には平成23年(2011)に「ルパン三世通り」も開設されました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/浜中町"
+    ]
+   }
+  },
+  {
+   "index": 112,
+   "place": "厚岸",
+   "old_name": "厚岸",
+   "kind": "宿泊地",
+   "km": 1975.4,
+   "date": "1800-09-29",
+   "diary": true,
+   "specialty": {
+    "title": "厚岸の折うにと毛がに",
+    "era": "現在",
+    "sub": "漁協直売店「エーウロコ」に並ぶ前浜の幸",
+    "body": "厚岸漁協の直売店「エーウロコ」には、厚岸の前浜でとれた折うにや殻うに、毛がに、生の時しらずなど季節の海の幸が並びます。コンブも種類が豊富で、昆布製品が多くそろっています。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok039.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "宗平に阿寒の山を測らせる",
+    "sub": "寛政12年8月11日〜12日、厚岸に2泊(帰り道)",
+    "body": "西別から引き返した忠敬は、寛政12年(1800)8月11日、ヤブイで昼食をとって再び厚岸に着きました。翌12日には、先の宿場へ到着を知らせる先触を出すとともに、同行の宗平をバラサンに登らせて、遠くのオアカン(雄阿寒岳)・メアカン(雌阿寒岳)の方位を測らせています。",
+    "sources": [
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=112"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 113,
+   "place": "仙鳳趾",
+   "old_name": "ションデキ",
+   "kind": "通過点",
+   "km": 2006.8,
+   "date": "1800-10-01",
+   "diary": true,
+   "specialty": {
+    "title": "「浜のお母さん」の昆布醤油",
+    "era": "現在",
+    "sub": "昆布森漁協のオリジナル商品",
+    "body": "昆布森漁協では、「浜のお母さん」が企画するオリジナル商品が隠れた人気で、昆布醤油・つゆや頭こい昆布などが売られています。仙鳳趾地区のカキとあわせて、コンブの浜ならではの味が楽しめます。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok038.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 114,
+   "place": "昆布森",
+   "old_name": "昆布森",
+   "kind": "宿泊地",
+   "km": 2030.0,
+   "date": "1800-10-01",
+   "diary": true,
+   "specialty": {
+    "title": "道東の棹前昆布",
+    "era": "現在",
+    "sub": "夏の本格的な漁の前にとる若い昆布",
+    "body": "釧路の東の浜の昆布漁は、夏の本漁の前にとる「棹前昆布」から始まります。昆布森漁協でも、さお前昆布やすりむ昆布が売られています。釧路市東部漁協では、若いコンブが茂る海に自主的な禁漁区や保護区を設けて、資源を守っています。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok037.html",
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok038.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 115,
+   "place": "クスリ",
+   "old_name": "クスリ",
+   "kind": "宿泊地",
+   "km": 2044.7,
+   "date": "1800-10-02",
+   "diary": true,
+   "specialty": {
+    "title": "釧路沖のマイワシ",
+    "era": "現在",
+    "sub": "寒流と暖流がぶつかる海の回遊魚",
+    "body": "寒流と暖流がぶつかり合う釧路沖はプランクトンが豊富とされ、脂ののったマイワシなど回遊魚の水揚げが盛んです。沿岸ではカレイ類やタラも揚がります。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok036.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 116,
+   "place": "大楽毛",
+   "old_name": "オタノシケ",
+   "kind": "通過点",
+   "km": 2061.6,
+   "date": "1800-10-03",
+   "diary": true,
+   "specialty": {
+    "title": "北洋漁業の基地 釧路港",
+    "era": "現在",
+    "sub": "70年余りの歩みと沿岸資源を守る取り組み",
+    "body": "釧路港は北洋漁業の基地として歩み、200海里時代の到来や魚の種類の移り変わりなどの変化に向き合いながら、市場の機能を充実させてきました。釧路市漁協は沿岸の資源を守るため、シシャモやホッキ、ウニを増やす取り組みを行っています。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok036.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 117,
+   "place": "白糠",
+   "old_name": "白糠",
+   "kind": "宿泊地",
+   "km": 2079.5,
+   "date": "1800-10-03",
+   "diary": true,
+   "specialty": {
+    "title": "白糠の毛がにと一夜干し本ししゃも",
+    "era": "現在",
+    "sub": "白糠漁協の直販品",
+    "body": "1年を通してサケやホッキ貝などさまざまな海産物がとれる白糠では、漁協が冷凍毛がに、活ほっき貝、ほっけ・柳かれい・宗八がれいの一夜干し、一夜干し本ししゃもなどを扱っています。インターネットの「しらぬか味覚直行便」でも注文できます。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok035.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 118,
+   "place": "音別",
+   "old_name": "音別",
+   "kind": "通過点",
+   "km": 2094.1,
+   "date": "1800-10-04",
+   "diary": false,
+   "specialty": {
+    "title": "音別の蕗の佃煮とレシピ",
+    "era": "現在",
+    "sub": "蕗加工場の再開と新しい使い道",
+    "body": "音別では、「音別ふき蕗団」が蕗のレシピを紹介したり、佃煮を復元したり、蕗の葉の抽出液を活かしたりと、さまざまな形で特産の蕗を発信しています。連携先では閉鎖されていた蕗の加工場が再開され、働く場も生まれています。",
+    "sources": [
+     "https://www.hkd.mlit.go.jp/ky/ns/nou_sin/splaat000001hup1-att/splaat000001hvge.pdf"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 119,
+   "place": "厚内",
+   "old_name": "アツナイの岬",
+   "kind": "通過点",
+   "km": 2117.0,
+   "date": "1800-10-06",
+   "diary": true,
+   "specialty": {
+    "title": "十勝の浜のツブ",
+    "era": "現在",
+    "sub": "大津漁協のつぶ籠漁・えぞばいつぶ籠漁",
+    "body": "厚内を含む大津漁協の地区では、サケやホッキ、シシャモの漁とともに、つぶ籠漁やえぞばいつぶ籠漁が営まれ、ツブ貝が揚がります。漁協は豊頃町大津の第4種漁港と浦幌町厚内の第1種漁港を拠点にしています。",
+    "sources": [
+     "https://www.jfa.maff.go.jp/j/bousai/hamaplan/hokkaido_area/attach/pdf/hokkaido_area-59.pdf"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 120,
+   "place": "大津",
+   "old_name": "大津内",
+   "kind": "宿泊地",
+   "km": 2147.3,
+   "date": "1800-10-06",
+   "diary": true,
+   "specialty": {
+    "title": "大津のホッキ",
+    "era": "現在",
+    "sub": "大津漁協のホッキ桁網漁",
+    "body": "豊頃町大津の前浜では、サケ定置網漁とならんでホッキ桁網漁が営まれています。水揚げの7〜8割ほどを占めるサケの漁獲が近年は低迷しているため、大津漁協は「浜の活力再生プラン」を立てて浜の立て直しに取り組んでいます。",
+    "sources": [
+     "https://www.jfa.maff.go.jp/j/bousai/hamaplan/hokkaido_area/attach/pdf/hokkaido_area-59.pdf"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  }
+ ]
+}
