@@ -95,6 +95,7 @@ python -m http.server 8000
 ### 地図(`maps/`)
 
 - 蝦夷地の大図・中図は `maps/chapter1/{large,mid}/<id>_painted.png`(塗った絵)があるものだけを使う。塗った絵が増えたら `python -X utf8 app/make_maps.py` を実行して commit する。長い辺 1600px の WebP(1枚 130〜310KB)と座標の JSON を `app/maps/` に作り、一覧 `app/maps/index.json`(`{"small": [...], "mid": [...], "large": [...]}`)を書き直す。
+- make_maps.py は、枠ごとの塗りの色あいの違いもそろえる(画像生成は使わない、元の `*_painted.png` は書きかえない)。陸と海(陸地マスクで分ける)それぞれ、色の平均と標準偏差を基準の図(大図は large-015、中図は mid-004)に合わせ、隣に絵のある図がある辺は境目の色を両側の中間に寄せて、内側 48px でなじませる。新しく塗られた図にも、実行すればかかる。前後の見比べ: `docs/screens/11-seam-before-after.png`(上が前、下が後)。
 - 小図はまだ試作の `proto/painted/small`(`maps/small.jpg`)。試作の道南の中図・大図は、新しい mid-004・large-014 に置きかえた。
 - 図の JSON は `proto/basemaps/*.json` と同じ形(`width`, `height`, `bounds`、Web メルカトル)に `image`(同じフォルダの絵)を足したもの。
 - 同じ段の絵のある図は、緯度経度どおりに並べて1枚の地図にして出す(`lib.js` の `mosaic`)。指でずらすと隣の図に続き、道も境目でつながる。絵は、見えている所とそのまわり(図1枚ぶん)に来たときに読みこむ。絵の無い枠は和紙の地のまま。
