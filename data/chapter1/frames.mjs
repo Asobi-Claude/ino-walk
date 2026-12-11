@@ -18,6 +18,9 @@ const r = (v, n = 4) => Number(v.toFixed(n));
 // 格子のずらし(画素単位なので、ずらしても隣の枠と画素の並びがそろう)。dx: 全体を東へ。dy: 列ごとに北へ
 // 中図: 東へ300px・東の列だけ北へずらすと、蝦夷地の道が2枚に収まる(ずらさないと5枚。端の3枚は道が少ししか通らない)
 const SHIFT = { large: { dx: 0, dy: {} }, mid: { dx: 300, dy: { 1: 455 } } };
+// 本州の中図(行き帰りの奥州街道、千住〜三厩)は格子の枠でなく、同じ画素の並びの上に3枚を縦に置く。
+// 西へ100px(東京が端に寄らないよう)、隣の枠(と蝦夷地の mid-004)と OVERLAP px ずつ重ねる
+const HONSHU_MID = { dx: 200, overlap: 128, count: 3 };
 
 function frames(name) {
   const meta = JSON.parse(readFileSync(here(`../../proto/basemaps/${name}.json`), 'utf8'));
@@ -34,21 +37,39 @@ function frames(name) {
     const c = cells.get(key) || cells.set(key, { i, j, kms: [] }).get(key);
     c.kms.push(km);
   }
-  const list = [...cells.values()].sort((a, b2) => a.kms[0] - b2.kms[0]).map((c, n) => {
-    const west = b.west + c.i * dLon, n0 = merc(north(c.i));
-    const box = { west: r(west, 6), east: r(west + dLon, 6), south: r(lat(n0 - (c.j + 1) * dM), 6), north: r(lat(n0 - c.j * dM), 6) };
+  const describe = (box, kms) => {
     const stays = route.places.filter(p => p.kind !== '通過点' &&
       p.coord[0] >= box.west && p.coord[0] < box.east && p.coord[1] >= box.south && p.coord[1] < box.north);
     return {
-      id: `${name}-${String(n + 1).padStart(3, '0')}`,
-      region: c.kms.some(k => k > ezo[0] && k < ezo[1]) ? '蝦夷地' : '本州',
+      region: kms.some(k => k > ezo[0] && k < ezo[1]) ? '蝦夷地' : '本州',
       ...box,
-      km_on_route: r(c.kms.length * 0.5, 1),
-      first_km: r(c.kms[0], 1),
+      km_on_route: r(kms.length * 0.5, 1),
+      first_km: r(kms[0], 1),
       stays: [...new Set(stays.map(p => p.name))],
-      same_as_prototype: c.i === 0 && c.j === 0 && !s.dx && !s.dy[0] || undefined,
     };
+  };
+  let list = [...cells.values()].sort((a, b2) => a.kms[0] - b2.kms[0]).map(c => {
+    const west = b.west + c.i * dLon, n0 = merc(north(c.i));
+    const box = { west: r(west, 6), east: r(west + dLon, 6), south: r(lat(n0 - (c.j + 1) * dM), 6), north: r(lat(n0 - c.j * dM), 6) };
+    return { ...describe(box, c.kms), same_as_prototype: c.i === 0 && c.j === 0 && !s.dx && !s.dy[0] || undefined };
   });
+  if (name === 'mid') {
+    const h = HONSHU_MID, pxM = dM / meta.height, west = meta.bounds.west + h.dx / meta.width * dLon;
+    const top = merc(meta.bounds.north) - (meta.height - h.overlap) * pxM; // いちばん北の枠の北端 = mid-004 の南端より overlap px 北
+    const honshu = [...Array(h.count)].map((_, k) => {
+      const n0 = top - k * (meta.height - h.overlap) * pxM;
+      const box = { west: r(west, 6), east: r(west + dLon, 6), south: r(lat(n0 - dM), 6), north: r(lat(n0), 6) };
+      const kms = [];
+      for (let km = 0; km <= route.total; km += 0.5) {
+        if (km > ezo[0] && km < ezo[1] || boat_legs.some(l => km > l.from_km && km < l.to_km)) continue;
+        const [lo, la] = pointAt(route, km);
+        if (lo >= box.west && lo < box.east && la >= box.south && la < box.north) kms.push(km);
+      }
+      return { ...describe(box, kms), overlap_px: h.overlap };
+    }).sort((a, b2) => a.first_km - b2.first_km);
+    list = [...honshu, ...list.filter(f => f.region === '蝦夷地')];
+  }
+  list = list.map((f, n) => ({ id: `${name}-${String(n + 1).padStart(3, '0')}`, ...f }));
   const count = reg => list.filter(f => f.region === reg).length;
   return {
     shift_px: s,

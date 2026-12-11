@@ -139,6 +139,7 @@ def build(kind, fr, out_dir):
                   "contour_levels_m": base["levels"], "index_contour_every_m": base["index_every"]},
         "water": "海 = 標高タイルのデータなし。湖 = ベクトルタイルの水域のうち標高のある所(幅約300m未満の川の水域は除く)。海岸線の線は湖岸も描く",
         "stays": fr["stays"],
+        **({"overlap_px": fr["overlap_px"]} if "overlap_px" in fr else {}),
         "sources": {"dem": f"国土地理院 標高タイル dem_png z{z}", "river": f"国土地理院 ベクトルタイル experimental_bvmap river z{rz}",
                     "water": f"国土地理院 ベクトルタイル experimental_bvmap waterarea z{rz}"},
     }
@@ -163,7 +164,13 @@ def selfcheck():
               (p(L, "large-015"), 140.66, 41.98, 0),      # 大沼 = 水
               (p(L, "large-016"), 140.70, 42.70, 255),    # 洞爺湖の北の陸
               (p(M, "mid-004"), 140.82, 42.60, 0),        # 中図でも洞爺湖 = 水
-              (p(M, "mid-005"), 144.5, 43.2, 255)]        # 釧路の内陸 = 陸
+              (p(M, "mid-005"), 144.5, 43.2, 255),        # 釧路の内陸 = 陸
+              (p(M, "mid-001"), 139.90, 35.50, 0),        # 東京湾 = 海
+              (p(M, "mid-001"), 139.80, 35.75, 255),      # 千住 = 陸
+              (p(M, "mid-002"), 140.08, 37.48, 0),        # 猪苗代湖 = 水
+              (p(M, "mid-002"), 140.87, 38.27, 255),      # 仙台 = 陸
+              (p(M, "mid-003"), 140.88, 40.46, 0),        # 十和田湖 = 水
+              (p(M, "mid-003"), 140.43, 41.18, 255)]      # 三厩 = 陸
     for path, lon, lat, want in checks:
         if os.path.exists(path):
             got = at(path, lon, lat)
@@ -175,6 +182,14 @@ def selfcheck():
             mbk = np.asarray(Image.open(os.path.join(L, f"{b}_landmask.png")))[:, 0]
             diff = (ma != mbk).mean()
             assert diff < 0.01, (a, b, diff)
+    # 本州の中図は上下の枠と画素の並びをそろえて重ねている: 重なりの帯の陸海がほぼ同じ
+    for a, b in [("mid-001", "mid-002"), ("mid-002", "mid-003")]:
+        if all(os.path.exists(p(M, n)) for n in (a, b)):
+            ov = json.load(open(p(M, a), encoding="utf-8"))["overlap_px"]
+            south = np.asarray(Image.open(os.path.join(M, f"{a}_landmask.png")))[:ov]
+            north = np.asarray(Image.open(os.path.join(M, f"{b}_landmask.png")))[-ov:]
+            diff = (south != north).mean()
+            assert diff < 0.01, (a, b, diff)
     print("self-check ok")
 
 
@@ -185,6 +200,6 @@ if __name__ == "__main__":
         os.makedirs(out_dir, exist_ok=True)
         frames = json.load(open(os.path.join(ROOT, "data", "chapter1", kd["frames"]), encoding="utf-8"))["frames"]
         for fr in frames:
-            if fr["region"] == "蝦夷地" and (not want or fr["id"] in want):
+            if (fr["region"] == "蝦夷地" or kind == "mid") and (not want or fr["id"] in want):  # 本州は中図だけ
                 build(kind, fr, out_dir)
     selfcheck()

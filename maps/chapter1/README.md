@@ -6,6 +6,7 @@
 | --- | --- | --- | --- |
 | `large/` | 13枚(large-014〜026) | 2048×1674 | 約36m |
 | `mid/` | 2枚(mid-004 道南〜日高、mid-005 日高〜根室) | 2048×1843 | 約120m |
+| `mid/`(本州) | 3枚(mid-001 関東〜白河、mid-002 南東北、mid-003 北東北〜三厩)。塗る手順は [`mid/HONSHU_PAINT.md`](mid/HONSHU_PAINT.md) | 2048×1843 | 約125m |
 
 1枚ごとに、次の4つのファイルがあります。
 - `<id>.png`: 下絵です(海岸線 > 川 > 等高線、外枠つき)。
@@ -18,6 +19,8 @@ proto/.venv/Scripts/python -X utf8 maps/chapter1/make_maps.py            # 全�
 proto/.venv/Scripts/python -X utf8 maps/chapter1/make_maps.py large-016  # 1枚だけ
 proto/.venv/Scripts/python -X utf8 proto/check_offset.py maps/chapter1/large/large-016.json 塗った絵.png
 ```
+
+- 本州の中図は格子でなく、同じ画素の並びのまま西へ100pxずらし、南北に3枚を128pxずつ重ねて置いた(いちばん北の mid-003 は蝦夷地の mid-004 とも128px重なる)。`data/chapter1/frames.mjs` の `HONSHU_MID`。
 
 ## 試作から直したこと
 - **枠を格子にそろえた**: 大図は、試作の大図(large-014 と同じ)を起点にした格子に並べています。隣り合う枠は、境目の経度・緯度がぴったり同じです。また、枠の外に32pxの余白をとって計算してから切り抜いているので、ぼかしや等高線が枠ごとに変わらず、境目で線がつながります(自己確認: 隣どうしの境目の列で陸と海の食い違いは1%未満)。large-014 の陸地マスクは、試作の大図との違いが0.004%です。

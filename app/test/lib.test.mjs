@@ -182,7 +182,9 @@ test('今いる所の図: 入っている図のうちいちばん細かい図、
   const index = read('../maps/index.json');
   const metas = Object.fromEntries(Object.entries(index).map(([lv, files]) => [lv, files.map(f => read(`../maps/${f}`))]));
   const best = ll => { const r = L.bestMap(metas, ll); return r.meta && `${r.level}:${r.meta.name || 'small'}`; };
-  assert.equal(best([139.80, 35.75]), 'small:small', '千住は蝦夷地の図の外');
+  // 本州の中図(mid-001〜003)も塗れたら一覧に入るので、千住の期待値もデータから決める
+  const senju = [139.80, 35.75], senjuMid = metas.mid.find(m => L.inBounds(m, senju));
+  assert.equal(best(senju), senjuMid ? `mid:${senjuMid.name}` : 'small:small', '千住: 塗った本州の中図、無ければ小図');
   assert.equal(best([140.43, 41.68]), 'large:large-014', '木古内');
   assert.equal(best([140.60, 42.20]), 'large:large-015', '別の大図(森のあたり)');
   // 大図は塗れるたびに増えるので、期待値はデータから決める
