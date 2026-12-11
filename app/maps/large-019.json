@@ -1,0 +1,14 @@
+{
+ "name": "large-019",
+ "title": "大図 large-019(蝦夷地編)",
+ "width": 2048,
+ "height": 1674,
+ "bounds": {
+  "west": 141.75,
+  "east": 142.65,
+  "south": 42.425307,
+  "north": 42.965911
+ },
+ "meters_per_pixel_at_center": 36.0,
+ "image": "large-019.webp"
+}
