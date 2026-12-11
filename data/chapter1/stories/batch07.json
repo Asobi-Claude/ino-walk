@@ -1,0 +1,1175 @@
+{
+ "batch": 7,
+ "description": "伊能歩記 第1章(蝦夷地編・第1次測量) 名産・エピソード下書き 第7弾 (181〜218番目)",
+ "range": [
+  180,
+  217
+ ],
+ "count": 38,
+ "items": [
+  {
+   "index": 181,
+   "place": "石鳥谷",
+   "old_name": "石鳥谷",
+   "kind": "通過点",
+   "km": 3243.6,
+   "date": "1800-11-18",
+   "diary": true,
+   "specialty": {
+    "title": "石鳥谷のリンゴとリンドウ",
+    "era": "現在",
+    "sub": "南部杜氏の里のもうひとつの特産",
+    "body": "石鳥谷(今の花巻市石鳥谷町)の特産品には、日本酒のほかにリンゴやリンドウがあります。リンドウは秋に青紫の花を咲かせる草花で、切り花として出荷されています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/石鳥谷町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 182,
+   "place": "花巻",
+   "old_name": "花巻宿",
+   "kind": "宿泊地",
+   "km": 3255.2,
+   "date": "1800-11-18",
+   "diary": true,
+   "specialty": {
+    "title": "大迫のエーデルワイン",
+    "era": "現在",
+    "sub": "早池峰のふもと「神楽とワインの里」",
+    "body": "花巻市の大迫(おおはさま)地区は「神楽とワインの里」をキャッチフレーズにしてきました。地元のエーデルワインが、リースリング・リオン種やツヴァイゲルトレーベ種など町内で育ったブドウからワインを造っています。早池峰神楽は国の重要無形民俗文化財です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/大迫町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 183,
+   "place": "鬼柳",
+   "old_name": "鬼柳",
+   "kind": "通過点",
+   "km": 3270.6,
+   "date": "1800-11-19",
+   "diary": true,
+   "specialty": {
+    "title": "北上の鬼剣舞",
+    "era": "現在",
+    "sub": "地元に根づく伝統芸能",
+    "body": "鬼柳のある北上市の周辺には、鬼剣舞(おにけんばい)という伝統芸能が伝わっています。地元では剣舞を「けんべぇ」とも呼び、北上・みちのく芸能まつりや夏祭りで披露されるほか、小・中学校の運動会でも踊られるほど暮らしに根づいています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/鬼剣舞"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 184,
+   "place": "金ケ崎",
+   "old_name": "金ケ崎",
+   "kind": "通過点",
+   "km": 3283.8,
+   "date": "1800-11-19",
+   "diary": false,
+   "specialty": {
+    "title": "城内諏訪小路の町並み",
+    "era": "現在",
+    "sub": "国が選んだ歴史ある町並み",
+    "body": "金ケ崎町の城内諏訪小路(じょうないすわこうじ)は、国の重要伝統的建造物群保存地区に選ばれています。今の金ケ崎町は農業を基幹産業としながら、岩手県内最大の工業団地を持つ町でもあります。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/金ケ崎町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 185,
+   "place": "水沢",
+   "old_name": "水沢宿",
+   "kind": "宿泊地",
+   "km": 3300.0,
+   "date": "1800-11-19",
+   "diary": true,
+   "specialty": {
+    "title": "江刺りんご",
+    "era": "現在",
+    "sub": "奥州市の名高い農産物",
+    "body": "水沢のある奥州市は、稲作を中心とした複合型農業で県内屈指の農業地帯になっています。中でも江刺りんごは、前沢牛や江刺金札米と並ぶ奥州市の有名な農産物です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/奥州市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 186,
+   "place": "前沢",
+   "old_name": "前沢",
+   "kind": "通過点",
+   "km": 3314.5,
+   "date": "1800-11-20",
+   "diary": false,
+   "specialty": {
+    "title": "江刺金札米",
+    "era": "現在",
+    "sub": "奥州市のブランド米",
+    "body": "前沢のある奥州市は、土地の多くを田が占める県内屈指の農業地帯です。肥えた土から育つ「江刺金札米」は、前沢牛や江刺りんごと並んで奥州市の名高い農産物に数えられています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/奥州市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 187,
+   "place": "一関",
+   "old_name": "一関町",
+   "kind": "宿泊地",
+   "km": 3329.0,
+   "date": "1800-11-20",
+   "diary": true,
+   "specialty": {
+    "title": "一関のもち料理",
+    "era": "今も昔も",
+    "sub": "300種類をこえる餅の食べ方",
+    "body": "旧仙台藩領の北部(宮城県北部から岩手県南部)には、正月以外にも餅を食べる習慣があり、「もち暦」では年に60日以上といわれます。とくに一関・平泉地方は餅料理が多彩で、新しく考えられた料理も合わせると300種類をこえます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/一関市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "忠敬の時代",
+    "body": "一関には、仙台藩伊達家の分家である田村家の一関藩(3万石)が陣屋を置いていました。田村家の一関藩は180年あまり続き、明治維新をむかえています。忠敬が泊まった寛政12年(1800)も、田村家が治める町でした。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/一関藩"
+    ]
+   },
+   "now": {
+    "title": "現在",
+    "body": "今の一関市は、2005年に7つの市町村が対等に合併してできた三代目の一関市です。餅料理の多さで知られ、正月以外にも餅を食べる「もち暦」の文化が今も伝わります。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/一関市"
+    ]
+   }
+  },
+  {
+   "index": 188,
+   "place": "金成",
+   "old_name": "金成",
+   "kind": "通過点",
+   "km": 3347.4,
+   "date": "1800-11-21",
+   "diary": false,
+   "specialty": {
+    "title": "栗原のトマトとパプリカ",
+    "era": "現在",
+    "sub": "米どころの新しい作物",
+    "body": "金成のある栗原市では、古くから稲作を中心とした農業が営まれてきました。近年はトマトやパプリカなどの作物も作られています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/栗原市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 189,
+   "place": "築館",
+   "old_name": "築館",
+   "kind": "宿泊地",
+   "km": 3361.8,
+   "date": "1800-11-21",
+   "diary": true,
+   "specialty": {
+    "title": "伊豆沼・内沼",
+    "era": "現在",
+    "sub": "ラムサール条約に登録された沼",
+    "body": "築館と同じ栗原市にある伊豆沼と内沼は、ラムサール条約の登録湿地です。ラムサール条約は、水鳥などが暮らす大切な湿地を守るための国際的な約束です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/栗原市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "忠敬の時代",
+    "body": "築館は古くから奥州街道の宿場町として栄えました。忠敬の時代も、街道を行き来する旅人が泊まる町でした。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/築館町"
+    ]
+   },
+   "now": {
+    "title": "現在",
+    "body": "築館町は2005年4月1日に栗原郡の町村が合併して栗原市となり、今は栗原市の中心部の一つです。市内には伊豆沼・内沼や栗駒山があり、市の全域が栗駒山麓ジオパークに認定されています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/築館町",
+     "https://ja.wikipedia.org/wiki/栗原市"
+    ]
+   }
+  },
+  {
+   "index": 190,
+   "place": "高清水",
+   "old_name": "高清水",
+   "kind": "通過点",
+   "km": 3372.6,
+   "date": "1800-11-22",
+   "diary": false,
+   "specialty": {
+    "title": "栗駒山麓ジオパーク",
+    "era": "現在",
+    "sub": "市全体が大地の公園",
+    "body": "高清水のある栗原市は、2015年に市の全域が「栗駒山麓ジオパーク」に認定されました。市内の最も高い所は栗駒山、最も低い所は標高1.8mで、大きな高低差があります。栗駒山をふくむ栗駒山地は栗駒国定公園です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/栗原市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 191,
+   "place": "古川",
+   "old_name": "古川",
+   "kind": "通過点",
+   "km": 3385.8,
+   "date": "1800-11-22",
+   "diary": true,
+   "specialty": {
+    "title": "大崎の米と大豆",
+    "era": "現在",
+    "sub": "銘柄米が生まれた土地",
+    "body": "古川のある大崎市は稲作が盛んで、ササニシキやひとめぼれ、市独自のブランド米「ささ結」などの銘柄米が生まれた土地です。宮城県は大豆の生産が北海道に次ぐ全国2位で、その約3分の1を大崎市が担っています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/大崎市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 192,
+   "place": "吉岡(大和)",
+   "old_name": "吉岡",
+   "kind": "宿泊地",
+   "km": 3408.2,
+   "date": "1800-11-22",
+   "diary": true,
+   "specialty": {
+    "title": "七ツ森",
+    "era": "現在",
+    "sub": "大和町の山と湖畔公園",
+    "body": "吉岡のある大和町には七ツ森と呼ばれる山々があり、七ツ森湖畔公園や、バンガローやキャンプ場のある七ツ森ふれあいの里などが整えられています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/大和町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "忠敬の時代",
+    "body": "吉岡宿は1615〜1616年、伊達政宗の三男伊達宗清が吉岡城を築いたとき、上町・中町・下町の伝馬町を置いて宿場の形を整えました。忠敬が来る少し前の時代には、町の商人の穀田屋十三郎らが、宿場の人々の貧しさを救おうと力をつくしています。文化年間(1804〜1818年)には140軒が並んでいました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/吉岡宿"
+    ]
+   },
+   "now": {
+    "title": "現在",
+    "body": "今の吉岡は宮城県大和町の中心で、上町・中町・下町の旧家が並ぶ一帯が旧宿場にあたります。2016年には、穀田屋十三郎らの出来事が映画『殿、利息でござる!』になり、「吉岡宿本陣案内所」が開かれました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/吉岡宿"
+    ]
+   }
+  },
+  {
+   "index": 193,
+   "place": "七北田",
+   "old_name": "七北田",
+   "kind": "通過点",
+   "km": 3424.5,
+   "date": "1800-11-23",
+   "diary": false,
+   "specialty": {
+    "title": "広瀬川の水",
+    "era": "現在",
+    "sub": "名水百選の川",
+    "body": "七北田と同じ仙台市を流れる広瀬川は、名水百選に選ばれています。川は芋煮会や釣り、カヌーに使われ、上流の新川の水ではウイスキーが造られています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/仙台市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 194,
+   "place": "仙台",
+   "old_name": "仙台城下",
+   "kind": "宿泊地",
+   "km": 3435.0,
+   "date": "1800-11-23",
+   "diary": true,
+   "specialty": {
+    "title": "仙台の芋煮会",
+    "era": "現在",
+    "sub": "秋の河原の風物詩",
+    "body": "仙台の秋の風物詩が芋煮会です。10月から11月にかけて、家族や友人、学校や職場の仲間が河原などに集まり、大鍋で汁を作って食べます。仙台の芋煮は里芋と豚肉を主な具にして、味噌で味をつけます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/仙台市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "江戸の師へ手紙を出す",
+    "sub": "寛政12年10月8日、仙台城下に連泊",
+    "body": "寛政12年(1800)10月7日・8日、忠敬一行は仙台城下に2晩泊まりました。8日、忠敬は浅草の司天台(幕府の天文方の役所)にいる師、高橋至時(よしとき)先生に手紙を送っています。江戸まで残りの道のりを前に、日記には手紙を出したことが記されています。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=167",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "忠敬の時代",
+    "body": "仙台は、外様大名の伊達家が治める仙台藩(表高62万石)の城下町でした。藩の領地は今の宮城県全域、岩手県南部、福島県新地町に及んでいました。忠敬一行はこの城下に2晩泊まっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/仙台藩",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=167"
+    ]
+   },
+   "now": {
+    "title": "現在",
+    "body": "今の仙台市は宮城県の県庁所在地で、町なかにも街路樹などの緑が多いことから「杜の都」と呼ばれます。宮城県の人口の4割あまりが仙台市に住んでいます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/仙台市"
+    ]
+   }
+  },
+  {
+   "index": 195,
+   "place": "岩沼",
+   "old_name": "岩沼",
+   "kind": "通過点",
+   "km": 3453.7,
+   "date": "1800-11-25",
+   "diary": true,
+   "specialty": {
+    "title": "岩沼とんちゃん",
+    "era": "現在",
+    "sub": "岩沼市の名産",
+    "body": "岩沼市の名産として「岩沼とんちゃん」が知られています。岩沼市の中心部には、日本三大稲荷の一つとされることもある竹駒神社があります。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/岩沼市",
+     "https://ja.wikipedia.org/wiki/竹駒神社"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "岩沼大明神と、佐原の人の墓",
+    "sub": "寛政12年10月9日、岩沼で昼食",
+    "body": "寛政12年(1800)10月9日、忠敬一行は岩沼で昼食をとり、岩沼大明神(今の竹駒神社)にお参りしました。さらに、佐原の油屋四郎兵衛の墓に立ち寄っています。佐原は忠敬が長く暮らした下総の町で、旅先で故郷ゆかりの人の墓をたずねたことになります。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=168",
+     "https://ja.wikipedia.org/wiki/竹駒神社"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 196,
+   "place": "船迫",
+   "old_name": "舟廻",
+   "kind": "宿泊地",
+   "km": 3467.2,
+   "date": "1800-11-25",
+   "diary": true,
+   "specialty": {
+    "title": "白石川堤一目千本桜",
+    "era": "現在",
+    "sub": "船岡の桜の名所",
+    "body": "船迫のある柴田町では、白石川の堤防に続く「一目千本桜」と船岡城址公園が桜の名所として知られ、花の季節には多くの観光客が集まります。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/柴田町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "忠敬の時代",
+    "body": "江戸時代、船岡盆地を流れる白石川の北岸に奥州街道の船迫宿があり、南岸には船岡城と城下町がありました。忠敬の日記には「舟廻」と書かれていますが、これは「舟迫」の書き誤りとされています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/柴田町",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=168"
+    ]
+   },
+   "now": {
+    "title": "現在",
+    "body": "今の船迫は宮城県柴田町の一部です。船迫郵便局などに地名が残り、白石川堤一目千本桜と船岡城址公園は桜の名所として多くの人が訪れます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/柴田町"
+    ]
+   }
+  },
+  {
+   "index": 197,
+   "place": "宮",
+   "old_name": "宮",
+   "kind": "通過点",
+   "km": 3484.2,
+   "date": "1800-11-26",
+   "diary": false,
+   "specialty": {
+    "title": "蔵王町のツルムラサキと梨",
+    "era": "現在",
+    "sub": "ハウス栽培で日本一",
+    "body": "宮のある蔵王町では、ビニールハウスで育てるツルムラサキの出荷高が日本一で、宮城県内の生産のおよそ8割をこの町が占めています。梨の生産量も宮城県内一で、モモやウド、ブルーベリーも名産です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/蔵王町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 198,
+   "place": "越河",
+   "old_name": "越河",
+   "kind": "宿泊地",
+   "km": 3506.6,
+   "date": "1800-11-26",
+   "diary": true,
+   "specialty": {
+    "title": "越河の果樹",
+    "era": "現在",
+    "sub": "柿やリンゴの実る里",
+    "body": "越河のある白石市では、平野部で米が、蔵王山麓で高原野菜や酪農が営まれています。斎川地区や越河地区などでは柿やリンゴ、ナシ、モモといった果樹が育てられています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/白石市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "忠敬の時代",
+    "body": "越河宿は奥州街道沿いにある、仙台藩領の一番南の宿場町でした。南の貝田宿(今の福島県)まで18町と近く、越河では八島家が代々宿場の役を務めていました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/越河村"
+    ]
+   },
+   "now": {
+    "title": "現在",
+    "body": "越河村は1954年に白石町などと合併して白石市となり、今は白石市越河・越河平・越河五賀にあたります。柿やリンゴ、ナシ、モモなどの果樹が育てられています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/越河村",
+     "https://ja.wikipedia.org/wiki/白石市"
+    ]
+   }
+  },
+  {
+   "index": 199,
+   "place": "瀬上",
+   "old_name": "瀬ノ上",
+   "kind": "通過点",
+   "km": 3527.6,
+   "date": "1800-11-27",
+   "diary": true,
+   "specialty": {
+    "title": "福島の桃と梨",
+    "era": "現在",
+    "sub": "梨の生産は市区町村別で日本一",
+    "body": "瀬上のある福島市は、福島県内で1位の農業産出額をほこります。代表する特産品は桃と梨で、桃は全国有数の生産量、梨は市区町村別で日本一の生産量です。福島の品種「萱場梨」も名物に挙げられます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/福島市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 200,
+   "place": "二本松",
+   "old_name": "二本松城下",
+   "kind": "宿泊地",
+   "km": 3562.0,
+   "date": "1800-11-28",
+   "diary": true,
+   "specialty": {
+    "title": "二本松伝統家具と地酒",
+    "era": "江戸時代から",
+    "sub": "城の大改修から始まった家具づくり",
+    "body": "二本松伝統家具は、藩主丹羽光重が二本松城を大改修したとき、宮大工が家具や建具を作ったことが始まりとされます。市内竹田には家具工芸の店が集まり、毎年9月に二本松家具まつりが開かれています。大七酒造や奥の松酒造など、酒蔵も多い町です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/二本松市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "忠敬の時代",
+    "body": "二本松は、二本松藩の城下町でした。加藤家が改易されたあと、白河藩主だった丹羽光重が10万700石で入り、丹羽家がその後の藩主を務めました。忠敬の時代も、丹羽家の二本松城(霞ヶ城)の城下町です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/二本松藩"
+    ]
+   },
+   "now": {
+    "title": "現在",
+    "body": "今の二本松市は「菊の城下町」と呼ばれ、日本最大級の菊人形展「二本松の菊人形」が開かれています。二本松伝統家具や日本酒の酒蔵も知られています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/二本松市"
+    ]
+   }
+  },
+  {
+   "index": 201,
+   "place": "福原",
+   "old_name": "福原",
+   "kind": "通過点",
+   "km": 3583.7,
+   "date": "1800-11-29",
+   "diary": true,
+   "specialty": {
+    "title": "郡山の鯉",
+    "era": "現在",
+    "sub": "養殖生産量が市町村別で全国1位",
+    "body": "福原のある郡山市は、鯉の養殖生産量が市町村別で全国1位(2014年)です。明治時代に猪苗代湖の水を引いた安積疏水によって広い水田が開かれ、米の生産額も県内1位になりました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/郡山市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 202,
+   "place": "須賀川",
+   "old_name": "須賀川",
+   "kind": "宿泊地",
+   "km": 3601.1,
+   "date": "1800-11-29",
+   "diary": true,
+   "specialty": {
+    "title": "須賀川の松明あかし",
+    "era": "現在",
+    "sub": "400年以上続く火祭り",
+    "body": "須賀川市では毎年11月の第2土曜日に「松明あかし」という火祭りが開かれ、日本三大火祭りの一つに数えられることもあります。1589年、伊達政宗に降伏をせまられた須賀川城を守ろうと、人々が松明を手に十日山に集まった故事がもとになっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/松明あかし"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "忠敬の時代",
+    "body": "須賀川は奥州街道の宿場町で、町人の文化も花開きました。江戸時代の中ごろには俳諧が盛んで、松尾芭蕉は『奥の細道』の旅でこの須賀川宿に8日間も滞在しています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/須賀川市"
+    ]
+   },
+   "now": {
+    "title": "現在",
+    "body": "今の須賀川市には、全国の牡丹園で唯一の国指定名勝「須賀川牡丹園」があり、11月には松明あかしが行われます。特撮の巨匠、円谷英二の出身地で、ウルトラマンを生かしたまちづくりを進めています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/須賀川市"
+    ]
+   }
+  },
+  {
+   "index": 203,
+   "place": "矢吹",
+   "old_name": "矢吹",
+   "kind": "通過点",
+   "km": 3613.4,
+   "date": "1800-11-30",
+   "diary": false,
+   "specialty": {
+    "title": "矢吹の酒蔵",
+    "era": "現在",
+    "sub": "町の酒造会社",
+    "body": "矢吹町には、酒造会社の大木代吉本店があります。町内には福島県農業総合センターも置かれ、農業短期大学校で農業者の研修が行われています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/矢吹町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 204,
+   "place": "白河",
+   "old_name": "白河城下",
+   "kind": "宿泊地",
+   "km": 3633.2,
+   "date": "1800-11-30",
+   "diary": true,
+   "specialty": {
+    "title": "白河ラーメンと白河高原清流豚",
+    "era": "現在",
+    "sub": "白河の新しい名物",
+    "body": "白河市の名産には、白河ラーメンや白河高原清流豚があります。ほかにも白河だるまや、江戸時代創業の店もある和菓子、かつて日本三大蕎麦処とたたえられた蕎麦が知られています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/白河市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "忠敬の時代",
+    "body": "白河藩は、奥羽地方への入口を守る大切な藩でした。忠敬が泊まった寛政12年(1800)の藩主は松平定信(在任1783〜1812年)で、老中首座として寛政の改革を行った人です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/白河藩"
+    ]
+   },
+   "now": {
+    "title": "現在",
+    "body": "今の白河市には、日本100名城の一つ、白河小峰城があります。白河ラーメンや白河だるま、蕎麦などが名物です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/白河市"
+    ]
+   }
+  },
+  {
+   "index": 205,
+   "place": "芦野",
+   "old_name": "芦野",
+   "kind": "通過点",
+   "km": 3652.7,
+   "date": "1800-12-01",
+   "diary": true,
+   "specialty": {
+    "title": "那須高原ビール",
+    "era": "現在",
+    "sub": "高原の町の地ビール",
+    "body": "芦野のある那須町は、那須高原と那須温泉をかかえ、観光が主な産業です。町には那須高原ビールの会社が本社を置いています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/那須町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 206,
+   "place": "鍋掛",
+   "old_name": "鍋掛",
+   "kind": "通過点",
+   "km": 3667.0,
+   "date": "1800-12-02",
+   "diary": false,
+   "specialty": {
+    "title": "那須野が原の生乳",
+    "era": "現在",
+    "sub": "本州の市町村で生産量1位",
+    "body": "鍋掛のある那須塩原市は、那須野が原扇状地の上のほうに多くの牧場がある酪農の町です。生乳の生産量は本州の市町村で1位、全国でも4位で、栃木県の主な生産地になっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/那須塩原市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 207,
+   "place": "佐久山",
+   "old_name": "佐久山",
+   "kind": "通過点",
+   "km": 3687.6,
+   "date": "1800-12-02",
+   "diary": true,
+   "specialty": {
+    "title": "白美人ねぎ",
+    "era": "現在",
+    "sub": "大田原市の軟白ネギ",
+    "body": "佐久山のある大田原市は、米の生産高が栃木県内で一番です。市を中心に作られる軟白ネギ「白美人ねぎ」は、味の良さで市場から高い評価を受けています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/大田原市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 208,
+   "place": "喜連川",
+   "old_name": "喜連川",
+   "kind": "宿泊地",
+   "km": 3698.9,
+   "date": "1800-12-02",
+   "diary": true,
+   "specialty": {
+    "title": "レインボーアイスクリーム",
+    "era": "現在",
+    "sub": "さくらブランドの特産品",
+    "body": "喜連川のあるさくら市は、2005年に氏家町と喜連川町が合併してできた市です。市の特産品「さくらブランド」には、江連商店のレインボーアイスクリームが選ばれています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/さくら市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "忠敬の時代",
+    "body": "喜連川は、足利尊氏の子孫の喜連川家が治めた喜連川藩の町で、奥州街道の20番目の宿場でもありました。石高は5千石ほどでしたが、名門足利氏の子孫として10万石並みの格式を認められていました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/喜連川藩",
+     "https://ja.wikipedia.org/wiki/喜連川宿"
+    ]
+   },
+   "now": {
+    "title": "現在",
+    "body": "喜連川町は2005年に氏家町と合併し、今は栃木県さくら市喜連川になっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/喜連川宿",
+     "https://ja.wikipedia.org/wiki/さくら市"
+    ]
+   }
+  },
+  {
+   "index": 209,
+   "place": "氏家",
+   "old_name": "氏家",
+   "kind": "通過点",
+   "km": 3710.7,
+   "date": "1800-12-03",
+   "diary": false,
+   "specialty": {
+    "title": "氏家の米",
+    "era": "現在",
+    "sub": "鬼怒川の東の水田地帯",
+    "body": "氏家(今のさくら市)は、鬼怒川の東に広がる平地にあり、水田が広がる地域です。氏家宿や東北本線の氏家駅に見られるように、交通の要所としても発展しました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/さくら市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 210,
+   "place": "宇都宮",
+   "old_name": "宇都宮城下",
+   "kind": "宿泊地",
+   "km": 3731.3,
+   "date": "1800-12-03",
+   "diary": true,
+   "specialty": {
+    "title": "宇都宮の和なしとトマト",
+    "era": "現在",
+    "sub": "「農業王国うつのみや」",
+    "body": "宇都宮市は「農業王国うつのみや」をかかげています。和なしと花は産出額が県内1位(2018年)で、和なしは全国9位でした。トマトの産出額も県内1位で、米の産出額も県内2位です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/宇都宮市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 211,
+   "place": "石橋",
+   "old_name": "石橋",
+   "kind": "通過点",
+   "km": 3746.7,
+   "date": "1800-12-04",
+   "diary": false,
+   "specialty": {
+    "title": "下野市のウコンとホウレン草",
+    "era": "現在",
+    "sub": "かんぴょうだけではない特産",
+    "body": "石橋のある下野市の特産品には、かんぴょうのほか、ウコン、ホウレン草、タマネギがあります。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/下野市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 212,
+   "place": "新田",
+   "old_name": "新田",
+   "kind": "通過点",
+   "km": 3757.2,
+   "date": "1800-12-04",
+   "diary": true,
+   "specialty": {
+    "title": "小山のハトムギ",
+    "era": "現在",
+    "sub": "全国一の産地",
+    "body": "新田のある小山市は、全国一のハトムギの産地です(2009年、作付110ha・生産440t)。道の駅思川では小山産のハトムギを使った商品が売られています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/小山市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 213,
+   "place": "間々田",
+   "old_name": "間々田宿",
+   "kind": "宿泊地",
+   "km": 3769.5,
+   "date": "1800-12-04",
+   "diary": true,
+   "specialty": {
+    "title": "小山うどん",
+    "era": "現在",
+    "sub": "地元に愛される名物料理",
+    "body": "間々田のある小山市は、うどんの普及に力を入れています。「小山うどん」を地元に愛される名物料理として全国に広めようと、2011年に「小山うどん会」が作られました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/小山市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "忠敬の時代",
+    "body": "間々田宿は日光街道の宿場で、江戸の日本橋から数えて11番目でした。安永3年(1774)からは宇都宮藩が宿の管理を受け持っていました。のちの天保14年(1843)の記録では、本陣1軒、脇本陣1軒、旅籠50軒がありました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/間々田宿"
+    ]
+   },
+   "now": {
+    "title": "現在",
+    "body": "今の間々田は栃木県小山市間々田にあたります。小山市はハトムギの全国一の産地で、「小山うどん」を名物として広めています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/間々田宿",
+     "https://ja.wikipedia.org/wiki/小山市"
+    ]
+   }
+  },
+  {
+   "index": 214,
+   "place": "栗橋",
+   "old_name": "栗橋",
+   "kind": "通過点",
+   "km": 3790.6,
+   "date": "1800-12-05",
+   "diary": true,
+   "specialty": {
+    "title": "久喜の梨と蕎麦",
+    "era": "現在",
+    "sub": "東京近郊の農業",
+    "body": "栗橋のある久喜市は、東京の近くの農業地帯で、低地では稲作、台地では梨の栽培が多く行われています。最近は田んぼから蕎麦への転作も進み、蕎麦を名産としてすすめています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/久喜市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 215,
+   "place": "杉戸",
+   "old_name": "杉戸",
+   "kind": "通過点",
+   "km": 3805.0,
+   "date": "1800-12-06",
+   "diary": false,
+   "specialty": {
+    "title": "杉戸の丸系八つ頭と早生次郎柿",
+    "era": "現在",
+    "sub": "町の農産物",
+    "body": "杉戸町では、米やキュウリ、ナス、ネギのほか、里芋の仲間の「丸系八つ頭」や、柿の「早生次郎」が作られています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/杉戸町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 216,
+   "place": "大沢",
+   "old_name": "大沢",
+   "kind": "通過点",
+   "km": 3824.2,
+   "date": "1800-12-06",
+   "diary": false,
+   "specialty": {
+    "title": "越谷のくわいと越谷だるま",
+    "era": "現在",
+    "sub": "県内1位のくわい",
+    "body": "大沢のある越谷市は、くわいの生産量が埼玉県内で1位です。ネギや小松菜も作られ、越谷だるまや越谷雛人形、越谷甲冑などの工芸品、地域ブランドの「こしがや鴨ネギ鍋」も知られています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/越谷市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "佐原の船頭が出迎える",
+    "sub": "寛政12年10月20日、草加宿に泊まる",
+    "body": "寛政12年(1800)10月20日、江戸を目前にした忠敬一行は草加宿に泊まりました。日記には、佐原の船の惣五郎が出迎えに来たことが書かれています。忠敬が商人として暮らした佐原からも、帰りを待つ人が駆けつけたのです。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=179",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 217,
+   "place": "千住",
+   "old_name": "千住",
+   "kind": "通過点",
+   "km": 3843.6,
+   "date": "1800-12-07",
+   "diary": true,
+   "specialty": {
+    "title": "足立のもんじゃと文化フライ",
+    "era": "現在",
+    "sub": "下町の味",
+    "body": "千住のある足立区の名産・特産として、もんじゃや文化フライ、草団子などが挙げられています。千住は江戸時代に日光街道と奥州街道の宿場町「千住宿」としてにぎわった所です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/足立区"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "司天台に立ち寄る",
+    "sub": "寛政12年10月21日、千住で昼食",
+    "body": "寛政12年(1800)10月21日、忠敬一行は千住で昼食をとりました。そこへ高橋至時先生からの使いの手紙が届き、忠敬は家に帰る前に浅草の司天台へ立ち寄っています。蝦夷地測量の旅を終えて、まず師のもとへ顔を出したことになります。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=180",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 218,
+   "place": "深川黒江町",
+   "old_name": "深川黒江町",
+   "kind": "終点",
+   "km": 3853.9,
+   "date": "1800-12-07",
+   "diary": true,
+   "specialty": {
+    "title": "亀戸の久寿餅",
+    "era": "現在",
+    "sub": "和菓子で唯一の発酵食品",
+    "body": "江東区の亀戸天神社の門前では、くず餅(久寿餅)が名物です。小麦でんぷんを発酵させて作る関東風のくず餅は、「和菓子で唯一の発酵食品」とも言われます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/くず餅"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "半年の旅を終えて",
+    "sub": "寛政12年10月21日、深川黒江町に帰着",
+    "body": "寛政12年10月21日、忠敬一行は深川黒江町の家に帰り着きました。日記で忠敬は、閏4月19日の出発から半年と2日の旅で、遠い外ヶ浜を越え、海をへだてた蝦夷地の奥の西別まで行き来したとふり返っています。供の4人が一日も病気をせず無事に帰れたのは、幕府の命と祖先の神のおかげだとありがたく感じた、と記しています。この日は息子の伊能三郎右衛門や時計師の大野弥三郎らが出迎えました。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=180"
+    ],
+    "checked": "合っている"
+   }
+  }
+ ]
+}
