@@ -1,7 +1,10 @@
 {
   "batch": 2,
   "description": "伊能歩記 第1章(蝦夷地編・第1次測量) 名産・エピソード下書き 第2弾 (31〜60番目)",
-  "range": [30, 59],
+  "range": [
+    30,
+    59
+  ],
   "count": 30,
   "items": [
     {
@@ -54,6 +57,20 @@
         "body": "",
         "sources": [],
         "checked": "なし"
+      },
+      "then": {
+        "title": "松前・盛岡など諸藩主が泊まった本陣",
+        "body": "有壁宿本陣は元和5年(1619)に奥州街道の宿駅として創設され、参勤交代制度の確立後には松前・八戸・盛岡・一関の藩主や重臣が通行の際に宿泊した拠点でした。現存する建物は延享元年(1744)に改築されたもので、道路に面する二階建長屋と御成門を備え、奥には床を一段高くした書院造りの「上段の間」が設けられました。江戸期の宿駅経営を伝える『宿駅検断文書』や『本陣宿泊文書』などもこの地で守り継がれました。",
+        "sources": [
+          "https://visit-kurihara.travel/spots/89"
+        ]
+      },
+      "now": {
+        "title": "東北唯一の書院造り上段の間を残す国史跡",
+        "body": "延享元年の改築以来二百年以上にわたり火災を免れてきた旧有壁宿本陣は、昭和46年(1971)5月に国の史跡に指定されました。明治9年・14年の明治天皇御巡幸で出入りされて以来、御成門は今も堅く閉じられ、長屋や上段の間が江戸の武士社会の面影をそのまま伝えています。館内では伝来の検断文書や本陣宿泊文書が展示され、奥州街道の歴史を学ぶ場として公開されています。",
+        "sources": [
+          "https://visit-kurihara.travel/spots/89"
+        ]
       }
     },
     {
@@ -108,6 +125,22 @@
         "body": "",
         "sources": [],
         "checked": "なし"
+      },
+      "then": {
+        "title": "仙台藩北辺の水沢城下と手漉き漁網の町",
+        "body": "江戸時代の水沢は伊達二十一要害の一つである水沢城(臥牛城)を中心に武家屋敷・町人町・寺院を配した城下町で、奥州・秋田・黒石街道や北上川舟運が交わる物資交流の要衝でした。「商品が豊富で値段も安い」と近郊から客が集まる商業の賑わいに加え、水沢伊達氏の初代宗利が漁網や筆・煙管づくりを奨励しています。なかでも手漉き麻製の漁網は北上川舟運を通じて北は蝦夷地から南は房総半島まで販路を広げました。",
+        "sources": [
+          "https://www.city.oshu.iwate.jp/samurai/rekishi/1950.html"
+        ]
+      },
+      "now": {
+        "title": "胆沢扇状地と南部鉄器が息づく奥州市水沢",
+        "body": "明治23年(1890)の停車場開通を経て、平成18年(2006)2月に水沢市など5市町村が合併して奥州市が誕生し、人口約11万人を擁する県内第2位の都市となりました。市の西部には焼石連峰、中央には北上川と胆沢扇状地が広がり、稲作中心の複合農業とともに伝統の南部鉄器や商工業が根付いています。市街地には関東大震災後に広まった看板建築の街並みも残り、歴史と近代産業が共存しています。",
+        "sources": [
+          "https://www.city.oshu.iwate.jp/soshiki/2/1005/3/2896.html",
+          "https://www.city.oshu.iwate.jp/samurai/rekishi/1950.html",
+          "https://oshu-nambutekki.com/"
+        ]
       }
     },
     {
@@ -186,6 +219,21 @@
         "body": "",
         "sources": [],
         "checked": "なし"
+      },
+      "then": {
+        "title": "北松斉が築いた南部藩南端の城下・花巻",
+        "body": "豊臣秀吉の奥州仕置き後に南部氏の所領となった花巻では、城代となった北信愛(北松斉)が藩領南端の陸水交通を制する拠点として城下町の整備を進めました。城内三の丸に重臣を配し、警備の武士を住まわせた吹張小路の道路をジグザグに設けるなど防御を意識した町割りが築かれました。さらに四日町・一日市の市場と北上川小舟渡の船着き場が整えられ、現在の花巻まつりの起源とも伝わる城下町へ発展しました。",
+        "sources": [
+          "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001491/1001498.html"
+        ]
+      },
+      "now": {
+        "title": "北上平野と花巻温泉郷・早池峰山を擁するまち",
+        "body": "岩手県のほぼ中央、西の奥羽山脈と東の北上高地に挟まれた北上平野に広がる現在の花巻市は、面積908.39平方キロメートルを誇ります。城跡に花巻小学校が建つ中心市街地の先には、渓谷沿いに湧く花巻温泉郷や高山植物の宝庫・早池峰山、たろし滝や田瀬湖などの豊かな自然景観が広がっています。四季折々の自然と歴史文化が調和し、県内外から多くの人が訪れるまちです。",
+        "sources": [
+          "https://www.city.hanamaki.iwate.jp/shisei/hanamakicity/introduction/1002458.html",
+          "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001491/1001498.html"
+        ]
       }
     },
     {
@@ -265,6 +313,23 @@
         "body": "",
         "sources": [],
         "checked": "なし"
+      },
+      "then": {
+        "title": "三重の堀と城下町に開かれた盛岡藩の拠点",
+        "body": "戦国時代末に南部信直が本領を安堵されて成立した盛岡藩では、2代藩主利直の時代に北上川・中津川・雫石川の合流点に盛岡城を築き城下町の建設が進められました。城の周囲を二重の外堀や三重の堀で区画し、上方や江戸から迎え入れた商人や職人が町を囲む整然とした町割りが形づくられました。奥州街道の宿場・城下として、多くの旅人や商人が行き交う北東北の中心地でした。",
+        "sources": [
+          "https://www.city.morioka.iwate.jp/shisei/morioka_profile/1009292.html",
+          "https://www.city.morioka.iwate.jp/kanko_sports_bunka/rkeishi_bunkazai/moriokajo/1009475.html"
+        ]
+      },
+      "now": {
+        "title": "中核市として歩む県都盛岡と三大麺文化",
+        "body": "明治22年(1889)に全国39都市の一つとして誕生した盛岡市は、都南村・玉山村との合併を経て人口約30万人のまちへと発展し、平成20年(2008)に中核市へ移行しました。国指定史跡・盛岡城跡公園が市民や観光客に親しまれるほか、清らかな水と森林に囲まれた環境のもとで暮らしています。わんこそば・盛岡冷麺・盛岡じゃじゃ麺の「盛岡三大麺」など、独自の食文化も街の大きな魅力です。",
+        "sources": [
+          "https://www.city.morioka.iwate.jp/shisei/morioka_profile/1009292.html",
+          "https://www.city.morioka.iwate.jp/kanko_sports_bunka/rkeishi_bunkazai/moriokajo/1009475.html",
+          "http://moriokasandaimen.com/"
+        ]
       }
     },
     {
@@ -317,6 +382,14 @@
         "body": "",
         "sources": [],
         "checked": "なし"
+      },
+      "now": {
+        "title": "新幹線駅とホッケー・石彫が息づく岩手町",
+        "body": "昭和30年(1955)7月に沼宮内町・一方井村・川口村・御堂村の1町3村が合併して発足した岩手町の中心地区が沼宮内です。平成14年(2002)12月に東北新幹線「いわて沼宮内駅」が開業したほか、年間約50万人が利用する道の駅「石神の丘」や国際石彫シンポジウムで知られています。また1970年の岩手国体を機にホッケーが盛んになり、オリンピック選手も輩出するスポーツのまちとなっています。",
+        "sources": [
+          "https://town.iwate.iwate.jp/town/business/kigyoyuchi-gaiyo/",
+          "https://iwate-seihoku.jp/message/iwate/"
+        ]
       }
     },
     {
@@ -395,6 +468,21 @@
         "body": "",
         "sources": [],
         "checked": "なし"
+      },
+      "then": {
+        "title": "五日町検断所が住民を支えた奥州街道の福岡",
+        "body": "江戸時代の福岡村は二つの町場に分かれ、町長にあたる「検断」が住民の生活や商売・治安などを取りまとめていました。『五日町検断所文書』などの古文書には、かつての城下町としての繁栄とその後の窮乏、商売の認可や火災の被害、植林・相撲興行に至るまで町民の暮らしが具体的に記録されています。奥州街道の宿場「福岡宿」として北上する旅人を迎え、地域経済の一翼を担いました。",
+        "sources": [
+          "http://www.edu.city.ninohe.iwate.jp/kakuka/sisi/sisi3-2.html"
+        ]
+      },
+      "now": {
+        "title": "新幹線と男神岩・女神岩を擁する二戸市の中心",
+        "body": "平成18年(2006)1月に旧二戸市と旧浄法寺町が合併して誕生した二戸市は、東北新幹線二戸駅や八戸道浄法寺ICを備える岩手県内陸北部の拠点都市です。鎌倉時代の「糠部の九ヶ戸」に由来する地名と歴史を受け継ぎ、国の名勝「男神岩・女神岩」が馬淵川を見下ろす雄大な景色をつくっています。折爪岳のヒメホタルや特産の南部せんべいなど、自然・歴史・食がそろうまちです。",
+        "sources": [
+          "https://www.city.ninohe.lg.jp/info/8",
+          "https://www.iwateya.co.jp/%e5%95%86%e5%93%81%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85/"
+        ]
       }
     },
     {
@@ -448,6 +536,24 @@
         "body": "",
         "sources": [],
         "checked": "なし"
+      },
+      "then": {
+        "title": "五戸代官所が地域を統括した奥州街道の宿場",
+        "body": "江戸時代から明治初期にかけて、五戸には周辺地域一帯を統括する「五戸代官所」が置かれ、行政と治安の拠点となっていました。南部藩内を貫く奥州街道の宿場町(五ノ戸宿)でもあり、寛政12年(1800)5月6日には伊能忠敬一行もこの地に宿泊しています。現在も町内の旧道や江渡家住宅などの歴史的資産が、往時の宿場と武士の暮らしを偲ばせています。",
+        "sources": [
+          "https://aomori-tourism.com/spot/detail_3231.html",
+          "https://www.town.gonohe.aomori.jp/kankou/annai/003.html",
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+        ]
+      },
+      "now": {
+        "title": "歴史みらいパークと馬肉食文化が息づく五戸町",
+        "body": "平成10年(1998)に開園した町内の「歴史みらいパーク」には、五戸代官所を復元した施設や図書館・木村秀政ホールが並び、地域住民の学びと憩いの場となっています。近年は八戸圏域連携中枢都市圏と連動しつつリノベーションまちづくり構想を進めるなど、暮らしやすい地域づくりにも力を入れています。馬産地ゆかりの馬肉食文化(桜鍋)やなんばんみそなど、伝統の味も今に受け継がれています。",
+        "sources": [
+          "https://aomori-tourism.com/spot/detail_3231.html",
+          "https://www.town.gonohe.aomori.jp/chosei/2026-0425-1903-104.html",
+          "https://aomori-tourism.com/blog/2006/10/2110.html"
+        ]
       }
     },
     {
@@ -506,6 +612,23 @@
           "https://www.aotabi.com/aomori/monogatari/inou.html"
         ],
         "checked": "直した"
+      },
+      "then": {
+        "title": "盛岡藩最大の商港と北前船で栄えた野辺地湊",
+        "body": "江戸時代の野辺地湊は盛岡藩有数の商港として多くの北前船で賑わい、海と陸の交流拠点として上方からの文化も流入しました。文政10年(1827)には廻船問屋・野村治三郎によって浜町の常夜燈が建てられ、夜間に出入りする船の安全を見守りました。町の総鎮守・野辺地八幡宮の祭礼では、上方から北前船で伝わったとされる行事と陸路の文化が混ざり合う祭りが江戸期から行われていました。",
+        "sources": [
+          "https://www.town.noheji.aomori.jp/kanko/spot/293",
+          "https://www.town.noheji.aomori.jp/kanko/culture"
+        ]
+      },
+      "now": {
+        "title": "常夜燈と日本遺産を受け継ぐ陸奥湾岸の町",
+        "body": "現在の野辺地町では、文政10年建立の浜町の常夜燈が町指定史跡かつ北前船寄港地としての町のシンボルとして大切に守られています。夏まつり「のへじ祇園まつり(野辺地の山車行事)」は日本遺産構成文化財・町指定無形民俗文化財として受け継がれ、船山車と風流山車が町を練り歩きます。陸奥湾の恵みや日本一の手掘りの葉つきこかぶなど、海と大地の特産品も地域の誇りです。",
+        "sources": [
+          "https://www.town.noheji.aomori.jp/kanko/spot/293",
+          "https://www.town.noheji.aomori.jp/kanko/culture",
+          "https://noheji-kankou.com/specialty/"
+        ]
       }
     },
     {
@@ -588,6 +711,24 @@
           "https://note.com/aokomaki/n/nf7f91bc5dc42"
         ],
         "checked": "直した"
+      },
+      "then": {
+        "title": "寛永3年の開港で誕生した弘前藩の商港青森",
+        "body": "寛永3年(1626)、弘前藩2代藩主・津軽信枚が家臣の森山弥七郎に命じ、善知鳥村から堤ヶ浦にかけて港と町場を整えさせたことが近世都市「青森」の始まりです。その後寛文11年(1671)に御仮屋が置かれ、外が浜での商船入港を青森湊に限定したことから近江や越前の商人が集まり、弘前藩最大の商業都市へ発展しました。伊能忠敬も寛政12年(1800)5月8日に青森へ泊まり、蝦夷地への北上の道中に名を刻んでいます。",
+        "sources": [
+          "https://www.city.aomori.aomori.jp/area/aomoriayumi/im094.html",
+          "https://www.aotabi.com/ao/aomori.html",
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+        ]
+      },
+      "now": {
+        "title": "青函連絡船の記憶とねぶたが息づく県都青森",
+        "body": "明治4年(1871)に県庁が弘前から移って以降、青森市は青森県の中心都市となり、鉄道や空港、1908年から80年間続いた青函連絡船の拠点として発展しました。現在は青森港に係留保存された「青函連絡船メモリアルシップ八甲田丸」が海の街の記憶を伝え、北海道へは新幹線と青函トンネルが結んでいます。夏を彩る青森ねぶた祭や市場で楽しむ「青森のっけ丼」が多くの旅人を惹きつけています。",
+        "sources": [
+          "https://www.aotabi.com/ao/aomori.html",
+          "https://aomori-tourism.com/spot/detail_3.html",
+          "https://nokkedon.jp/"
+        ]
       }
     },
     {
@@ -644,6 +785,24 @@
           "https://www.aotabi.com/aomori/monogatari/inou.html"
         ],
         "checked": "合っている"
+      },
+      "then": {
+        "title": "俵ものと西洋式台場が物語る津軽海峡の要衝",
+        "body": "江戸時代の外ヶ浜地域は材木の切り出しや鉄鋼、製塩などで栄え、干し昆布や干し貝柱といった高級な「俵もの」が北前船で関西へ運ばれていました。忠敬も寛政12年(1800)5月9日に平館へ宿泊した記録が残っています。さらに幕末の弘化4年(1847)に平舘沖へ異国船が現れたことを受け、嘉永2年(1849)には弘前藩が7門の砲台を備えた西洋流の「平舘台場」を海岸の平坦地に築造しました。",
+        "sources": [
+          "https://www.kazenomachi.net/about-1",
+          "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kensiseki_20.html",
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+        ]
+      },
+      "now": {
+        "title": "県史跡・平舘台場跡と陸奥湾の幸を守る外ヶ浜",
+        "body": "現在の平舘は、蟹田・平舘・三厩の3町村が合併して誕生した青森県外ヶ浜町の中核エリアの一つです。海岸部には土塁や砲台跡の窪地7か所・松林が残る県史跡「平舘台場跡」が保存され、幕末の海防史を今に伝えています。陸奥湾の前沖でとれる新鮮な魚介を丁寧に加工した「焼干し」など、豊かな海の恵みも地域で受け継がれています。",
+        "sources": [
+          "https://www.kazenomachi.net/about-1",
+          "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kensiseki_20.html",
+          "https://www.aomori-sangyo.or.jp/brand-info/sotogahama_bussan.html"
+        ]
       }
     },
     {
@@ -705,6 +864,23 @@
           "https://www.aotabi.com/aomori/monogatari/inou.html"
         ],
         "checked": "合っている"
+      },
+      "then": {
+        "title": "津軽海峡を渡る江戸後期の渡海港・三厩",
+        "body": "本州最北の津軽半島に位置する三厩は、江戸時代に奥州街道を北上してきた役人や旅人が松前・蝦夷地へ向けて船出する重要な渡海港でした。寛政12年(1800)5月10日に入った伊能忠敬一行は、工藤忠兵衛方に滞在しながら悪天候のため9日間の風待ちを余儀なくされました。5月19日になってようやく津軽侯の御船で出帆し、帰路(9月18日)や翌年の第2次測量でも再び訪れています。",
+        "sources": [
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3",
+          "https://www.aotabi.com/aomori/monogatari/inou.html",
+          "https://www.town.fukushima.hokkaido.jp/kyouiku/%E7%A6%8F%E5%B3%B6%E7%94%BA%E3%81%AE%E6%96%87%E5%8C%96%E8%B2%A1/%E7%A6%8F%E5%B3%B6%E7%94%BA%E3%81%A8%E4%BC%8A%E8%83%BD%E5%BF%A0%E6%95%AC%E5%85%A8%E5%9B%BD%E6%B8%AC%E9%87%8F/"
+        ]
+      },
+      "now": {
+        "title": "龍飛岬を望む一本釣りマグロと外ヶ浜の北端",
+        "body": "現在の三厩は青森県外ヶ浜町の北部に位置し、青森市から龍飛に至る陸奥湾・津軽海峡沿いの自然豊かな風土に息づいています。龍飛岬前の複雑な海底地形と速い対馬暖流が好漁場をつくり、「ダンブ流し」と呼ばれる独自の一本釣り漁法で「三厩マグロ」が水揚げされています。太宰治や棟方志功ら文化人に愛された物語と、青函トンネルのある地域の歴史をあわせて伝えています。",
+        "sources": [
+          "https://www.kazenomachi.net/about-1",
+          "https://www.aomorimaguro.jp/maguro/minmaya.html"
+        ]
       }
     },
     {
@@ -734,6 +910,23 @@
           "https://www.town.fukushima.hokkaido.jp/kyouiku/%E7%A6%8F%E5%B3%B6%E7%94%BA%E3%81%AE%E6%96%87%E5%8C%96%E8%B2%A1/%E7%A6%8F%E5%B3%B6%E7%94%BA%E3%81%A8%E4%BC%8A%E8%83%BD%E5%BF%A0%E6%95%AC%E5%85%A8%E5%9B%BD%E6%B8%AC%E9%87%8F/"
         ],
         "checked": "合っている"
+      },
+      "then": {
+        "title": "忠敬が蝦夷地実測の一歩を踏み出した吉岡",
+        "body": "渡島半島南端に位置する吉岡は松前藩領の沿岸集落で、寛政12年(1800)5月19日に三厩から箱館へ向かった伊能忠敬の船が逆風のため着船した場所です。忠敬は長男・景敬への手紙に上陸地を「吉岡と申す川岸」と書き留め、一泊して翌20日午前10時頃まで風待ちしたのち、陸路を福島へ向かい蝦夷地初の測量を開始しました。近年その記録の検証により、北海道における測量の起点として位置づけられています。",
+        "sources": [
+          "https://www.town.fukushima.hokkaido.jp/kyouiku/%E7%A6%8F%E5%B3%B6%E7%94%BA%E3%81%AE%E6%96%87%E5%8C%96%E8%B2%A1/%E7%A6%8F%E5%B3%B6%E7%94%BA%E3%81%A8%E4%BC%8A%E8%83%BD%E5%BF%A0%E6%95%AC%E5%85%A8%E5%9B%BD%E6%B8%AC%E9%87%8F/",
+          "https://donan-museums.jp/archives/397"
+        ]
+      },
+      "now": {
+        "title": "スルメと二大横綱・測量起点の公園がある福島町",
+        "body": "現在の吉岡は北海道福島町に属し、北に大千軒岳、南に津軽海峡を望む渡島半島南端に位置しています。対馬暖流の影響で道南でも比較的温暖な気候のもと漁業と水産加工が盛んで、日本一の生産量を誇る「するめ」やコンブ、海峡のマグロなどが特産品です。町内には第41代千代の山・第58代千代の富士の2横綱ゆかりの道の駅や、伊能忠敬の銅像が立つ記念公園が整備されています。",
+        "sources": [
+          "https://www.town.fukushima.hokkaido.jp/%E7%A7%BB%E4%BD%8F/ijujouhou/jouhou/%E7%A6%8F%E5%B3%B6%E7%94%BA%E3%81%AE%E7%B4%B9%E4%BB%8B/",
+          "https://be-happy-fukushima.com/attractions/michinoeki/",
+          "https://donan-museums.jp/archives/397"
+        ]
       }
     },
     {

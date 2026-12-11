@@ -237,10 +237,10 @@ test('名産・エピソードの下書き(batch01)をカードにする', () =>
   const read = p => JSON.parse(readFileSync(new URL(p, import.meta.url), 'utf8'));
   const batch = read('../../data/chapter1/stories/batch01.json'), cands = read('../../data/chapter1/candidates.json');
   const cards = L.storiesFromBatch(batch, cands);
-  const filled = batch.items.flatMap(i => [i.specialty, i.episode]).filter(x => x?.title && x.body).length;
+  const filled = batch.items.flatMap(i => [i.specialty, i.episode, i.then, i.now]).filter(x => x?.body).length;
   assert.equal(cards.length, filled, '中身のある話だけ');
   for (const c of cards) {
-    assert.ok(['名産', 'エピソード'].includes(c.kind) && c.title && c.body && Array.isArray(c.sources));
+    assert.ok(['名産', 'エピソード', '忠敬の時代', '現在'].includes(c.kind) && c.body && Array.isArray(c.sources));
     assert.ok(cands.some(x => x.name === c.place && x.visit === c.visit), `${c.place} が候補地にある`);
   }
   assert.ok(cards.some(c => c.place === '深川黒江町' && c.kind === '名産' && c.sources.length));

@@ -1,7 +1,10 @@
 {
   "batch": 1,
   "description": "伊能歩記 第1章(蝦夷地編・第1次測量) 名産・エピソード下書き 第1弾 (起点〜30番目)",
-  "range": [0, 29],
+  "range": [
+    0,
+    29
+  ],
   "count": 30,
   "items": [
     {
@@ -33,6 +36,23 @@
           "https://www.city.koto.lg.jp/103020/bunkasports/bunka/bunkazaisiseki/shiseki/16044.html"
         ],
         "checked": "合っている"
+      },
+      "then": {
+        "title": "水運と木材倉庫が栄えた江戸深川",
+        "body": "慶長期(1596〜1615)に深川八郎右衛門による新田開発で始まった深川は、明暦3年(1657)の大火後の市街地再開発で貯木場や武家屋敷・社寺が移され、正徳期には江戸市街地に編入されました。縦横に走る河川を生かした木材・倉庫業や米・油問屋の町として栄え、社寺の祭礼や開帳でにぎわう江戸市民の遊興地でもありました。晩年の伊能忠敬も深川黒江町に居宅を構え、ここを起点に第1次蝦夷地測量へと旅立っています。",
+        "sources": [
+          "https://www.city.koto.lg.jp/011501/kuse/profile/shokai/5362.html",
+          "https://www.city.koto.lg.jp/103020/bunkasports/bunka/bunkazaisiseki/shiseki/16044.html"
+        ]
+      },
+      "now": {
+        "title": "下町と水辺が調和する江東区深川",
+        "body": "明治11年に発足した深川区は、昭和22年(1947)に城東区と合併して現在の東京都江東区となり、東京23区の一角を担っています。現在も区内を巡る河川や橋が水辺の風景をつくり、門前仲町の一角には「伊能忠敬宅跡」が区指定史跡として保存されています。江戸の漁師町から受け継がれた郷土料理「深川めし」など、下町の人情と歴史文化が息づくまちです。",
+        "sources": [
+          "https://www.city.koto.lg.jp/011501/kuse/profile/shokai/5362.html",
+          "https://www.city.koto.lg.jp/103020/bunkasports/bunka/bunkazaisiseki/shiseki/16044.html",
+          "https://koto-kanko.jp/fukagawameshi/"
+        ]
       }
     },
     {
@@ -143,6 +163,22 @@
           "https://www.inopedia.tokyo/02dataRm/inoh-map_room/index_japan_east_furukawa.html"
         ],
         "checked": "直した"
+      },
+      "then": {
+        "title": "日光社参の宿城と渡良瀬川水運の要衝",
+        "body": "江戸時代の古河は、土井利勝の16万石時代に本丸の御三階櫓や城下町が整えられ、渡良瀬川を天然の堀としながら河岸問屋が営まれる水陸交通の拠点でした。東側の台地を日光街道が通り、将軍の日光社参では岩槻城・宇都宮城と並ぶ二泊目の宿泊城とされ、古河藩士は1年がかりで迎えの準備を整えました。本城と諏訪曲輪を結ぶ橋や御成道が町を形づくり、忠敬が泊まった寛政12年(1800)も城下の宿場として賑わっていました。",
+        "sources": [
+          "https://www.kogakanko.jp/history/kogajyo",
+          "https://www.city.ibaraki-koga.lg.jp/soshiki/toshi/5/18214.html"
+        ]
+      },
+      "now": {
+        "title": "関東平野の中央に位置する交通都市古河",
+        "body": "現在の古河市は茨城県の西端、埼玉県や栃木県と接する関東平野のほぼ中央に位置し、東京やさいたま市・宇都宮市から約50〜60km圏内にあります。明治の廃城令と渡良瀬川の河川改修で古河城の主要部は姿を消しましたが、諏訪曲輪跡に建つ古河歴史博物館や獅子ヶ崎の土塁・堀跡、市内に移築された乾門などが往時を伝えています。JR宇都宮線や国道4号・新4号国道が通り、首都圏と北関東を結ぶ拠点都市として発展しています。",
+        "sources": [
+          "https://www.city.ibaraki-koga.lg.jp/soshiki/hisyo/6/1880.html",
+          "https://www.kogakanko.jp/history/kogajyo"
+        ]
       }
     },
     {
@@ -226,6 +262,22 @@
           "https://web.archive.org/web/20251014130826/https://www.inopedia.tokyo/database/searchName/entry.php?id=3"
         ],
         "checked": "合っている"
+      },
+      "then": {
+        "title": "将軍日光社参の城と城下町の骨格",
+        "body": "江戸時代の宇都宮城は譜代大名の居城となり、なかでも本多正純が城と城下町を大改造したことで今日の中心市街地の骨格が築かれました。将軍が日光へ参拝する日光社参では宿泊の城として本丸に御成御殿が建てられ、城も城下町も大変な賑わいを見せたといいます。また北東の白沢宿へと続く奥州街道の分岐点・城下町として、人や物資が往来する北関東の拠点でした。",
+        "sources": [
+          "https://www.city.utsunomiya.lg.jp/citypromotion/kanko/meisho/jyiousi/1007284.html",
+          "https://www.city.utsunomiya.lg.jp/shisei/machizukuri/keikan/1009372.html"
+        ]
+      },
+      "now": {
+        "title": "新幹線と高速網が集う北関東の中枢拠点",
+        "body": "現在の宇都宮市は栃木県のほぼ中央に位置し、東京から北へ約100kmの距離に広がっています。北西の日光連山や那須連山、東の鬼怒川など自然に恵まれつつ、東北新幹線や東北自動車道・北関東自動車道が通る交通の要衝として発展しています。JR宇都宮駅西口に立つ大谷石製の「餃子像」に象徴されるように、食文化と商工業が集積する北関東の中枢都市です。",
+        "sources": [
+          "https://www.city.utsunomiya.lg.jp/kids/shiyakusho/1008374.html",
+          "https://www.utsunomiya-cvb.org/spot/detail_10016.html"
+        ]
       }
     },
     {
@@ -308,6 +360,20 @@
           "https://www.inopedia.tokyo/02dataRm/inoh-map_room/index_univer_minpakur.html"
         ],
         "checked": "合っている"
+      },
+      "then": {
+        "title": "304軒が並んだ奥州道中の宿駅大田原",
+        "body": "江戸時代、幕府道中奉行の管轄下に置かれた奥州道中の大田原宿では、本陣と問屋場が設けられ、定めの人馬25人・25匹を備えて公用旅行者の継立を担いました。正徳3年(1713)の市指定有形文化財『大田原宿町並の図』には、15町8間(約1,670m)にわたる宿並みに町屋敷304軒、馬役95人や歩行役113人などが克明に描かれています。城下町であると同時に、東北と江戸をつなぐ陸上交通の重要宿場でした。",
+        "sources": [
+          "https://www.city.ohtawara.tochigi.jp/docs/2013082767240/"
+        ]
+      },
+      "now": {
+        "title": "那須野が原に広がる県北部の中心都市",
+        "body": "栃木県北東部の大田原市は、那珂川と箒川に挟まれた那須野が原の扇状地から八溝山系へと広がる自然と水の豊かなまちです。江戸時代の城下町を礎に現在は県北部の中心都市の役割を果たし、那須赤十字病院や国際医療福祉大学、国内有数の音響を誇る那須野が原ハーモニーホールなどが整備されています。東北新幹線那須塩原駅や東北道のインターチェンジからも近く、圏域の医療・文化・暮らしを支えています。",
+        "sources": [
+          "https://www.city.ohtawara.tochigi.jp/docs/2013082775160/"
+        ]
       }
     },
     {
@@ -466,6 +532,23 @@
         "body": "",
         "sources": [],
         "checked": "なし"
+      },
+      "then": {
+        "title": "阿武隈川沿いに栄えた奥州街道の宿場町",
+        "body": "江戸時代の本宮町域は古くから奥州街道の宿場町として栄え、阿武隈川と安達太良川などの河川が合流する地域交通の要地でした。忠敬一行も寛政12年(1800)閏4月24日に本宮宿に宿泊し、記録を残しています。現在も市内字舘ノ越には北本陣跡を伝える市指定天然記念物「本陣のクロマツ(樹齢約200年)」が残り、当時の宿場の記憶を伝えています。",
+        "sources": [
+          "https://www.city.motomiya.lg.jp/uploaded/attachment/28854.pdf",
+          "https://www.city.motomiya.lg.jp/site/kanko/239.html",
+          "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+        ]
+      },
+      "now": {
+        "title": "福島の中央で産業と農が交わる本宮市",
+        "body": "平成19年(2007)1月に本宮町と白沢村が合併して誕生した本宮市は、福島県のほぼ中央に位置する人口約3万人のまちです。中央を流れる阿武隈川や安達太良山系の山並みに恵まれ、年間を通じて比較的温暖な気候のもとで農業や地域産業が営まれています。名産のとろろ芋(自然薯)や烏骨鶏なども育まれ、南達地域の経済・交通の中心地として発展を続けています。",
+        "sources": [
+          "https://www.city.motomiya.lg.jp/uploaded/attachment/28854.pdf",
+          "https://www.city.motomiya.lg.jp/site/kanko/tokusan-tororoimo.html"
+        ]
       }
     },
     {
@@ -627,6 +710,21 @@
         "body": "",
         "sources": [],
         "checked": "なし"
+      },
+      "then": {
+        "title": "仙台藩直轄の代官所と御仮屋が置かれた宿",
+        "body": "江戸時代の大河原は奥州街道の宿場町として整備され、周辺の米や紅花が集まる商業・物流の集積地として繁栄しました。また仙台藩の直轄地とされ、領内行政を担う代官所や藩主が宿泊するための施設「御仮屋」も置かれていました。古代から柴田郡の中心地と目された土地柄を受け継ぎ、江戸期も街道の要所として機能しました。",
+        "sources": [
+          "https://www.town.ogawara.miyagi.jp/1272.htm"
+        ]
+      },
+      "now": {
+        "title": "仙南の拠点と桜・梅が彩る白石川沿いの町",
+        "body": "昭和31年(1956)に大河原町と金ヶ瀬村が合併して現在の大河原町となり、明治以降は国や県の出先機関も集まる官庁のまちとして発展してきました。仙南地域の行政・交通・文化の中心地である一方、春には全国的にも名高い桜の名所が町を彩り、白石川には冬の白鳥が飛来します。古くから梅の木が多く「梅が枝荘」とも呼ばれた風土を生かした梅の特産品づくりも進められています。",
+        "sources": [
+          "https://www.town.ogawara.miyagi.jp/1272.htm",
+          "https://www.town.ogawara.miyagi.jp/2842.htm"
+        ]
       }
     },
     {
@@ -762,6 +860,20 @@
           "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
         ],
         "checked": "合っている"
+      },
+      "then": {
+        "title": "買米制と二大巨川の流域に開けた古川宿",
+        "body": "江戸時代の古川地域は、伊達家臣による新田開発と灌漑で豊かな水田地帯へと拓かれ、仙台藩の買米制のもとで江戸へ米を移出する重要な役割を担いました。地名は江合川(荒雄川)の流れの跡に集落ができたことに由来するとされ、江合川と鳴瀬川の間に宿場町・古川町が形成されました。街道を旅する人々が往来するなか、近世古川の町場での暮らしが営まれていました。",
+        "sources": [
+          "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/kyoikuiinkaijimukyoku/bunkazaika/1/furukawasisi/2077.html"
+        ]
+      },
+      "now": {
+        "title": "世界農業遺産「大崎耕土」の中心・大崎市古川",
+        "body": "現在の大崎市古川は、奥羽山脈から江合川と鳴瀬川の流れがつくった肥沃な平野「大崎耕土」に位置し、2017年には国連食糧農業機関(FAO)から世界農業遺産に認定されました。ササニシキ・ひとめぼれ・ささ結といったブランド米が誕生した良質米の産地で、大豆や春菊、ナスなどの園芸作物も盛んです。県内でトップクラスの仙台牛生産とあわせ、豊かな農畜産物が食卓を支えています。",
+        "sources": [
+          "https://www.jafurukawa.or.jp/products.html"
+        ]
       }
     },
     {
