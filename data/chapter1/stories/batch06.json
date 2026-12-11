@@ -1,0 +1,927 @@
+{
+ "batch": 6,
+ "description": "伊能歩記 第1章(蝦夷地編・第1次測量) 名産・エピソード下書き 第6弾 (151〜180番目)",
+ "range": [
+  150,
+  179
+ ],
+ "count": 30,
+ "items": [
+  {
+   "index": 151,
+   "place": "落部",
+   "old_name": "オトシベ",
+   "kind": "通過点",
+   "km": 2681.1,
+   "date": "1800-10-26",
+   "diary": true,
+   "specialty": {
+    "title": "落部サクラカレイと活ぼたん海老",
+    "era": "現在",
+    "sub": "落部漁協が育てたブランドの海の幸",
+    "body": "落部漁協はブランドづくりに力を入れ、「落部サクラカレイ(アカガレイ)」や「落部船団活ぼたん海老(トヤマエビ)」などの名産品を生んでいます。ボタンエビは、冷水設備のある漁船で鮮度を保ち、酸素入りの海洋深層水でパックする方法を考え出したことで、生きたまま全国へ届けられるようになりました。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok021.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 152,
+   "place": "鷲ノ木",
+   "old_name": "鷲ノ木村",
+   "kind": "宿泊地",
+   "km": 2694.1,
+   "date": "1800-10-26",
+   "diary": true,
+   "specialty": {
+    "title": "森町の都かぼちゃとスモモ",
+    "era": "現在",
+    "sub": "駒ヶ岳のふもとの畑の幸",
+    "body": "鷲ノ木のある森町は、漁業とならんで農業を基幹産業とする町です。都かぼちゃの産地として知られ、スモモやブルーベリー、プルーンの栽培も盛んで、きゅうりやトマト、馬鈴薯も作られています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/森町_(北海道)"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 153,
+   "place": "宿野辺",
+   "old_name": "スクノツベ",
+   "kind": "通過点",
+   "km": 2711.5,
+   "date": "1800-10-27",
+   "diary": true,
+   "specialty": {
+    "title": "砂原の「極選活ほたて 帆皇」",
+    "era": "現在",
+    "sub": "3年貝からさらに選びぬいたホタテ",
+    "body": "宿野辺と同じ森町の砂原地区は、噴火湾に面したホタテ養殖の一大産地で、「2年貝」「3年貝」の大きさと甘みが特徴です。砂原漁協は、厳選した3年貝の中からさらに「極選」という独自の規格を設け、「極選活ほたて 帆皇(ほうおう)」のステッカーを貼って宅配向けに出荷しています。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok019.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 154,
+   "place": "大野",
+   "old_name": "大野村",
+   "kind": "宿泊地",
+   "km": 2727.6,
+   "date": "1800-10-27",
+   "diary": true,
+   "specialty": {
+    "title": "トラピスト修道院の加工品",
+    "era": "現在",
+    "sub": "北斗市の修道院がつくる農産物加工品",
+    "body": "大野と同じ北斗市にあるトラピスト修道院では、良質な農産物加工品が作られています。北斗市には、旧大野町のマルメロを使ったジャムや、北海道米「ふっくりんこ」など、農のまちらしい名産がそろっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/北斗市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "村上島之允を訪ねる",
+    "sub": "寛政12年9月10日、大野村に泊まる(帰り道)",
+    "body": "寛政12年(1800)9月10日、鷲ノ木村を発った忠敬一行はスクノツベ(宿野辺)で昼食をとり、大野村に泊まりました。この日、忠敬は村上嶋之丞の所へ立ち寄りましたが、あいにく出かけていて会えず、村上の方が夜になって忠敬のもとを訪ねてきたと記されています。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=139"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 155,
+   "place": "箱館",
+   "old_name": "函館",
+   "kind": "宿泊地",
+   "km": 2746.7,
+   "date": "1800-10-28",
+   "diary": true,
+   "specialty": {
+    "title": "函館のブランドいか「函館舞歌」とがごめ若葉",
+    "era": "現在",
+    "sub": "「キュッキュッ」と鳴く鮮度抜群のイカ",
+    "body": "函館のイカは、水揚げしたときの舞うような姿と「キュッキュッ」と鳴く声が歌のように聞こえることから「函館舞歌(はこだてまいか)」と名づけられ、ブランドになっています。函館市漁協は「イカ刺のための醤油」も開発し、独自の方法で育てて粘りとヌメリを強くした「がごめ若葉」も自慢の品です。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok013.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 156,
+   "place": "戸切地",
+   "old_name": "戸切地",
+   "kind": "通過点",
+   "km": 2762.5,
+   "date": "1800-10-31",
+   "diary": true,
+   "specialty": {
+    "title": "北斗の北海ウド",
+    "era": "現在",
+    "sub": "北海道で初めてハウス栽培に成功したウド",
+    "body": "戸切地のある北斗市(旧上磯町)では、農家が北海道内で初めてウドのハウス栽培(促成栽培)に成功し、「北海ウド」として知られています。北斗市ではこのほか、ホッキガイやホタテガイ、ワカメなどの海産物や、トマトジュースも名産です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/北斗市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 157,
+   "place": "釜谷",
+   "old_name": "釜谷",
+   "kind": "通過点",
+   "km": 2781.2,
+   "date": "1800-11-01",
+   "diary": false,
+   "specialty": {
+    "title": "「海峡育ち」の知内沖マコガレイ",
+    "era": "現在",
+    "sub": "津軽海峡の潮で身が締まった上磯郡漁協のブランド",
+    "body": "釜谷のある木古内町を含む知内・木古内・北斗の3市町にまたがる上磯郡漁協では、津軽海峡の潮流で身が締まった魚介を「海峡育ち」シリーズとしてブランド化しています。とくに知内沖にすみ、厳しい海で脂をたくわえた「マコガレイ」の味は絶品とされます。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok012.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 158,
+   "place": "木古内",
+   "old_name": "喜古内",
+   "kind": "通過点",
+   "km": 2792.0,
+   "date": "1800-11-01",
+   "diary": true,
+   "specialty": {
+    "title": "木古内の「みそぎの塩」",
+    "era": "現在",
+    "sub": "寒中みそぎ祭りの浜の海水からつくる塩",
+    "body": "木古内町では、毎年1月に佐女川神社などで行われる神事「寒中みそぎ祭り」が町の文化財になっています。その祭りが行われるみそぎ浜の海水から精製した「みそぎの塩」は木古内ブランド特産品に認定され、道の駅みそぎの郷きこないなどで売られています。",
+    "sources": [
+     "https://www.town.kikonai.hokkaido.jp/kanko/tokusanhin/tokusanhinninnteiitiran.html",
+     "https://ja.wikipedia.org/wiki/木古内町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 159,
+   "place": "知内",
+   "old_name": "知内",
+   "kind": "宿泊地",
+   "km": 2804.7,
+   "date": "1800-11-01",
+   "diary": true,
+   "specialty": {
+    "title": "知内のホタテ・コンブ・ウニ",
+    "era": "現在",
+    "sub": "養殖の盛んな知内の浜",
+    "body": "知内町では今、養殖漁業が盛んで、カキのほかホタテ、コンブ、ウニが育てられています。毎年2月中旬には、名産のカキとニラを味わう「しりうち味な合戦冬の陣 カキニラまつり」が開かれます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/知内町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "北海道最古の温泉がわく知内",
+    "body": "知内には、源頼家の家臣荒木大学が開いたと伝わり、建長元年(1247)の開湯とされる北海道最古の温泉、知内温泉があります。元和4年(1618)には雷荒神社が建てられました。忠敬は寛政12年(1800)の往きにこの地を通り、帰りの9月15日には喜古内で昼食をとって知内に泊まっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/知内温泉",
+     "https://ja.wikipedia.org/wiki/知内町",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=144"
+    ]
+   },
+   "now": {
+    "title": "カキとニラ、北島三郎のふるさと 知内町",
+    "body": "今の知内町は、稲作、漁業、林業を基幹産業とする町で、カキやニラの産地として知られています。歌手の北島三郎の出身地でもあります。湯ノ里の知内温泉は今も一軒宿の湯治場として多くの人が訪れています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/知内町",
+     "https://ja.wikipedia.org/wiki/知内温泉"
+    ]
+   }
+  },
+  {
+   "index": 160,
+   "place": "一ノ渡",
+   "old_name": "一ノ渡",
+   "kind": "通過点",
+   "km": 2824.4,
+   "date": "1800-11-02",
+   "diary": true,
+   "specialty": {
+    "title": "福島の黒口昆布「松前こぶ」",
+    "era": "現在",
+    "sub": "肉厚で香りの高い最上級のマコンブ",
+    "body": "一ノ渡のある福島町の福島吉岡漁協では、この地のマコンブを「松前こぶ」と呼んでいます。コンブの中でも最上級の黒口昆布で、肉厚で香りと風味が高いのが特徴です。津軽海峡で育てた若いコンブの「やわらか昆布」も、さまざまな料理に使えます。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok011.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 161,
+   "place": "吉岡",
+   "old_name": "吉岡",
+   "kind": "通過点",
+   "km": 2839.6,
+   "date": "1800-11-03",
+   "diary": false,
+   "specialty": {
+    "title": "津軽海峡のマグロとウニ",
+    "era": "現在",
+    "sub": "福島吉岡漁協の一本釣り・はえ縄のマグロ",
+    "body": "吉岡の福島吉岡漁協では、マグロ、コンブ、アワビ、イカ、ウニなどが揚がります。マグロは津軽海峡で一本釣りやはえ縄漁でとったものを素早く処理するため鮮度のよさが自慢で、5月中旬から8月中旬のウニは漁協で塩水パックにして売られています。",
+    "sources": [
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok011.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 162,
+   "place": "松前",
+   "old_name": "松前城下",
+   "kind": "宿泊地",
+   "km": 2856.3,
+   "date": "1800-11-03",
+   "diary": true,
+   "specialty": {
+    "title": "松前マグロ三色丼と四季の海の幸",
+    "era": "現在",
+    "sub": "桜の城下町の豊かな海",
+    "body": "松前町の名産として「松前マグロ三色丼」が知られています。日本海から津軽海峡につながる松前の沿岸は、春はヤリイカ、夏はコンブ・アワビ・ウニ、秋はホッケ、冬はタラと、一年を通じて海の幸に恵まれています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/松前町_(北海道)",
+     "https://www.pref.hokkaido.lg.jp/sr/gid/gok010.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "弁天の山から大島・小島を測る",
+    "sub": "寛政12年9月17日〜18日、松前城下に泊まる",
+    "body": "寛政12年(1800)9月17日、福島からアラヤで昼食をとって松前城下に入った忠敬は、升屋伝右衛門の宿に泊まりました。翌18日の朝、城下の弁天の前の山に登って、沖の大島や小島などを測量しています。その日のうちに松前侯の御役船で津軽海峡を渡り、三厩へ戻りました。",
+    "sources": [
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=147"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "松前藩の城下 福山",
+    "body": "江戸時代の松前は松前藩の城下町で、藩主は「福山館」を居城としていました。寛政11年(1799)に東蝦夷地が幕府の直轄となったあとも、蝦夷地への玄関口でした。海防を強めるため福山館を広げて松前城(福山城)が完成したのは、忠敬が訪れてから半世紀あとの安政元年(1855)です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/松前城",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=147"
+    ]
+   },
+   "now": {
+    "title": "桜と城の町 松前町",
+    "body": "今の松前町には、北海道でただ一つの日本式城郭である松前城の跡が国の史跡として残ります。天守は昭和24年(1949)に焼失し、本丸御門などが当時の建物として残っています。毎年4月下旬から5月中旬には「さくらまつり」が開かれ、8月には松前城下時代まつりも行われます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/松前城",
+     "https://ja.wikipedia.org/wiki/松前町_(北海道)"
+    ]
+   }
+  },
+  {
+   "index": 163,
+   "place": "三厩",
+   "old_name": "三厩",
+   "kind": "宿泊地",
+   "km": 2890.5,
+   "date": "1800-11-04",
+   "diary": true,
+   "specialty": {
+    "title": "外ヶ浜のトゲクリガニ",
+    "era": "現在",
+    "sub": "「七子八珍」に選ばれた春のカニ",
+    "body": "トゲクリガニは、青森の旨いものを集めた「七子八珍(ななこはっちん)」に選ばれている陸奥湾の春のカニです。三厩と同じ外ヶ浜町では、4月下旬から蟹田川の河川敷で「蟹としろうお祭り」が開かれ、トゲクリガニとシロウオの料理を味わえます。浜ゆでや甲羅酒で楽しまれます。",
+    "sources": [
+     "https://www.pref.aomori.lg.jp/soshiki/nourin/sshinko/files/osakanajiman.pdf"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "松前侯の御役船で三厩へ",
+    "sub": "寛政12年9月18日〜19日、三厩の工藤忠兵衛宅に2泊",
+    "body": "寛政12年(1800)9月18日、松前で測量を終えた忠敬一行は、松前侯の御役船で津軽海峡を渡って三厩に着き、往きと同じ工藤忠兵衛の宅に泊まりました。日記には、着船のときには船頭へ少し酒手(心づけ)を渡すものだと書き留めています。三厩には2泊し、20日に平舘へ向かいました。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=147",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=148"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 164,
+   "place": "袰月",
+   "old_name": "母衣月",
+   "kind": "通過点",
+   "km": 2910.8,
+   "date": "1800-11-06",
+   "diary": true,
+   "specialty": {
+    "title": "幻の黒毛和牛「いまべつ牛」",
+    "era": "現在",
+    "sub": "市場にほとんど出回らない今別の牛",
+    "body": "袰月のある今別町の「いまべつ牛」は、市場にほとんど出回らないことから「幻の牛」と呼ばれる黒毛和牛です。きめ細かな肉質とバランスのよい霜降りが特徴で、道の駅いまべつではステーキや焼肉用を冷凍で売り、駅の中のレストランでは、この牛肉を使ったラーメンや焼肉定食が食べられます。",
+    "sources": [
+     "https://www.tohokukanko.jp/attractions/detail_1007267.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 165,
+   "place": "平舘",
+   "old_name": "平館村",
+   "kind": "宿泊地",
+   "km": 2932.1,
+   "date": "1800-11-06",
+   "diary": true,
+   "specialty": {
+    "title": "外ヶ浜の「焼干し醤油の素」",
+    "era": "現在",
+    "sub": "前沖の魚の焼干しでつくるだし醤油",
+    "body": "平舘の外ヶ浜物産は、陸奥湾でとれた魚を水揚げ直後に手作業で焼干しに加工しています。外ヶ浜の前沖でとれたイワシ・アジ・フグ・イカ・昆布・ホタテなどのだしが入った「焼干し醤油の素」は、醤油を注いで冷蔵庫で2日ほど寝かせると焼干しだし醤油になります。",
+    "sources": [
+     "https://www.aomori-sangyo.or.jp/brand-info/sotogahama_bussan.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 166,
+   "place": "蓬田",
+   "old_name": "蓬田",
+   "kind": "通過点",
+   "km": 2946.9,
+   "date": "1800-11-07",
+   "diary": false,
+   "specialty": {
+    "title": "蓬田牛と寒じめちぢみほうれん草",
+    "era": "現在",
+    "sub": "陸奥湾ぞいの村の畜産と冬の野菜",
+    "body": "蓬田村では、稲作やトマトのほか、「寒じめちぢみほうれん草」が作られています。畜産では「蓬田牛」が育てられ、採卵の養鶏も行われています。海ではホタテガイの養殖が盛んです。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/蓬田村"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 167,
+   "place": "青森",
+   "old_name": "青森",
+   "kind": "宿泊地",
+   "km": 2967.1,
+   "date": "1800-11-07",
+   "diary": true,
+   "specialty": {
+    "title": "GI登録第1号「あおもりカシス」",
+    "era": "現在(昭和40年に導入)",
+    "sub": "小粒で皮が厚く、酸味と甘みの強いカシス",
+    "body": "「あおもりカシス」は、昭和40年(1965)にドイツから導入された品種で、青森市をはじめとする東青地域で約40年にわたり育てられてきました。1粒が平均1グラム前後と海外の品種より小粒で皮が厚く、酸味とともに甘みや香りが強いのが特徴です。平成27年(2015)に、国の地理的表示(GI)の第1号に登録されました。",
+    "sources": [
+     "https://www.maff.go.jp/j/shokusan/gi_act/register/0001/pdf/0001_register.pdf"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "雨と病気で青森に逗留",
+    "sub": "寛政12年9月21日〜22日、青森に2泊(帰り道)",
+    "body": "寛政12年(1800)9月21日、平舘村から青森に着いた忠敬一行は、翌22日、雨が降ったうえに病気もあったため、青森に逗留したと記しています。23日に小湊へ向けて出発しました。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=150",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=151",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=152"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 168,
+   "place": "浅虫",
+   "old_name": "浅虫",
+   "kind": "通過点",
+   "km": 2982.9,
+   "date": "1800-11-09",
+   "diary": false,
+   "specialty": {
+    "title": "陸奥湾のマナマコ",
+    "era": "現在",
+    "sub": "柔らかく味のよい青森の冬の味",
+    "body": "陸奥湾は一年を通じて穏やかな内湾で、八甲田山系の深いブナの森から豊かな栄養が絶えず注がれます。ここで育つマナマコは特に柔らかく味がよいと評価され、正月料理に欠かせない青森の冬の味です。ホタテガイの貝殻を使ってナマコのすみかを造り、資源を守り増やす取り組みも行われています。",
+    "sources": [
+     "https://www.pref.aomori.lg.jp/soshiki/nourin/sshinko/files/osakanajiman.pdf"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 169,
+   "place": "小湊",
+   "old_name": "小湊",
+   "kind": "宿泊地",
+   "km": 2995.2,
+   "date": "1800-11-09",
+   "diary": true,
+   "specialty": {
+    "title": "養殖ホタテ生産量日本一の平内",
+    "era": "現在",
+    "sub": "「ホタテの町」平内町の陸奥湾ホタテ",
+    "body": "小湊を中心とする平内町は、養殖ホタテの生産量が日本一の町です。夏泊半島をかかえる平内の浜には小湊漁港をはじめ多くの漁港があり、半島には青森県のホタテガイ養殖の研究を担う県の研究所も置かれています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/平内町",
+     "https://ja.wikipedia.org/wiki/夏泊半島"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "黒石藩の治めた夏泊半島と雷電宮",
+    "body": "小湊は夏泊半島のつけ根にあり、半島一帯は弘前藩の支藩である黒石藩が治めました。浅所海岸の雷電宮は歴代藩主の信仰を集め、松前藩主や幕府の巡見使も参詣したと伝わります。忠敬は寛政12年(1800)の往きにこの近くを通り、帰りの9月23日に小湊に泊まりました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/夏泊半島",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=152"
+    ]
+   },
+   "now": {
+    "title": "ハクチョウの来る町 平内町小湊",
+    "body": "小湊は今の平内町の中心で、町役場が置かれています。昭和3年(1928)に中平内村が小湊町となり、昭和30年(1955)に東平内村・西平内村と合併して平内町が生まれました。小湊川の河口の浅所海岸はハクチョウの渡来地として知られ、「小湊のハクチョウおよびその渡来地」として国の特別天然記念物になっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/平内町",
+     "https://ja.wikipedia.org/wiki/夏泊半島"
+    ]
+   }
+  },
+  {
+   "index": 170,
+   "place": "野辺地",
+   "old_name": "野辺地",
+   "kind": "宿泊地",
+   "km": 3014.9,
+   "date": "1800-11-10",
+   "diary": true,
+   "specialty": {
+    "title": "野辺地葉つきこかぶ",
+    "era": "現在",
+    "sub": "地域団体商標に登録された野辺地のかぶ",
+    "body": "野辺地町では、地域団体商標に登録されている「野辺地葉つきこかぶ」の栽培が盛んです。町の特産品には、この小かぶのほか長いもやほたて、かわらけつめい茶なども並びます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/野辺地町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 171,
+   "place": "七戸",
+   "old_name": "七ノ戸宿",
+   "kind": "宿泊地",
+   "km": 3029.9,
+   "date": "1800-11-11",
+   "diary": true,
+   "specialty": {
+    "title": "七戸の地酒「駒泉」と馬の里",
+    "era": "現在",
+    "sub": "日本ダービー馬を生んだ馬産の町",
+    "body": "七戸町はナガイモやニンニクの産地であるとともに、酪農と競走馬の生産が盛んな町です。道の駅しちのへには、町内で生まれ日本ダービーを制したヒカルメイジとコマツヒカリの像が立っています。町の特産品には地酒「駒泉」もあります。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/七戸町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "代官所の置かれた七戸城",
+    "body": "七戸は平安時代の後期には開かれていた土地で、南北朝時代には七戸城が南朝方の大きな拠点になりました。江戸時代は盛岡藩(南部氏)の領地で、寛文4年(1664)からは七戸城の中に代官所が置かれました。忠敬は寛政12年(1800)の往きにこの地を通り、帰りの9月25日には江渡宇右衛門の宅に泊まっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/七戸城",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=154"
+    ]
+   },
+   "now": {
+    "title": "国史跡の七戸城跡と馬産の町",
+    "body": "明治2年(1869)には七戸藩が置かれて七戸城が藩庁となり、城跡は今、国の史跡です。今の七戸町は平成17年(2005)に天間林村と合併してできた町で、ナガイモやニンニクの畑作、酪農、競走馬の生産が盛んです。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/七戸城",
+     "https://ja.wikipedia.org/wiki/七戸町"
+    ]
+   }
+  },
+  {
+   "index": 172,
+   "place": "五戸",
+   "old_name": "五ノ戸宿",
+   "kind": "宿泊地",
+   "km": 3063.0,
+   "date": "1800-11-12",
+   "diary": true,
+   "specialty": {
+    "title": "ごのへ三大肉",
+    "era": "現在",
+    "sub": "馬肉・あおもり倉石牛・青森シャモロック",
+    "body": "江戸時代に幕府の牧場があったという五戸町では、今も畜産が盛んで、「馬肉」「あおもり倉石牛」「青森シャモロック」を「ごのへ三大肉」と呼んでいます。倉石牛は数々の賞を受けて日本一に輝いたブランド牛、青森シャモロックは青森県が20年かけて交配した地鶏です。",
+    "sources": [
+     "https://www.tohokukanko.jp/attractions/detail_1002632.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 173,
+   "place": "三戸",
+   "old_name": "三ノ戸宿",
+   "kind": "宿泊地",
+   "km": 3087.0,
+   "date": "1800-11-13",
+   "diary": true,
+   "specialty": {
+    "title": "三戸のりんごと三戸田子牛",
+    "era": "現在",
+    "sub": "商業と農業の町の畑と牛",
+    "body": "三戸町は商業と農業を主な産業とする町で、葉タバコの主要な産地です。米やりんご、ニンニク、サクランボやぶどうなどの果樹づくりも盛んで、畜産ではブロイラーのほか「三戸田子牛」の産地としても知られています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/三戸町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "南部氏のもとの本城 三戸城",
+    "body": "三戸は鎌倉時代のはじめに南部光行が糠部五郡を与えられて以来、南部氏の地となりました。戦国時代には南部氏の本城として三戸城が築かれ、城下町として栄えましたが、江戸時代に本城が盛岡城へ移ると、三戸には代官所が置かれました。忠敬は寛政12年(1800)の帰りの9月27日に、三戸の山辺源兵衛の宅に泊まっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/三戸町",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=156"
+    ]
+   },
+   "now": {
+    "title": "国史跡になった三戸城跡",
+    "body": "三戸城跡は町の中心の高台にあり、今は城山公園として整えられ、昭和42年(1967)に建てられた天守風の建物「温故館」が歴史資料館になっています。平成元年(1989)には綱御門が復元され、令和4年(2022)に城跡が国の史跡に指定されました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/三戸城"
+    ]
+   }
+  },
+  {
+   "index": 174,
+   "place": "金田一",
+   "old_name": "金田市",
+   "kind": "通過点",
+   "km": 3098.2,
+   "date": "1800-11-14",
+   "diary": true,
+   "specialty": {
+    "title": "浄法寺漆",
+    "era": "現在(漆かきの伝統)",
+    "sub": "国内屈指の生産量を誇る二戸の漆",
+    "body": "金田一のある二戸市では、浄法寺町を中心に漆(浄法寺漆)が作られています。漆かきの職人が減って生産量は大きく落ちたものの、今も国内屈指の産地です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/二戸市",
+     "https://ja.wikipedia.org/wiki/浄法寺漆"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "雪の日、はぐれた弟子を待つ",
+    "sub": "寛政12年9月28日、金田一で昼食",
+    "body": "寛政12年(1800)9月28日、三戸を発った忠敬一行は、雪の降る中を進み、金田市(金田一)で昼食をとりました。雪は五・六分(1.5〜2cmほど)積もり、宗平と秀蔵が道を間違えてなかなか来なかったため長く待ちましたが、村役人に頼みおいて先に出発し、一戸に泊まっています。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=157"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 175,
+   "place": "一戸",
+   "old_name": "一ノ戸宿",
+   "kind": "宿泊地",
+   "km": 3121.1,
+   "date": "1800-11-14",
+   "diary": true,
+   "specialty": {
+    "title": "二戸地域の雑穀",
+    "era": "現在",
+    "sub": "古くから作られてきた全国有数の産地",
+    "body": "一戸町を含む二戸地域では、気候風土に合った作物として雑穀や葉たばこが古くから作られ、全国有数の産地になっています。耕地の7割が畑で、夏に涼しい高原や暖かい盆地といった土地の違いを生かした園芸や畜産も盛んです。",
+    "sources": [
+     "https://www.pref.iwate.jp/agri/_res/projects/project_agri/_page_/002/007/070/ninohe_syoukai.pdf"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "一戸南部氏の城と奥州街道の一戸宿",
+    "body": "一戸には、南部氏の一族である一戸南部氏の居城、一戸城がありました。江戸時代には奥州街道(このあたりでは松前道とも呼ばれた)の宿場一戸宿が置かれ、江戸中期からは蝦夷地の開発や防衛のための往来が増えました。忠敬は寛政12年(1800)の往きにここを通り、帰りの9月28日、雪の中を一戸に着いて泊まっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/一戸城",
+     "https://ja.wikipedia.org/wiki/奥州街道",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=157"
+    ]
+   },
+   "now": {
+    "title": "街道の面影が残る一戸町",
+    "body": "一戸城の跡は今「一戸公園」になっています。岩手町から一戸町にかけての奥州街道の跡7区間、延長8.86kmは、浪打峠をはじめ往時の姿をとどめる街道や一里塚がよく残ることから、国の史跡「奥州街道」に指定されています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/一戸城",
+     "https://ja.wikipedia.org/wiki/奥州街道"
+    ]
+   }
+  },
+  {
+   "index": 176,
+   "place": "小繋",
+   "old_name": "小繋",
+   "kind": "通過点",
+   "km": 3136.4,
+   "date": "1800-11-15",
+   "diary": true,
+   "specialty": {
+    "title": "二戸地域のブロイラー",
+    "era": "現在",
+    "sub": "県内の約44%を占める一大産地",
+    "body": "小繋のある一戸町を含む二戸地域は、管内のすべての市町村で約4,075万羽のブロイラーが育てられ、岩手県全体の約44%を占める一大産地です。県内トップのブロイラーをはじめ、養豚や酪農、肉用牛などの畜産が盛んです。",
+    "sources": [
+     "https://www.pref.iwate.jp/agri/_res/projects/project_agri/_page_/002/007/070/ninohe_syoukai.pdf"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 177,
+   "place": "沼宮内",
+   "old_name": "沼宮内宿",
+   "kind": "宿泊地",
+   "km": 3159.9,
+   "date": "1800-11-15",
+   "diary": true,
+   "specialty": {
+    "title": "岩手町のキャベツ",
+    "era": "現在",
+    "sub": "国の指定産地になっている夏秋キャベツ",
+    "body": "沼宮内のある岩手町は、北上川が町の中央を南へ流れる町で、夏から秋に出荷するキャベツづくりが盛んです。国の野菜指定産地の一覧でも、岩手町は夏秋キャベツや夏だいこんの産地に名を連ねています。",
+    "sources": [
+     "https://vegetan.alic.go.jp/yasaimap/05data/P03_04.pdf",
+     "https://ja.wikipedia.org/wiki/岩手町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "then": {
+    "title": "奥州街道の宿場 沼宮内",
+    "body": "沼宮内は、盛岡から北へ向かう奥州街道(松前道)の宿場で、江戸中期以降は蝦夷地の開発や防衛のために往来が増えていきました。忠敬は寛政12年(1800)の往きに泊まり、帰りの9月29日にも小繋で昼食をとって沼宮内に泊まっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/奥州街道",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=158"
+    ]
+   },
+   "now": {
+    "title": "岩手町の中心 沼宮内",
+    "body": "明治22年(1889)に沼宮内町が生まれ、昭和30年(1955)に一方井村・川口村・御堂村と合併して岩手町になりました。町はホッケーと、石神の丘美術館を中心とする彫刻に力を入れています。町内には国の史跡「奥州街道」の一部も残っています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/沼宮内町",
+     "https://ja.wikipedia.org/wiki/岩手町",
+     "https://ja.wikipedia.org/wiki/奥州街道"
+    ]
+   }
+  },
+  {
+   "index": 178,
+   "place": "渋民",
+   "old_name": "渋民",
+   "kind": "通過点",
+   "km": 3185.5,
+   "date": "1800-11-16",
+   "diary": true,
+   "specialty": {
+    "title": "玉山の夏秋キャベツと夏だいこん",
+    "era": "現在",
+    "sub": "盛岡市北部の高原の野菜",
+    "body": "渋民のある盛岡市玉山(旧玉山村)の区域は、夏から秋にかけて出荷するキャベツや夏だいこんなどの国の野菜指定産地に含まれています。岩手町の一部とともに、キャベツやだいこんの産地として位置づけられています。",
+    "sources": [
+     "https://vegetan.alic.go.jp/yasaimap/05data/P03_04.pdf"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 179,
+   "place": "盛岡",
+   "old_name": "盛岡城下",
+   "kind": "宿泊地",
+   "km": 3206.4,
+   "date": "1800-11-16",
+   "diary": true,
+   "specialty": {
+    "title": "盛岡の南部鉄器",
+    "era": "現在(江戸時代から)",
+    "sub": "南部藩領で育った鋳物の伝統工芸",
+    "body": "南部鉄器は、江戸時代に南部藩(盛岡藩)の領地だった盛岡市などの鋳物業者と、奥州市水沢の業者が作る鉄器です。昭和50年(1975)に国の伝統的工芸品に指定され、地域団体商標にも登録されています。盛岡の南部鉄器は南部藩に由来するもので、水沢のものとは別の歴史をもっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/南部鉄器"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "暦の草稿を書き、象限儀を磨く",
+    "sub": "寛政12年9月30日〜10月1日、盛岡城下に2泊",
+    "body": "寛政12年(1800)9月30日、渋民で昼食をとって盛岡城下に着いた忠敬は、翌10月1日も逗留しました。この日は三橋氏にあてて新暦の伝来についての書き上げの草稿を作り、測量に使う象限儀を磨くなどの手入れもしています。医師の鈴木城之助とも面談しました。",
+    "sources": [
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=159",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=160"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 180,
+   "place": "日詰",
+   "old_name": "日詰",
+   "kind": "通過点",
+   "km": 3225.2,
+   "date": "1800-11-18",
+   "diary": false,
+   "specialty": {
+    "title": "紫波の「しわもちもち牛」と「しわ黒豚」",
+    "era": "現在",
+    "sub": "南部杜氏発祥の町の農と畜産",
+    "body": "日詰のある紫波町では、もち米のヒメノモチ、りんごやぶどう、きゅうりが特産品で、畜産では「しわもちもち牛」や「しわ黒豚」、鶏卵が知られています。日本三大杜氏の一つ南部杜氏の発祥地とされ、日本酒の酒蔵やワイナリーもあります。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/紫波町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  }
+ ]
+}
