@@ -37,7 +37,8 @@ button, select, input { font: inherit; color: inherit; }
 .map-wrap { position: relative; }
 .map { overflow: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
 .map .inner { position: relative; }
-.map img { display: block; width: 100%; height: 100%; }
+.map .tile { position: absolute; display: block; }
+.map svg { z-index: 1; }
 .map svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 button.tag { cursor: pointer; pointer-events: auto; font-weight: 400; }
 .here { position: absolute; transform: translate(14px, -120%); white-space: nowrap; pointer-events: none; z-index: 2;

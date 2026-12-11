@@ -196,6 +196,36 @@ test('今いる所の図: 入っている図のうちいちばん細かい図、
   for (const f of [...index.mid, ...index.large]) assert.ok(existsSync(new URL(`../../maps/chapter1/${f.split('-')[0]}/${f.replace('.json', '_painted.png')}`, import.meta.url)), f);
 });
 
+test('大図を並べて1枚にする: 隣の図と境目がぴったり合う', () => {
+  const read = p => JSON.parse(readFileSync(new URL(p, import.meta.url), 'utf8'));
+  const large = read('../maps/index.json').large.map(f => read(`../maps/${f}`));
+  const mo = L.mosaic(large);
+  const t = Object.fromEntries(mo.tiles.map(x => [x.meta.name, x]));
+  for (const x of mo.tiles) {
+    near(x.width, x.meta.width, 0.01, `${x.meta.name} の幅は元の図と同じ`);
+    near(x.height, x.meta.height, 0.01, `${x.meta.name} の高さ`);
+    assert.ok(x.left > -0.01 && x.top > -0.01 && x.left + x.width <= mo.width + 0.01 && x.top + x.height <= mo.height + 0.01);
+  }
+  // large-015 は large-014 の真北、large-018 は large-015 の真東
+  near(t['large-015'].top + t['large-015'].height, t['large-014'].top, 0.01, '014 と 015 の境目');
+  near(t['large-015'].left, t['large-014'].left, 0.01, '014 と 015 の西の端');
+  near(t['large-018'].left, t['large-015'].left + t['large-015'].width, 0.01, '015 と 018 の境目');
+  near(t['large-018'].top, t['large-015'].top, 0.01, '015 と 018 の北の端');
+  // 緯度経度は小数6桁に丸めてあるので 0.01px まで許す
+  // 1枚の地図の座標と、各図の中の座標が同じ点を指す(toPx の式で確かめる)
+  const merc = lat => Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360));
+  const toPx = (m, [lon, lat]) => [(lon - m.bounds.west) / (m.bounds.east - m.bounds.west) * m.width,
+    (merc(m.bounds.north) - merc(lat)) / (merc(m.bounds.north) - merc(m.bounds.south)) * m.height];
+  for (const ll of [[140.4, 41.6], [140.85, 42.2], [141.2, 42.425307]]) {
+    const x = mo.tiles.find(x => L.inBounds(x.meta, ll));
+    const [a, b] = toPx(mo, ll), [c, d] = toPx(x.meta, ll);
+    near(a, x.left + c, 0.01, `${ll} の x`); near(b, x.top + d, 0.01, `${ll} の y`);
+  }
+  // 1枚だけでも使える(小図)
+  const small = read('../maps/small.json'), ms = L.mosaic([small]);
+  near(ms.width, small.width, 0.01, '小図の幅'); near(ms.tiles[0].left, 0, 1e-9, '小図の左');
+});
+
 test('名産・エピソードの下書き(batch01)をカードにする', () => {
   const read = p => JSON.parse(readFileSync(new URL(p, import.meta.url), 'utf8'));
   const batch = read('../../data/chapter1/stories/batch01.json'), cands = read('../../data/chapter1/candidates.json');

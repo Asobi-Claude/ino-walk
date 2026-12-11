@@ -68,5 +68,17 @@ await cmd('Page.reload');
 await sleep(3000);
 await js(`document.querySelector('.map-panel').scrollIntoView()`);
 await shot('09-map-ezo.png', false);
+// 大図の境目(large-014 と 015、北緯41.88度。道では約907km)の少し手前にして、隣の大図と道がつながるか
+await js(`(async () => {
+  const store = await import('./store.js'), L = await import('./lib.js');
+  const s = await store.load(), d0 = s.settings.startDate;
+  s.days[d0].steps = 0;
+  s.days[d0].steps = Math.round((905 - L.kmThrough(s, L.dayKey())) / (s.settings.strideCm / 100000));
+  await store.save(s);
+})()`);
+await cmd('Page.reload');
+await sleep(3000);
+await js(`document.querySelector('.map-panel').scrollIntoView(); const b = document.getElementById('map'); b.scrollTop -= b.clientHeight * 0.3`);
+await shot('10-map-border.png', false);
 console.log('エラー表示:', await js(`document.getElementById('syncMsg').textContent`));
 ws.close();

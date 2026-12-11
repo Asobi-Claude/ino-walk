@@ -124,6 +124,25 @@ export function mapIn(metas, level, [lon, lat]) {
   return list.find(m => inBounds(m, [lon, lat])) || [...list].sort((a, b) => d(a) - d(b))[0];
 }
 
+// 同じ段の図(同じ縮尺)を、緯度経度どおりに並べて1枚の地図にする。返す width/height/bounds は toPx にそのまま使える。
+// tiles は各図の置き場所(この1枚の地図の px)。図の無い所は空いたまま(和紙の地)
+const mercY = lat => Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360));
+export function mosaic(frames) {
+  const f = frames[0].bounds, kx = frames[0].width / (f.east - f.west), ky = frames[0].height / (mercY(f.north) - mercY(f.south));
+  const bounds = {
+    west: Math.min(...frames.map(m => m.bounds.west)), east: Math.max(...frames.map(m => m.bounds.east)),
+    south: Math.min(...frames.map(m => m.bounds.south)), north: Math.max(...frames.map(m => m.bounds.north)),
+  };
+  return {
+    bounds, width: (bounds.east - bounds.west) * kx, height: (mercY(bounds.north) - mercY(bounds.south)) * ky,
+    tiles: frames.map(meta => ({
+      meta,
+      left: (meta.bounds.west - bounds.west) * kx, top: (mercY(bounds.north) - mercY(meta.bounds.north)) * ky,
+      width: (meta.bounds.east - meta.bounds.west) * kx, height: (mercY(meta.bounds.north) - mercY(meta.bounds.south)) * ky,
+    })),
+  };
+}
+
 // ---- 倍速 ----
 // speedLog: [{from: "YYYY-MM-DD", mult}] の古い順。その日の倍率は from <= 日 の最後の記録
 export function multFor(date, speedLog = []) {

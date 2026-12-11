@@ -147,18 +147,19 @@ async function renderMap(w) {
   document.querySelectorAll('.tabs .chip').forEach(x => x.setAttribute('aria-pressed', x.dataset.map === mapName));
   const name = mapName;
   const box = $('map'), inner = $('mapInner');
-  inner.style.width = `${ZOOM[name] * 100}%`;
+  const frame = m; // 今いる所の図(大きさの基準と、外にいるときの真ん中)
+  m = L.mosaic(metas[name]); // 同じ段の絵のある図を全部並べた1枚。道・札・人形はこの上に描く
+  const frameW = box.clientWidth * ZOOM[name], frameH = frameW * frame.height / frame.width; // 図1枚の画面での大きさ
+  inner.style.width = `${frameW * m.width / frame.width}px`;
   inner.style.aspectRatio = `${m.width} / ${m.height}`; // 絵が読みこまれる前から高さを決め、真ん中に動かせるようにする
-  box.style.height = `${Math.min(box.clientWidth * ZOOM[name] * m.height / m.width, box.clientWidth * 0.95)}px`;
-  const base = m.src.replace(/[^/]*$/, '');
-  $('mapImg').src = base + m.image;
-  $('mapImg').alt = `${m.title}の絵地図`;
+  box.style.height = `${Math.min(frameH, box.clientWidth * 0.95)}px`;
+  if (inner.dataset.level !== name) placeTiles(m, name, frameW, frameH);
   const svg = $('mapSvg');
   svg.setAttribute('viewBox', `0 0 ${m.width} ${m.height}`);
   const u = m.width / (inner.clientWidth || 400); // 画面の 1px にあたる絵の px
   const pts = line => line.map(c => toPx(m, c).map(v => v.toFixed(1)).join(',')).join(' ');
   // 札は出発・終点・宿泊地(泊数の多い順)。画面で重なる札は出さない(拡大した図でだけ出る)
-  const [fx, fy] = toPx(m, here), inside = L.inBounds(m, here);
+  const [fx, fy] = toPx(m, here), inside = metas[name].some(f => L.inBounds(f, here));
   // 人形と「いまここ」の所はいちばん先に場所を取り、札がかぶらないようにする
   const tagged = L.pickLabels([{ here: true, sx: fx / u, sy: fy / u + 4, h: 70, prio: Infinity }, ...route.places
     .filter(p => p.kind !== '通過点')
@@ -187,7 +188,12 @@ async function renderMap(w) {
   const placeName = w.last ? w.last.name : route.places[0].name;
   $('mapNote').hidden = inside;
   $('mapNoteText').textContent = `今いる所(${placeName}あたり)は、この図の外です`;
-  if (!inside) return;
+  if (!inside) { // 近い図を真ん中に
+    const b = frame.bounds, [cx, cy] = toPx(m, [(b.west + b.east) / 2, (b.south + b.north) / 2]);
+    box.scrollLeft = cx / u - box.clientWidth / 2;
+    box.scrollTop = cy / u - box.clientHeight / 2;
+    return;
+  }
   const el = document.createElement('div');
   el.className = 'here';
   el.textContent = `いまここ ${placeName}`;
@@ -197,6 +203,30 @@ async function renderMap(w) {
   // 今いる所を真ん中に
   box.scrollLeft = fx / u - box.clientWidth / 2;
   box.scrollTop = fy / u - box.clientHeight / 2;
+}
+
+// 図の絵を並べる。絵は、見えている所とそのまわり(図1枚ぶん)に来たときに読みこむ
+let tileWatch;
+function placeTiles(mo, level, frameW, frameH) {
+  const inner = $('mapInner');
+  inner.dataset.level = level;
+  inner.querySelectorAll('.tile').forEach(e => e.remove());
+  tileWatch?.disconnect();
+  tileWatch = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.src = e.target.dataset.src;
+    tileWatch.unobserve(e.target);
+  }), { root: $('map'), rootMargin: `${Math.round(frameH)}px ${Math.round(frameW)}px` });
+  for (const t of mo.tiles) {
+    const img = document.createElement('img');
+    img.className = 'tile';
+    img.alt = `${t.meta.title}の絵地図`;
+    img.dataset.src = t.meta.src.replace(/[^/]*$/, '') + t.meta.image;
+    Object.assign(img.style, { left: `${t.left / mo.width * 100}%`, top: `${t.top / mo.height * 100}%`,
+      width: `${t.width / mo.width * 100}%`, height: `${t.height / mo.height * 100}%` });
+    inner.prepend(img);
+    tileWatch.observe(img);
+  }
 }
 
 // 赤札を押したとき: その土地の「忠敬の時代」と「現在」の2面、名産・エピソード

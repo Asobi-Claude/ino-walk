@@ -97,6 +97,7 @@ python -m http.server 8000
 - 蝦夷地の大図・中図は `maps/chapter1/{large,mid}/<id>_painted.png`(塗った絵)があるものだけを使う。塗った絵が増えたら `python -X utf8 app/make_maps.py` を実行して commit する。長い辺 1600px の WebP(1枚 130〜310KB)と座標の JSON を `app/maps/` に作り、一覧 `app/maps/index.json`(`{"small": [...], "mid": [...], "large": [...]}`)を書き直す。
 - 小図はまだ試作の `proto/painted/small`(`maps/small.jpg`)。試作の道南の中図・大図は、新しい mid-004・large-014 に置きかえた。
 - 図の JSON は `proto/basemaps/*.json` と同じ形(`width`, `height`, `bounds`、Web メルカトル)に `image`(同じフォルダの絵)を足したもの。
+- 同じ段の絵のある図は、緯度経度どおりに並べて1枚の地図にして出す(`lib.js` の `mosaic`)。指でずらすと隣の図に続き、道も境目でつながる。絵は、見えている所とそのまわり(図1枚ぶん)に来たときに読みこむ。絵の無い枠は和紙の地のまま。
 - 今いる所の図は、絵のある図のうち今いる所が入るいちばん細かいもの(大図 → 中図 → 小図)。図の段を自分で選んだときは、その段で今いる所が入る図、無ければ中心がいちばん近い図を出す(枠の外ならそう知らせる)。
 
 ## 歩数が Google Health アプリと数%ずれる件
