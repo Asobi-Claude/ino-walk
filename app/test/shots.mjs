@@ -3,6 +3,7 @@
 //           chrome --headless=new --remote-debugging-port=9333 --user-data-dir=<空のフォルダ>
 // 使い方: node app/test/shots.mjs
 import { writeFileSync } from 'node:fs';
+import assert from 'node:assert/strict';
 
 const BASE = process.env.BASE || 'http://localhost:8123/app/?dev=1'; // 公開版を見るなら BASE=https://asobi-claude.github.io/ino-walk/app/?dev=1
 const OUT = process.env.OUT ? new URL(`file:///${process.env.OUT}/`) : new URL('../../docs/screens/', import.meta.url); // OUT は C:/… の形
@@ -45,6 +46,14 @@ await js(`window.scrollTo(0, 0)`);
 await shot('02-home-top.png', false);
 await js(`document.querySelector('.map-panel').scrollIntoView()`);
 await shot('03-map-here.png', false);
+// ページ選択中に再描画しても、地図に選択色を残さない。
+assert.equal(await js(`(() => {
+  document.execCommand('selectAll');
+  window.dispatchEvent(new Event('resize'));
+  const text = getSelection().toString();
+  getSelection().removeAllRanges();
+  return text.length > 0 && !text.includes('いまここ') && getComputedStyle(document.querySelector('#map .tile')).userSelect === 'none';
+})()`), true);
 await js(`document.querySelector('[data-map=large]').click()`);
 await shot('04-map-outside.png', false);
 await js(`document.getElementById('mapHereBtn').click()`);

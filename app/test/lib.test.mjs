@@ -187,6 +187,11 @@ test('今いる所の図: 入っている図のうちいちばん細かい図、
   assert.equal(best(senju), senjuMid ? `mid:${senjuMid.name}` : 'small:small', '千住: 塗った本州の中図、無ければ小図');
   assert.equal(best([140.43, 41.68]), 'large:large-014', '木古内');
   assert.equal(best([140.60, 42.20]), 'large:large-015', '別の大図(森のあたり)');
+  for (const lon of [137, 139.64, 141.5, 142.63, 142.65]) {
+    for (const lat of [43.2, 43.45, 43.684]) {
+      assert.ok(metas.mid.some(m => L.inBounds(m, [lon, lat])), `北海道北側の中図の隙間 ${lon}, ${lat}`);
+    }
+  }
   // 大図は塗れるたびに増えるので、期待値はデータから決める
   const far = [145.5, 43.3]; // 根室のあたり
   const farLarge = metas.large.find(m => L.inBounds(m, far));

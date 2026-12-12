@@ -225,11 +225,15 @@ async function renderMap(w) {
 
 // 図の四辺のなじませ(rects は上に重なる順。0 番がいちばん上)。下の図に覆われている辺は、重なりの幅ぶん下の図に溶かす。
 // どの図も無い辺は、下に敷いた絵へ openPx だけ溶かす。ぴったり接する辺は触らない(make_maps.py が境目の色をそろえてある)
-function featherMask(rects, i, openPx) {
+function featherMask(rects, i, openPx, mo) {
   const r = rects[i], e = 2, R = r.left + r.width, B = r.top + r.height;
   const hit = (x, y) => rects.some((o, j) => j !== i && x >= o.left && x < o.left + o.width && y >= o.top && y < o.top + o.height);
   const lower = rects.filter((o, j) => j > i && o.left < R && o.left + o.width > r.left && o.top < B && o.top + o.height > r.top);
-  const open = pt => [1, 2, 3, 4, 5].filter(k => hit(...pt(k / 6))).length < 3; // 半分以上が隣の図に接していなければ「隣が無い辺」
+  const open = pt => {
+    const [x, y] = pt(0.5);
+    if (x < 0 || y < 0 || x > mo.width || y > mo.height) return false; // 表示範囲の外周に下地を透かさない
+    return [1, 2, 3, 4, 5].filter(k => hit(...pt(k / 6))).length < 3;
+  };
   // 辺のほぼ全体を覆う下の図だけを数える(角でかすかに重なるだけの図は、辺を溶かさない)
   const wide = (o, h) => (h ? Math.min(o.top + o.height, B) - Math.max(o.top, r.top) >= r.height / 2 : Math.min(o.left + o.width, R) - Math.max(o.left, r.left) >= r.width / 2);
   const depth = (cond, d, h) => Math.max(0, ...lower.filter(o => cond(o) && wide(o, h)).map(d));
@@ -266,14 +270,14 @@ function placeTiles(mo, level, frameW, frameH) {
     tileWatch.observe(img);
   };
   const dir = meta => meta.src.replace(/[^/]*$/, '');
-  mo.tiles.forEach((t, i) => add(t, dir(t.meta) + t.meta.image, 'tile', `${t.meta.title}の絵地図`, featherMask(mo.tiles, i, UNDER[level].length ? 56 : 0)));
+  mo.tiles.forEach((t, i) => add(t, dir(t.meta) + t.meta.image, 'tile', `${t.meta.title}の絵地図`, featherMask(mo.tiles, i, UNDER[level].length ? 56 : 0, mo)));
   // 上の段に絵の無い所(道が通らない所・枠の間)が白地にならないよう、下の段の絵を敷く(中図 → 小図の順に下へ)。色は make_maps.py で段をまたいでそろえてある
   const b = mo.bounds, kx = mo.width / (b.east - b.west), ky = mo.height / (merc(b.north) - merc(b.south));
   for (const lv of UNDER[level]) {
     const under = (metas[lv] || []).filter(m => m.bounds.east > b.west && m.bounds.west < b.east && m.bounds.north > b.south && m.bounds.south < b.north)
       .map(meta => ({ meta, left: (meta.bounds.west - b.west) * kx, top: (merc(b.north) - merc(meta.bounds.north)) * ky,
         width: (meta.bounds.east - meta.bounds.west) * kx, height: (merc(meta.bounds.north) - merc(meta.bounds.south)) * ky }));
-    under.forEach((r, i) => add(r, dir(r.meta) + (r.meta.soft || r.meta.image), 'tile under', '', lv === 'mid' ? featherMask(under, i, 90) : {}));
+    under.forEach((r, i) => add(r, dir(r.meta) + (r.meta.soft || r.meta.image), 'tile under', '', lv === 'mid' ? featherMask(under, i, 90, mo) : {}));
   }
 }
 const UNDER = { large: ['mid', 'small'], mid: ['small'], small: [] };

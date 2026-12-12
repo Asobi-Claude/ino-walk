@@ -36,8 +36,8 @@ button, select, input { font: inherit; color: inherit; }
 .chip[aria-pressed="true"], .seg button[aria-pressed="true"] { background: var(--shu); border-color: var(--shu); color: #fff8ea; }
 .map-wrap { position: relative; }
 .map { overflow: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
-.map .inner { position: relative; }
-.map .tile { position: absolute; display: block; }
+.map .inner { position: relative; -webkit-user-select: none; user-select: none; }
+.map .tile { position: absolute; display: block; -webkit-user-drag: none; }
 .map svg { z-index: 1; }
 .map svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 /* 船の区間(歩数を使わず渡る)の札 */

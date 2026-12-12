@@ -1,0 +1,15 @@
+{
+ "name": "mid-013",
+ "title": "中図 mid-013(蝦夷地編)",
+ "width": 2048,
+ "height": 586,
+ "bounds": {
+  "west": 139.639453,
+  "east": 142.639453,
+  "south": 43.06,
+  "north": 43.684001
+ },
+ "meters_per_pixel_at_center": 118.5,
+ "image": "mid-013.webp",
+ "soft": "mid-013.soft.webp"
+}

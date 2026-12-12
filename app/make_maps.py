@@ -46,7 +46,10 @@ def stats(rgb, land):
     # 陸・海それぞれの色の平均と標準偏差。その分類の画素が少なすぎる(1%未満)ときは None
     out = {}
     for cls, sel in (('land', land > 0.9), ('water', land < 0.1)):
-        out[cls] = (rgb[sel].mean(0), rgb[sel].std(0) + 1e-3) if sel.mean() > 0.01 else None
+        # 数百万画素を float32 で足すと、単色に近い海ほど平均が数階調ずれる。
+        pixels = rgb[sel]
+        out[cls] = (pixels.mean(0, dtype=np.float64).astype(np.float32),
+                    pixels.std(0, dtype=np.float64).astype(np.float32) + 1e-3) if sel.mean() > 0.01 else None
     return out
 
 
