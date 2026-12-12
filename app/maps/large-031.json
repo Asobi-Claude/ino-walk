@@ -1,0 +1,14 @@
+{
+ "name": "large-031",
+ "title": "大図 large-031(第2次測量編)",
+ "width": 2048,
+ "height": 1674,
+ "bounds": {
+  "west": 139.95,
+  "east": 140.85,
+  "south": 35.575164,
+  "north": 36.171192
+ },
+ "meters_per_pixel_at_center": 39.6,
+ "image": "large-031.webp"
+}

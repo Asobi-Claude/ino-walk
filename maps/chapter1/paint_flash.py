@@ -119,7 +119,7 @@ def judge(res):
     return e, m, (res["warning"] is None and e <= pass_edge and m <= PASS_MISMATCH)
 
 
-def paint(fid, style, force, prep_only):
+def paint(fid, style, force, prep_only, resea_ref=None):
     from check_offset import check
     d = frame_dir(fid); meta_path = d / f"{fid}.json"; final = d / f"{fid}_painted.png"
     if final.exists() and not force and not prep_only:
@@ -152,6 +152,7 @@ def paint(fid, style, force, prep_only):
         except Exception as e:  # キーなどの秘密は出さない
             run["attempts"].append({"n": n, "error": type(e).__name__}); LOG.write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8"); print(f"{n}回目: API エラー {type(e).__name__}"); continue
         cand = work / f"{fid}_try{n}.png"; crop(Image.open(raw), m).save(cand)
+        if resea_ref: resea(fid, resea_ref, str(cand)).save(cand)  # ほぼ海の枠: 沖は参考の枠の海で塗り直す(AI が海に陸の模様を出すため)
         res = check(str(meta_path), str(cand), str(work / f"{fid}_try{n}_check.png"))
         if True:
             res["water_mismatch_percent"] = water_mismatch(np.asarray(Image.open(d / f"{fid}_landmask.png")) > 127, Image.open(cand))
@@ -191,6 +192,6 @@ def selftest():
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("id", nargs="?"); ap.add_argument("--style"); ap.add_argument("--force", action="store_true")
-    ap.add_argument("--prep-only", action="store_true", help="API を呼ばず、国の色つきの下絵だけ作る"); ap.add_argument("--selftest", action="store_true")
+    ap.add_argument("--prep-only", action="store_true", help="API を呼ばず、国の色つきの下絵だけ作る"); ap.add_argument("--selftest", action="store_true"); ap.add_argument("--resea", help="参考の塗り済みの枠id(例 large-027)。沖の海を合成する")
     a = ap.parse_args()
-    selftest() if a.selftest else paint(a.id, a.style, a.force, a.prep_only) if a.id else ap.print_help()
+    selftest() if a.selftest else paint(a.id, a.style, a.force, a.prep_only, a.resea) if a.id else ap.print_help()

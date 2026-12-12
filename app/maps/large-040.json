@@ -1,0 +1,14 @@
+{
+ "name": "large-040",
+ "title": "大図 large-040(第2次測量編)",
+ "width": 2048,
+ "height": 1674,
+ "bounds": {
+  "west": 140.85,
+  "east": 141.75,
+  "south": 41.33,
+  "north": 41.88
+ },
+ "meters_per_pixel_at_center": 36.6,
+ "image": "large-040.webp"
+}

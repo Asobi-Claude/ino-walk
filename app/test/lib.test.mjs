@@ -202,7 +202,7 @@ test('今いる所の図: 入っている図のうちいちばん細かい図、
   assert.equal(L.mapIn(metas, 'large', pt).name, nearest.name, 'いちばん近い大図');
   assert.equal(L.mapIn(metas, 'large', [140.43, 41.68]).name, 'large-014');
   // 一覧の図は、塗った絵があるものだけ
-  for (const f of [...index.mid, ...index.large]) assert.ok(existsSync(new URL(`../../maps/chapter1/${f.split('-')[0]}/${f.replace('.json', '_painted.png')}`, import.meta.url)), f);
+  for (const f of [...index.mid, ...index.large]) assert.ok(['chapter1', 'chapter2'].some(ch => existsSync(new URL(`../../maps/${ch}/${f.split('-')[0]}/${f.replace('.json', '_painted.png')}`, import.meta.url))), f);
 });
 
 test('大図を並べて1枚にする: 隣の図と境目がぴったり合う', () => {
