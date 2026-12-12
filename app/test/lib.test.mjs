@@ -347,3 +347,20 @@ test('船の区間: 本番の蝦夷地編(data/chapter1)は船2区間・chapters
   assert.ok(L.whereAmI(r, r.walkTotal).done);
   assert.ok(!L.whereAmI(r, r.walkTotal - 1).done);
 });
+
+test('船の区間: 出口に着いたら、入口のカードも残す(入口で止まらず渡るため)', () => {
+  const cands = [10, 20, 30, 40].map(km => ({ name: `p${km}`, km }));   // 20 が船の入口、30 が出口
+  const names = pos => L.cardPlaces(br, cands, pos).map(c => c.name);
+  assert.deepEqual(names(5), [], '最初の町の前');
+  assert.deepEqual(names(15), ['p10']);
+  assert.deepEqual(names(L.whereAmI(br, 20).pos), ['p20', 'p30'], '船の出口(位置 30): 入口と出口');
+  assert.deepEqual(names(35), ['p20', 'p30'], '次の候補地に着くまでは両方');
+  assert.deepEqual(names(40), ['p40'], '次に着いたら入口のカードは消える');
+  assert.deepEqual(L.cardPlaces(L.buildRoute(geo), [{ name: 'a', km: 1 }], 5).map(c => c.name), ['a'], '船の無い道');
+  // 本番: 三厩に着いたら、三厩と吉岡のカード
+  const g = JSON.parse(readFileSync(new URL('../../data/chapter1/route.geojson', import.meta.url), 'utf8'));
+  const r = L.buildRoute(g, 3225);
+  const cs = JSON.parse(readFileSync(new URL('../../data/chapter1/candidates.json', import.meta.url), 'utf8')).map(c => ({ ...c, km: c.km * r.scale })).sort((a, b) => a.km - b.km);
+  const w = L.whereAmI(r, L.walkBetween(r, 0, r.places.find(p => p.name === '三厩').at));
+  assert.deepEqual(L.cardPlaces(r, cs, w.pos).map(c => `${c.name}${c.visit}`), ['三厩1', '吉岡1']);
+});

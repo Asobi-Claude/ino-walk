@@ -246,6 +246,17 @@ export function periodSummary(state, route, from, to, offset = 0) {
   };
 }
 
+// カードを出す候補地: いちばん最近通った所。それが船の出口なら、入口の候補地も一緒に(歩数を使わず渡るので、入口に着いた瞬間に出口まで進み、入口のカードが見えなくなるため)。
+// candidates は km(縮めたあと)の順。返すのは古い順の配列(0〜2か所)
+export function cardPlaces(route, candidates, pos) {
+  const last = candidates.filter(c => c.km <= pos + 1e-9).at(-1);
+  if (!last) return [];
+  const tol = 0.5 * route.scale; // candidates.json の km は小数1桁なので、船の区間の端とは少しずれる
+  const ferry = (route.boats || []).find(b => Math.abs(b.toAt - last.km) < tol);
+  const entry = ferry && candidates.filter(c => c.km <= ferry.fromAt + tol && c !== last).at(-1);
+  return entry && Math.abs(entry.km - ferry.fromAt) < tol ? [entry, last] : [last];
+}
+
 // 今いる所: 最後に通った地点と、次の宿泊地(宿泊地・終点)。walked はこの章で歩いた距離(船の区間は数えない)。
 // pos は道の上の位置、toNext は次の宿場までの歩く距離、remaining は章の残り(歩く距離)、ferry は着いた所が船の出口のとき、その区間
 export function whereAmI(route, walked) {

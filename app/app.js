@@ -111,13 +111,15 @@ function render() {
 
 // いちばん最近通った候補地(candidates.json)のカード。名産・話がまだ無い所は地名だけ
 function renderStories(w) {
-  const place = candidates.filter(c => c.km <= w.pos).at(-1);
-  if (!place) { $('stories').innerHTML = '<div class="story empty">最初の町に着くと、ここにカードが出ます</div>'; return; }
-  const list = stories.filter(x => x.place === place.name && (x.visit == null || x.visit === place.visit) && (x.kind === '名産' || x.kind === 'エピソード'));
-  $('stories').innerHTML = list.length
-    ? list.map(x => `<button type="button" class="story" data-i="${stories.indexOf(x)}">
+  const places = L.cardPlaces(route, candidates, w.pos); // 船の出口に着いたら、入口のカードも残す
+  if (!places.length) { $('stories').innerHTML = '<div class="story empty">最初の町に着くと、ここにカードが出ます</div>'; return; }
+  $('stories').innerHTML = places.map(place => {
+    const list = stories.filter(x => x.place === place.name && (x.visit == null || x.visit === place.visit) && (x.kind === '名産' || x.kind === 'エピソード'));
+    return list.length
+      ? list.map(x => `<button type="button" class="story" data-i="${stories.indexOf(x)}">
         <span class="k">${esc(place.name)}の${esc(x.kind)}</span><h3>${esc(x.title)}</h3><p>${esc(x.sub || '')}</p></button>`).join('')
-    : `<div class="story"><span class="k">${place.visit > 1 ? 'ふたたび' : ''}着いた所</span><h3>${esc(place.name)}</h3><p>名産とエピソードは準備中です</p></div>`;
+      : `<div class="story"><span class="k">${place.visit > 1 ? 'ふたたび' : ''}着いた所</span><h3>${esc(place.name)}</h3><p>名産とエピソードは準備中です</p></div>`;
+  }).join('');
 }
 
 function renderPeriod() {
