@@ -1,1 +1,89 @@
-{}
+{
+ "mid-003": {
+  "calls": 3,
+  "usd_est": 0.21,
+  "runs": [
+   {
+    "date": "2026-12-12",
+    "model": "gemini-3.1-flash-image",
+    "style": "mid-004_painted.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.18,
+      "mismatch_percent": 3.2,
+      "passed": false
+     },
+     {
+      "n": 2,
+      "edge_p90_km": 0.18,
+      "mismatch_percent": 3.38,
+      "passed": false
+     },
+     {
+      "n": 3,
+      "edge_p90_km": 0.18,
+      "mismatch_percent": 1.84,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "kept": "mid-003_try3.png"
+   }
+  ]
+ },
+ "mid-002": {
+  "calls": 1,
+  "usd_est": 0.07,
+  "runs": [
+   {
+    "date": "2026-12-12",
+    "model": "gemini-3.1-flash-image",
+    "style": "mid-003_painted.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.18,
+      "mismatch_percent": 0.73,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "kept": "mid-002_try1.png"
+   }
+  ]
+ },
+ "mid-001": {
+  "calls": 3,
+  "usd_est": 0.21,
+  "runs": [
+   {
+    "date": "2026-12-12",
+    "model": "gemini-3.1-flash-image",
+    "style": "mid-002_painted.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.19,
+      "mismatch_percent": 3.45,
+      "passed": false
+     },
+     {
+      "n": 2,
+      "edge_p90_km": 0.19,
+      "mismatch_percent": 11.99,
+      "passed": false
+     },
+     {
+      "n": 3,
+      "edge_p90_km": 0.19,
+      "mismatch_percent": 2.44,
+      "passed": false
+     }
+    ],
+    "passed": false,
+    "kept": "mid-001_try3.png"
+   }
+  ]
+ }
+}

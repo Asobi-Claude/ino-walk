@@ -73,7 +73,8 @@ def call_api(sq_path, style_path, prompt):
     from google.genai import types
     part = lambda p: types.Part.from_bytes(data=pathlib.Path(p).read_bytes(), mime_type=mimetypes.guess_type(str(p))[0] or "image/png")
     cfg = types.GenerateContentConfig(response_modalities=["IMAGE"], image_config=types.ImageConfig(aspect_ratio="1:1", image_size="2K"))
-    resp = genai.Client().models.generate_content(model=MODEL, contents=[part(sq_path), part(style_path), prompt], config=cfg)
+    client = genai.Client()  # 変数に持たないと、送る前に client が閉じられる
+    resp = client.models.generate_content(model=MODEL, contents=[part(sq_path), part(style_path), prompt], config=cfg)
     for c in resp.candidates or []:
         for p in (c.content.parts if c.content else []) or []:
             if p.inline_data and p.inline_data.data:

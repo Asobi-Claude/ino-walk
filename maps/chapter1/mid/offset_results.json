@@ -86,5 +86,125 @@
       2048,
       1843
     ]
+  },
+  "mid-001": {
+    "map": "mid-001",
+    "painted": "mid-001_try3.png",
+    "meters_per_pixel": 131.3,
+    "warning": null,
+    "color": {
+      "coast_to_painted_border": {
+        "median": {
+          "px": 22.0,
+          "km": 2.89
+        },
+        "p90": {
+          "px": 83.1,
+          "km": 10.91
+        },
+        "max": {
+          "px": 414.0,
+          "km": 54.35
+        }
+      },
+      "mismatch_percent": 2.44
+    },
+    "edge": {
+      "coast_to_nearest_edge": {
+        "median": {
+          "px": 1.0,
+          "km": 0.13
+        },
+        "p90": {
+          "px": 1.4,
+          "km": 0.19
+        },
+        "max": {
+          "px": 2.0,
+          "km": 0.26
+        }
+      }
+    },
+    "overlay": "C:\\Users\\Hiraku\\projects\\tools\\ino-walk\\proto\\out\\paint\\mid-001_try3_check.png"
+  },
+  "mid-002": {
+    "map": "mid-002",
+    "painted": "mid-002_try1.png",
+    "meters_per_pixel": 127.8,
+    "warning": null,
+    "color": {
+      "coast_to_painted_border": {
+        "median": {
+          "px": 2.2,
+          "km": 0.29
+        },
+        "p90": {
+          "px": 112.5,
+          "km": 14.38
+        },
+        "max": {
+          "px": 330.0,
+          "km": 42.17
+        }
+      },
+      "mismatch_percent": 0.73
+    },
+    "edge": {
+      "coast_to_nearest_edge": {
+        "median": {
+          "px": 1.0,
+          "km": 0.13
+        },
+        "p90": {
+          "px": 1.4,
+          "km": 0.18
+        },
+        "max": {
+          "px": 9.2,
+          "km": 1.18
+        }
+      }
+    },
+    "overlay": "C:\\Users\\Hiraku\\projects\\tools\\ino-walk\\proto\\out\\paint\\mid-002_try1_check.png"
+  },
+  "mid-003": {
+    "map": "mid-003",
+    "painted": "mid-003_try3.png",
+    "meters_per_pixel": 124.3,
+    "warning": null,
+    "color": {
+      "coast_to_painted_border": {
+        "median": {
+          "px": 7.1,
+          "km": 0.88
+        },
+        "p90": {
+          "px": 41.9,
+          "km": 5.21
+        },
+        "max": {
+          "px": 289.0,
+          "km": 35.92
+        }
+      },
+      "mismatch_percent": 1.84
+    },
+    "edge": {
+      "coast_to_nearest_edge": {
+        "median": {
+          "px": 1.0,
+          "km": 0.12
+        },
+        "p90": {
+          "px": 1.4,
+          "km": 0.18
+        },
+        "max": {
+          "px": 2.2,
+          "km": 0.28
+        }
+      }
+    },
+    "overlay": "C:\\Users\\Hiraku\\projects\\tools\\ino-walk\\proto\\out\\paint\\mid-003_try3_check.png"
   }
 }
