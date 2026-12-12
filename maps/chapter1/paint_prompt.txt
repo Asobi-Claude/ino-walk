@@ -4,4 +4,4 @@ The land of the FIRST image already carries faint pale tints that mark the provi
 Paint it as a hand-painted Japanese pictorial map in the style of late-Edo color-printed province maps: washi paper land; soft greenish mountain-range shading where contour lines are dense; sea as a blue gradient, a little darker along the coast and still clearly blue far offshore; lakes painted as water; rivers and coastlines as thin sumi ink lines.
 Everything light-blue in the FIRST image is sea or lake and must stay water: never turn water into land, never add islands, peninsulas or sandbars, even if the sample shows land. Where the FIRST image is mostly sea, paint mostly sea.
 Draw NO text, NO place names, NO roads, NO figures, NO frame, NO border lines between regions, NO legend.
-Match the painting style and color tone of the SECOND image (a finished sample of the same map series).
+Match the painting style and color tone of the SECOND image (a finished sample of the same map series). The SECOND image is a style reference ONLY: never copy its land, coastlines or geography; every land shape in your output must come from the FIRST image alone.

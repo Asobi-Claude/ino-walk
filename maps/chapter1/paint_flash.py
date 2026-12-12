@@ -25,7 +25,9 @@ LOG = HERE / "paint_log.json"
 
 
 def frame_dir(fid):
-    return HERE / ("small" if fid == "small" else "mid" if fid.startswith("mid-") else "large")
+    sub = "small" if fid == "small" else "mid" if fid.startswith("mid-") else "large"
+    c2 = HERE.parent / "chapter2" / sub  # 第2章の枠(id は章をまたいで重ならない)
+    return c2 if (c2 / f"{fid}.json").exists() else HERE / sub
 
 
 def merc(lat):
