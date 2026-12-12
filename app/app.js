@@ -223,6 +223,26 @@ async function renderMap(w) {
   box.scrollTop = fy / u - box.clientHeight / 2;
 }
 
+// 図の四辺のなじませ(rects は上に重なる順。0 番がいちばん上)。下の図に覆われている辺は、重なりの幅ぶん下の図に溶かす。
+// どの図も無い辺は、下に敷いた絵へ openPx だけ溶かす。ぴったり接する辺は触らない(make_maps.py が境目の色をそろえてある)
+function featherMask(rects, i, openPx) {
+  const r = rects[i], e = 2, R = r.left + r.width, B = r.top + r.height;
+  const hit = (x, y) => rects.some((o, j) => j !== i && x >= o.left && x < o.left + o.width && y >= o.top && y < o.top + o.height);
+  const lower = rects.filter((o, j) => j > i && o.left < R && o.left + o.width > r.left && o.top < B && o.top + o.height > r.top);
+  const open = pt => [1, 2, 3, 4, 5].filter(k => hit(...pt(k / 6))).length < 3; // 半分以上が隣の図に接していなければ「隣が無い辺」
+  // 辺のほぼ全体を覆う下の図だけを数える(角でかすかに重なるだけの図は、辺を溶かさない)
+  const wide = (o, h) => (h ? Math.min(o.top + o.height, B) - Math.max(o.top, r.top) >= r.height / 2 : Math.min(o.left + o.width, R) - Math.max(o.left, r.left) >= r.width / 2);
+  const depth = (cond, d, h) => Math.max(0, ...lower.filter(o => cond(o) && wide(o, h)).map(d));
+  const g = [
+    ['to right', r.width, depth(o => o.left < r.left - e, o => Math.min(o.left + o.width, R) - r.left, true), open(f => [r.left - e, r.top + r.height * f])],
+    ['to left', r.width, depth(o => o.left + o.width > R + e, o => R - Math.max(o.left, r.left), true), open(f => [R + e, r.top + r.height * f])],
+    ['to bottom', r.height, depth(o => o.top < r.top - e, o => Math.min(o.top + o.height, B) - r.top, false), open(f => [r.left + r.width * f, r.top - e])],
+    ['to top', r.height, depth(o => o.top + o.height > B + e, o => B - Math.max(o.top, r.top), false), open(f => [r.left + r.width * f, B + e])],
+  ].map(([dir, len, d, isOpen]) => d > e ? `linear-gradient(${dir}, transparent, #000 ${Math.min(50, d / len * 100)}%)`
+    : isOpen && openPx ? `linear-gradient(${dir}, transparent, #000 ${openPx}px)` : null).filter(Boolean).join(',');
+  return g ? { maskImage: g, webkitMaskImage: g, maskComposite: 'intersect', webkitMaskComposite: 'source-in' } : {};
+}
+
 // 図の絵を並べる。絵は、見えている所とそのまわり(図1枚ぶん)に来たときに読みこむ
 let tileWatch;
 function placeTiles(mo, level, frameW, frameH) {
@@ -235,41 +255,25 @@ function placeTiles(mo, level, frameW, frameH) {
     e.target.src = e.target.dataset.src;
     tileWatch.unobserve(e.target);
   }), { root: $('map'), rootMargin: `${Math.round(frameH)}px ${Math.round(frameW)}px` });
-  for (const t of mo.tiles) {
+  const add = (r, src, cls, alt, style) => {
     const img = document.createElement('img');
-    img.className = 'tile';
-    img.alt = `${t.meta.title}の絵地図`;
-    img.dataset.src = t.meta.src.replace(/[^/]*$/, '') + t.meta.image;
-    Object.assign(img.style, { left: `${t.left / mo.width * 100}%`, top: `${t.top / mo.height * 100}%`,
-      width: `${t.width / mo.width * 100}%`, height: `${t.height / mo.height * 100}%` });
-    // 隣の図が無い辺は、下に敷いた絵になだらかに溶かす(絵の端で色がすっぱり変わらないように)
-    const hit = (x, y) => mo.tiles.some(o => o !== t && x >= o.left && x < o.left + o.width && y >= o.top && y < o.top + o.height);
-    const open = pt => [1, 2, 3, 4, 5].every(i => !hit(...pt(i / 6)));
-    const sides = [
-      ['to right', open(f => [t.left - 2, t.top + t.height * f])], ['to left', open(f => [t.left + t.width + 2, t.top + t.height * f])],
-      ['to bottom', open(f => [t.left + t.width * f, t.top - 2])], ['to top', open(f => [t.left + t.width * f, t.top + t.height + 2])],
-    ].filter(s => s[1] && UNDER[level].length).map(s => `linear-gradient(${s[0]}, transparent, #000 56px)`);
-    if (sides.length) Object.assign(img.style, { maskImage: sides.join(','), webkitMaskImage: sides.join(','), maskComposite: 'intersect', webkitMaskComposite: 'source-in' });
-    inner.prepend(img);
+    img.className = cls;
+    img.alt = alt;
+    img.dataset.src = src;
+    Object.assign(img.style, { left: `${r.left / mo.width * 100}%`, top: `${r.top / mo.height * 100}%`,
+      width: `${r.width / mo.width * 100}%`, height: `${r.height / mo.height * 100}%` }, style);
+    inner.prepend(img); // あとに足した絵ほど下になる
     tileWatch.observe(img);
-  }
+  };
+  const dir = meta => meta.src.replace(/[^/]*$/, '');
+  mo.tiles.forEach((t, i) => add(t, dir(t.meta) + t.meta.image, 'tile', `${t.meta.title}の絵地図`, featherMask(mo.tiles, i, UNDER[level].length ? 56 : 0)));
   // 上の段に絵の無い所(道が通らない所・枠の間)が白地にならないよう、下の段の絵を敷く(中図 → 小図の順に下へ)。色は make_maps.py で段をまたいでそろえてある
   const b = mo.bounds, kx = mo.width / (b.east - b.west), ky = mo.height / (merc(b.north) - merc(b.south));
-  for (const lv of UNDER[level]) for (const meta of metas[lv] || []) {
-    const mb = meta.bounds;
-    if (mb.east <= b.west || mb.west >= b.east || mb.north <= b.south || mb.south >= b.north) continue;
-    const img = document.createElement('img');
-    img.className = 'tile under';
-    img.alt = '';
-    img.dataset.src = meta.src.replace(/[^/]*$/, '') + (meta.soft || meta.image);
-    Object.assign(img.style, { left: `${(mb.west - b.west) * kx / mo.width * 100}%`, top: `${(merc(b.north) - merc(mb.north)) * ky / mo.height * 100}%`,
-      width: `${(mb.east - mb.west) * kx / mo.width * 100}%`, height: `${(merc(mb.north) - merc(mb.south)) * ky / mo.height * 100}%` });
-    if (lv === 'mid') { // 重なった中図どうしの境目もなだらかに(四辺を溶かす)
-      const m4 = ['to right', 'to left', 'to bottom', 'to top'].map(d => `linear-gradient(${d}, transparent, #000 90px)`).join(',');
-      Object.assign(img.style, { maskImage: m4, webkitMaskImage: m4, maskComposite: 'intersect', webkitMaskComposite: 'source-in' });
-    }
-    inner.prepend(img);
-    tileWatch.observe(img);
+  for (const lv of UNDER[level]) {
+    const under = (metas[lv] || []).filter(m => m.bounds.east > b.west && m.bounds.west < b.east && m.bounds.north > b.south && m.bounds.south < b.north)
+      .map(meta => ({ meta, left: (meta.bounds.west - b.west) * kx, top: (merc(b.north) - merc(meta.bounds.north)) * ky,
+        width: (meta.bounds.east - meta.bounds.west) * kx, height: (merc(meta.bounds.north) - merc(meta.bounds.south)) * ky }));
+    under.forEach((r, i) => add(r, dir(r.meta) + (r.meta.soft || r.meta.image), 'tile under', '', lv === 'mid' ? featherMask(under, i, 90) : {}));
   }
 }
 const UNDER = { large: ['mid', 'small'], mid: ['small'], small: [] };

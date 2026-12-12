@@ -131,10 +131,10 @@ def seams(tiles):
     return {n: tiles[n][1] + adds[n] for n in tiles}
 
 
-def soften(rgb, name):
+def soften(rgb, name, px=SOFT_PX, blur=2):
     # 上の段に絵の無い所に敷く下地用: 縮めてぼかした絵(拡大しても、線がぶれた粗い絵にならず、なだらかな色の地になる)
     im = Image.fromarray(np.clip(rgb + 0.5, 0, 255).astype(np.uint8))
-    im = im.resize((SOFT_PX, round(SOFT_PX * im.height / im.width)), Image.LANCZOS).filter(ImageFilter.GaussianBlur(2))
+    im = im.resize((px, round(px * im.height / im.width)), Image.LANCZOS).filter(ImageFilter.GaussianBlur(blur))
     out = name.replace('.webp', '.soft.webp')
     im.save(OUT / out, quality=70, method=6)
     return out
@@ -167,7 +167,7 @@ if sp.exists():
     rgb, land = load(sp, meta)
     rgb = match(rgb, land, ref)  # 中図と同じ海・陸の色に(ref は最後に処理した段=中図の基準)
     Image.fromarray(np.clip(rgb + 0.5, 0, 255).astype(np.uint8)).save(OUT / 'small.webp', quality=80, method=6)
-    soft = soften(rgb, 'small.webp')
+    soft = soften(rgb, 'small.webp', 1400, 1.5)  # 小図は広い範囲を敷くので、中図よりやや細かく
     keep = {k: meta[k] for k in ('name', 'title', 'width', 'height', 'bounds', 'meters_per_pixel_at_center')}
     (OUT / 'small.json').write_text(json.dumps({**keep, 'image': 'small.webp', 'soft': soft}, ensure_ascii=False, indent=1), encoding='utf8')
     index['small'].append('small.json')
