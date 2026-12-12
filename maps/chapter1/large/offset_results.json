@@ -306,5 +306,247 @@
       2048,
       1674
     ]
+  },
+  "large-021": {
+    "map": "large-021",
+    "painted": "large-021_try1.png",
+    "meters_per_pixel": 36.3,
+    "warning": null,
+    "color": {
+      "coast_to_painted_border": {
+        "median": {
+          "px": 1.0,
+          "km": 0.04
+        },
+        "p90": {
+          "px": 2.0,
+          "km": 0.07
+        },
+        "max": {
+          "px": 271.1,
+          "km": 9.84
+        }
+      },
+      "mismatch_percent": 0.28
+    },
+    "edge": {
+      "coast_to_nearest_edge": {
+        "median": {
+          "px": 1.0,
+          "km": 0.04
+        },
+        "p90": {
+          "px": 1.4,
+          "km": 0.05
+        },
+        "max": {
+          "px": 2.2,
+          "km": 0.08
+        }
+      }
+    },
+    "overlay": "C:\\Users\\Hiraku\\projects\\tools\\ino-walk\\proto\\out\\paint\\large-021_try1_check.png"
+  },
+  "large-022": {
+    "map": "large-022",
+    "painted": "large-022_try1.png",
+    "meters_per_pixel": 36.0,
+    "warning": null,
+    "color": {
+      "coast_to_painted_border": {
+        "median": {
+          "px": 75.0,
+          "km": 2.7
+        },
+        "p90": {
+          "px": 428.0,
+          "km": 15.41
+        },
+        "max": {
+          "px": 509.0,
+          "km": 18.32
+        }
+      },
+      "mismatch_percent": 3.44
+    },
+    "edge": {
+      "coast_to_nearest_edge": {
+        "median": {
+          "px": 1.0,
+          "km": 0.04
+        },
+        "p90": {
+          "px": 1.4,
+          "km": 0.05
+        },
+        "max": {
+          "px": 2.0,
+          "km": 0.07
+        }
+      }
+    },
+    "overlay": "C:\\Users\\Hiraku\\projects\\tools\\ino-walk\\proto\\out\\paint\\large-022_try1_check.png"
+  },
+  "large-023": {
+    "map": "large-023",
+    "painted": "large-023_try2.png",
+    "meters_per_pixel": 36.0,
+    "warning": null,
+    "color": {
+      "coast_to_painted_border": {
+        "median": {
+          "px": 1.4,
+          "km": 0.05
+        },
+        "p90": {
+          "px": 4.2,
+          "km": 0.15
+        },
+        "max": {
+          "px": 113.0,
+          "km": 4.07
+        }
+      },
+      "mismatch_percent": 0.25
+    },
+    "edge": {
+      "coast_to_nearest_edge": {
+        "median": {
+          "px": 1.0,
+          "km": 0.04
+        },
+        "p90": {
+          "px": 1.4,
+          "km": 0.05
+        },
+        "max": {
+          "px": 2.2,
+          "km": 0.08
+        }
+      }
+    },
+    "overlay": "C:\\Users\\Hiraku\\projects\\tools\\ino-walk\\proto\\out\\paint\\large-023_try2_check.png"
+  },
+  "large-024": {
+    "map": "large-024",
+    "painted": "large-024_try1.png",
+    "meters_per_pixel": 35.6,
+    "warning": null,
+    "color": {
+      "coast_to_painted_border": {
+        "median": {
+          "px": 1.4,
+          "km": 0.05
+        },
+        "p90": {
+          "px": 15.0,
+          "km": 0.53
+        },
+        "max": {
+          "px": 312.6,
+          "km": 11.13
+        }
+      },
+      "mismatch_percent": 0.99
+    },
+    "edge": {
+      "coast_to_nearest_edge": {
+        "median": {
+          "px": 1.4,
+          "km": 0.05
+        },
+        "p90": {
+          "px": 2.0,
+          "km": 0.07
+        },
+        "max": {
+          "px": 2.2,
+          "km": 0.08
+        }
+      }
+    },
+    "overlay": "C:\\Users\\Hiraku\\projects\\tools\\ino-walk\\proto\\out\\paint\\large-024_try1_check.png"
+  },
+  "large-025": {
+    "map": "large-025",
+    "painted": "large-025_painted.png",
+    "meters_per_pixel": 36.0,
+    "warning": null,
+    "color": {
+      "coast_to_painted_border": {
+        "median": {
+          "px": 2.0,
+          "km": 0.07
+        },
+        "p90": {
+          "px": 3.0,
+          "km": 0.11
+        },
+        "max": {
+          "px": 7.2,
+          "km": 0.26
+        }
+      },
+      "mismatch_percent": 0.11
+    },
+    "edge": {
+      "coast_to_nearest_edge": {
+        "median": {
+          "px": 1.0,
+          "km": 0.04
+        },
+        "p90": {
+          "px": 2.0,
+          "km": 0.07
+        },
+        "max": {
+          "px": 12.2,
+          "km": 0.44
+        }
+      }
+    },
+    "overlay": "maps/chapter1/large/large-025_check.png",
+    "water_mismatch_percent": 0.0,
+    "note": "AIが海に陸を描いたため、沖の海は large-023 の岸からの距離ごとの色で塗り直した(paint_flash.py resea)"
+  },
+  "large-026": {
+    "map": "large-026",
+    "painted": "large-026_try1.png",
+    "meters_per_pixel": 35.6,
+    "warning": null,
+    "color": {
+      "coast_to_painted_border": {
+        "median": {
+          "px": 1.4,
+          "km": 0.05
+        },
+        "p90": {
+          "px": 4.5,
+          "km": 0.16
+        },
+        "max": {
+          "px": 18.7,
+          "km": 0.67
+        }
+      },
+      "mismatch_percent": 1.36
+    },
+    "edge": {
+      "coast_to_nearest_edge": {
+        "median": {
+          "px": 1.0,
+          "km": 0.04
+        },
+        "p90": {
+          "px": 2.0,
+          "km": 0.07
+        },
+        "max": {
+          "px": 2.2,
+          "km": 0.08
+        }
+      }
+    },
+    "overlay": "C:\\Users\\Hiraku\\projects\\tools\\ino-walk\\proto\\out\\paint\\large-026_try1_check.png"
   }
 }

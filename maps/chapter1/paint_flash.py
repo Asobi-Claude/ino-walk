@@ -82,8 +82,37 @@ def call_api(sq_path, style_path, prompt):
     raise RuntimeError("画像が返りませんでした")
 
 
+def water_mismatch(land, img):
+    """check_offset が色で陸と海を分けられない枠(ほぼ海・ほぼ陸)用の簡易判定。
+    海岸から 20px より遠い所で、「青い(B が R より15以上大きい)=水」と陸地マスクが食い違う割合(%)。"""
+    from scipy import ndimage
+    a = np.asarray(img.convert("RGB"), int); blue = a[..., 2] > a[..., 0] + 15
+    far = (ndimage.distance_transform_edt(land) > 20) | (ndimage.distance_transform_edt(~land) > 20)
+    return round(float((blue == land)[far].mean() * 100), 2)
+
+
+def resea(fid, ref_id, src=None):
+    """ほぼ海の枠で AI が海に陸を描いたときの直し(API は呼ばない)。陸と岸から8px以内は AI の絵、それより沖は
+    参考の枠(塗り済み)の「岸からの距離→海の色」の中央値で塗る。shortcut: 海のむらは出ない、ほぼ海の枠だけに使う。"""
+    from scipy import ndimage
+    rd = lambda i, n: np.asarray(Image.open(frame_dir(i) / f"{i}_{n}.png").convert("RGB" if n == "painted" else "L"))
+    ref, rland = rd(ref_id, "painted").astype(float), rd(ref_id, "landmask") > 127
+    dist = ndimage.distance_transform_edt(~rland).astype(int); sea = ~rland
+    nb = int(min(dist[sea].max(), 1500)) + 1
+    prof = np.array([np.median(ref[sea & (np.minimum(dist, nb - 1) == k)], axis=0) if (sea & (np.minimum(dist, nb - 1) == k)).any() else [np.nan] * 3 for k in range(nb)])
+    for c in range(3):  # 欠けた距離は前後から埋め、ならす
+        v = prof[:, c]; ok = ~np.isnan(v); v = np.interp(np.arange(nb), np.flatnonzero(ok), v[ok]); prof[:, c] = ndimage.uniform_filter1d(v, 9)
+    land = rd(fid, "landmask") > 127
+    d = ndimage.distance_transform_edt(~land)
+    synth = prof[np.minimum(d.astype(int), nb - 1)]
+    keep = ndimage.gaussian_filter((d <= 8).astype(float), 3)[..., None]
+    ai = np.asarray(Image.open(src or frame_dir(fid) / f"{fid}_painted.png").convert("RGB"), float)
+    return Image.fromarray(np.clip(ai * keep + synth * (1 - keep), 0, 255).astype("uint8"))
+
+
 def judge(res):
-    e, m = res["edge"]["coast_to_nearest_edge"]["p90"]["km"], res["color"]["mismatch_percent"]
+    e, m = res["edge"]["coast_to_nearest_edge"]["p90"]["km"], res["color"]["mismatch_percent"] if isinstance(res["color"], dict) else res["water_mismatch_percent"]
+    if res.get("water_mismatch_percent", 0) > 6: m = max(m, res["water_mismatch_percent"])  # 海に陸を描いた絵を通さない
     return e, m, (res["warning"] is None and e <= PASS_EDGE_KM and m <= PASS_MISMATCH)
 
 
@@ -106,6 +135,10 @@ def paint(fid, style, force, prep_only):
     run = {"date": datetime.date.today().isoformat(), "model": MODEL, "style": style.name, "attempts": []}
     ent["runs"].append(run)
     best = None
+    if final.exists():  # 塗り直し(--force)では、今の絵も候補に入れ、悪くなるなら置き換えない
+        cur = work / f"{fid}_current.png"; cur.write_bytes(final.read_bytes())
+        res = check(str(meta_path), str(cur), str(work / f"{fid}_current_check.png")); e, mm, ok = judge(res)
+        print(f"今の絵: 岸の線 {e}km・食い違い {mm}%"); best = (ok, -e - mm, cur, res, work / f"{fid}_current_check.png")
     for n in range(1, MAX_TRIES + 1):
         ent["calls"] += 1; ent["usd_est"] = round(ent["calls"] * USD_PER_CALL, 2)
         raw = work / f"{fid}_try{n}_raw.png"
@@ -115,6 +148,8 @@ def paint(fid, style, force, prep_only):
             run["attempts"].append({"n": n, "error": type(e).__name__}); LOG.write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8"); print(f"{n}回目: API エラー {type(e).__name__}"); continue
         cand = work / f"{fid}_try{n}.png"; crop(Image.open(raw), m).save(cand)
         res = check(str(meta_path), str(cand), str(work / f"{fid}_try{n}_check.png"))
+        if True:
+            res["water_mismatch_percent"] = water_mismatch(np.asarray(Image.open(d / f"{fid}_landmask.png")) > 127, Image.open(cand))
         e, mm, ok = judge(res)
         run["attempts"].append({"n": n, "edge_p90_km": e, "mismatch_percent": mm, "passed": ok})
         print(f"{n}回目: 岸の線 {e}km・食い違い {mm}% → {'合格' if ok else '不合格'}")

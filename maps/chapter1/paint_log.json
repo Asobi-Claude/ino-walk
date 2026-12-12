@@ -54,8 +54,8 @@
   ]
  },
  "mid-001": {
-  "calls": 3,
-  "usd_est": 0.3,
+  "calls": 4,
+  "usd_est": 0.4,
   "runs": [
    {
     "date": "2026-12-12",
@@ -83,6 +83,181 @@
     ],
     "passed": false,
     "kept": "mid-001_try3.png"
+   },
+   {
+    "date": "2026-12-12",
+    "model": "gemini-3.1-flash-image",
+    "style": "mid-002_painted.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.19,
+      "mismatch_percent": 1.38,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "kept": "mid-001_try1.png"
+   }
+  ]
+ },
+ "large-021": {
+  "calls": 1,
+  "usd_est": 0.1,
+  "runs": [
+   {
+    "date": "2026-12-12",
+    "model": "gemini-3.1-flash-image",
+    "style": "large-020_painted.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.05,
+      "mismatch_percent": 0.28,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "kept": "large-021_try1.png"
+   }
+  ]
+ },
+ "large-022": {
+  "calls": 3,
+  "usd_est": 0.3,
+  "runs": [
+   {
+    "date": "2026-12-12",
+    "model": "gemini-3.1-flash-image",
+    "style": "large-019_painted.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.05,
+      "mismatch_percent": 3.44,
+      "passed": false
+     },
+     {
+      "n": 2,
+      "edge_p90_km": 0.05,
+      "mismatch_percent": 3.44,
+      "passed": false
+     },
+     {
+      "n": 3,
+      "edge_p90_km": 0.07,
+      "mismatch_percent": 3.44,
+      "passed": false
+     }
+    ],
+    "passed": false,
+    "kept": "large-022_try1.png"
+   }
+  ]
+ },
+ "large-023": {
+  "calls": 3,
+  "usd_est": 0.3,
+  "runs": [
+   {
+    "date": "2026-12-12",
+    "model": "gemini-3.1-flash-image",
+    "style": "large-022_painted.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.05,
+      "water_mismatch_percent": 33.35,
+      "passed": false,
+      "note": "海に陸を描き足した。判定が落ちて記録されなかったため、あとから記録"
+     }
+    ],
+    "passed": false
+   },
+   {
+    "date": "2026-12-12",
+    "model": "gemini-3.1-flash-image",
+    "style": "large-021_painted.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.05,
+      "mismatch_percent": 13.39,
+      "passed": false
+     },
+     {
+      "n": 2,
+      "edge_p90_km": 0.05,
+      "mismatch_percent": 0.25,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "kept": "large-023_try2.png"
+   }
+  ]
+ },
+ "large-025": {
+  "calls": 1,
+  "usd_est": 0.1,
+  "runs": [
+   {
+    "date": "2026-12-12",
+    "model": "gemini-3.1-flash-image",
+    "style": "large-023_painted.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.07,
+      "mismatch_percent": 1.46,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "kept": "large-025_try1.png",
+    "note": "1回目はほぼ海の下絵に本州(中部)を描いた。API の判定は通ったが誤判定。沖の海を large-023 の距離プロファイルで塗り直した(API 追加なし)"
+   }
+  ]
+ },
+ "large-024": {
+  "calls": 1,
+  "usd_est": 0.1,
+  "runs": [
+   {
+    "date": "2026-12-12",
+    "model": "gemini-3.1-flash-image",
+    "style": "large-023_painted.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.07,
+      "mismatch_percent": 0.99,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "kept": "large-024_try1.png"
+   }
+  ]
+ },
+ "large-026": {
+  "calls": 1,
+  "usd_est": 0.1,
+  "runs": [
+   {
+    "date": "2026-12-12",
+    "model": "gemini-3.1-flash-image",
+    "style": "large-024_painted.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.07,
+      "mismatch_percent": 1.36,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "kept": "large-026_try1.png"
    }
   ]
  }

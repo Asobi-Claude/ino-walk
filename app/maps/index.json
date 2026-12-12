@@ -3,6 +3,7 @@
   "small.json"
  ],
  "mid": [
+  "mid-001.json",
   "mid-002.json",
   "mid-003.json",
   "mid-004.json",
@@ -15,6 +16,12 @@
   "large-017.json",
   "large-018.json",
   "large-019.json",
-  "large-020.json"
+  "large-020.json",
+  "large-021.json",
+  "large-022.json",
+  "large-023.json",
+  "large-024.json",
+  "large-025.json",
+  "large-026.json"
  ]
 }

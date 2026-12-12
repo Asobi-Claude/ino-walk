@@ -1,0 +1,42 @@
+{
+  "map": "large-025",
+  "painted": "large-025_painted.png",
+  "meters_per_pixel": 36.0,
+  "warning": null,
+  "color": {
+    "coast_to_painted_border": {
+      "median": {
+        "px": 2.0,
+        "km": 0.07
+      },
+      "p90": {
+        "px": 3.0,
+        "km": 0.11
+      },
+      "max": {
+        "px": 7.2,
+        "km": 0.26
+      }
+    },
+    "mismatch_percent": 0.11
+  },
+  "edge": {
+    "coast_to_nearest_edge": {
+      "median": {
+        "px": 1.0,
+        "km": 0.04
+      },
+      "p90": {
+        "px": 2.0,
+        "km": 0.07
+      },
+      "max": {
+        "px": 12.2,
+        "km": 0.44
+      }
+    }
+  },
+  "overlay": "maps/chapter1/large/large-025_check.png",
+  "water_mismatch_percent": 0.0,
+  "note": "AIが海に陸を描いたため、沖の海は large-023 の岸からの距離ごとの色で塗り直した(paint_flash.py resea)"
+}
