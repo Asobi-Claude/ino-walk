@@ -3,8 +3,8 @@
  "count": 6,
  "new": 2,
  "reused": 4,
- "points_covered_by_chapter1_mid": 5785,
- "points_total": 7101,
+ "points_covered_by_chapter1_mid": 5794,
+ "points_total": 7109,
  "frames": [
   {
    "id": "mid-001",
@@ -18,7 +18,7 @@
    "east": 142.492969,
    "south": 35.285756,
    "north": 37.459566,
-   "km_on_route": 887.5,
+   "km_on_route": 888,
    "first_km": 0,
    "stays": [
     "深川黒江町",
@@ -71,7 +71,7 @@
    "east": 139.680469,
    "south": 33.209021,
    "north": 35.438688,
-   "km_on_route": 466,
+   "km_on_route": 465.5,
    "first_km": 75.5,
    "stays": [
     "本郷",
@@ -176,8 +176,8 @@
    "east": 142.492969,
    "south": 37.31056,
    "north": 39.427272,
-   "km_on_route": 966.5,
-   "first_km": 1250.5,
+   "km_on_route": 967.5,
+   "first_km": 1251,
    "stays": [
     "小浜",
     "受戸",
@@ -240,8 +240,8 @@
    "east": 142.492969,
    "south": 39.282268,
    "north": 41.340948,
-   "km_on_route": 923.5,
-   "first_km": 1832.5,
+   "km_on_route": 926,
+   "first_km": 1834,
    "stays": [
     "大槌",
     "山田",
@@ -294,8 +294,8 @@
    "east": 142.639453,
    "south": 41.2,
    "north": 43.2,
-   "km_on_route": 297,
-   "first_km": 2172,
+   "km_on_route": 297.5,
+   "first_km": 2173.5,
    "stays": [
     "小田野沢",
     "尻屋",

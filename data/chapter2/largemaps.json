@@ -16,7 +16,7 @@
    "east": 139.95,
    "south": 35.575164,
    "north": 36.171192,
-   "km_on_route": 126,
+   "km_on_route": 125.5,
    "first_km": 0,
    "stays": [
     "深川黒江町",
@@ -33,7 +33,7 @@
    "east": 139.95,
    "south": 34.974667,
    "north": 35.575164,
-   "km_on_route": 415,
+   "km_on_route": 414.5,
    "first_km": 16.5,
    "stays": [
     "川崎",
@@ -78,7 +78,7 @@
    "east": 139.95,
    "south": 34.369736,
    "north": 34.974667,
-   "km_on_route": 79,
+   "km_on_route": 79.5,
    "first_km": 241.5,
    "stays": [
     "和田",
@@ -96,7 +96,7 @@
    "south": 34.369736,
    "north": 34.974667,
    "km_on_route": 161,
-   "first_km": 271.5,
+   "first_km": 272,
    "stays": [
     "大川",
     "稲取",
@@ -122,8 +122,8 @@
    "east": 139.05,
    "south": 34.974667,
    "north": 35.575164,
-   "km_on_route": 66,
-   "first_km": 449.5,
+   "km_on_route": 65.5,
+   "first_km": 450,
    "stays": [
     "江梨",
     "久連",
@@ -160,7 +160,7 @@
    "east": 140.85,
    "south": 34.974667,
    "north": 35.575164,
-   "km_on_route": 144,
+   "km_on_route": 145,
    "first_km": 677,
    "stays": [
     "五井",
@@ -221,7 +221,7 @@
    "east": 140.85,
    "south": 36.762721,
    "north": 37.349723,
-   "km_on_route": 130.5,
+   "km_on_route": 130,
    "first_km": 1154.5,
    "stays": [
     "足洗",
@@ -277,7 +277,7 @@
    "east": 141.75,
    "south": 37.93217,
    "north": 38.51004,
-   "km_on_route": 269,
+   "km_on_route": 270,
    "first_km": 1378.5,
    "stays": [
     "吉田浜",
@@ -313,7 +313,7 @@
    "east": 141.75,
    "south": 38.51004,
    "north": 39.083308,
-   "km_on_route": 256.5,
+   "km_on_route": 257,
    "first_km": 1587,
    "stays": [
     "大須浜",
@@ -339,7 +339,7 @@
    "south": 38.51004,
    "north": 39.083308,
    "km_on_route": 14.5,
-   "first_km": 1756,
+   "first_km": 1757.5,
    "stays": [
     "綾里"
    ]
@@ -353,7 +353,7 @@
    "south": 39.083308,
    "north": 39.651956,
    "km_on_route": 129.5,
-   "first_km": 1770.5,
+   "first_km": 1772,
    "stays": [
     "越喜来",
     "唐丹",
@@ -373,7 +373,7 @@
    "south": 39.651956,
    "north": 40.215965,
    "km_on_route": 98.5,
-   "first_km": 1900,
+   "first_km": 1901.5,
    "stays": [
     "田老",
     "小本",
@@ -392,7 +392,7 @@
    "south": 40.215965,
    "north": 40.775317,
    "km_on_route": 24,
-   "first_km": 1998.5,
+   "first_km": 2000,
    "stays": []
   },
   {
@@ -407,8 +407,8 @@
    "east": 141.75,
    "south": 40.215965,
    "north": 40.775317,
-   "km_on_route": 168,
-   "first_km": 2013,
+   "km_on_route": 168.5,
+   "first_km": 2014.5,
    "stays": [
     "中野",
     "角浜",
@@ -433,8 +433,8 @@
    "east": 141.75,
    "south": 40.775317,
    "north": 41.33,
-   "km_on_route": 244.5,
-   "first_km": 2093.5,
+   "km_on_route": 247,
+   "first_km": 2095,
    "stays": [
     "平沼",
     "尾駮",
@@ -456,7 +456,7 @@
    "south": 41.33,
    "north": 41.88,
    "km_on_route": 223.5,
-   "first_km": 2189.5,
+   "first_km": 2191,
    "stays": [
     "尻屋",
     "大畑",
@@ -478,7 +478,7 @@
    "south": 40.775317,
    "north": 41.33,
    "km_on_route": 167.5,
-   "first_km": 2514,
+   "first_km": 2518,
    "stays": [
     "野内",
     "青森",
@@ -500,8 +500,8 @@
    "east": 141.75,
    "south": 39.651956,
    "north": 40.215965,
-   "km_on_route": 91,
-   "first_km": 2826,
+   "km_on_route": 90.5,
+   "first_km": 2830.5,
    "stays": [
     "沼宮内",
     "盛岡"
@@ -519,8 +519,8 @@
    "east": 141.75,
    "south": 39.083308,
    "north": 39.651956,
-   "km_on_route": 95,
-   "first_km": 2917,
+   "km_on_route": 95.5,
+   "first_km": 2921,
    "stays": [
     "花巻",
     "水沢"
@@ -539,7 +539,7 @@
    "south": 37.93217,
    "north": 38.51004,
    "km_on_route": 44,
-   "first_km": 3160,
+   "first_km": 3164.5,
    "stays": [
     "大河原"
    ]
@@ -557,7 +557,7 @@
    "south": 37.349723,
    "north": 37.93217,
    "km_on_route": 91,
-   "first_km": 3204,
+   "first_km": 3208.5,
    "stays": [
     "越河",
     "福島",
@@ -577,7 +577,7 @@
    "south": 36.171192,
    "north": 36.762721,
    "km_on_route": 68,
-   "first_km": 3415.5,
+   "first_km": 3419.5,
    "stays": [
     "雀宮",
     "間々田"

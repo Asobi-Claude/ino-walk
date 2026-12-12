@@ -12,7 +12,7 @@
    "place": "平磯",
    "old_name": "平磯村",
    "kind": "宿泊地",
-   "km": 1675.1,
+   "km": 1676.6,
    "date": "1801-10-21",
    "diary": true,
    "specialty": {
@@ -26,7 +26,7 @@
    "episode": {
     "title": "庄蔵方に泊まる",
     "sub": "享和元年9月14日(1801年10月21日)、前の宿は伊里前",
-    "body": "享和元年9月14日(1801年10月21日)、測量隊は伊里前を発って平磯村に着きました。宿は庄蔵方でした。位置は推定。",
+    "body": "享和元年9月14日(1801年10月21日)、測量隊は伊里前を発って平磯村に着きました。宿は庄蔵方でした。気仙沼市はInoPedia確認。市内の位置は推定。",
     "sources": [
      "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
      "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
@@ -51,7 +51,7 @@
    "place": "気仙沼",
    "old_name": "気仙沼",
    "kind": "宿泊地",
-   "km": 1697.7,
+   "km": 1699.2,
    "date": "1801-10-22",
    "diary": true,
    "specialty": {
@@ -94,7 +94,7 @@
    "place": "小館",
    "old_name": "小館浦",
    "kind": "宿泊地",
-   "km": 1710.4,
+   "km": 1711.9,
    "date": "1801-10-23",
    "diary": true,
    "specialty": {
@@ -108,7 +108,7 @@
    "episode": {
     "title": "肝入文左衛門方に泊まる",
     "sub": "享和元年9月16日(1801年10月23日)、前の宿は気仙沼",
-    "body": "享和元年9月16日(1801年10月23日)、測量隊は気仙沼を発って小館浦に着きました。宿は肝入文左衛門方でした。位置は推定。",
+    "body": "享和元年9月16日(1801年10月23日)、測量隊は気仙沼を発って小館浦に着きました。宿は肝入文左衛門方でした。気仙沼市はInoPedia確認。市内の位置は推定。",
     "sources": [
      "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
      "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
@@ -133,7 +133,7 @@
    "place": "小友",
    "old_name": "小友村",
    "kind": "宿泊地",
-   "km": 1735.6,
+   "km": 1737.1,
    "date": "1801-10-25",
    "diary": true,
    "specialty": {
@@ -174,7 +174,7 @@
    "place": "綾里",
    "old_name": "綾里村",
    "kind": "宿泊地",
-   "km": 1763.8,
+   "km": 1765.3,
    "date": "1801-10-28",
    "diary": true,
    "specialty": {
@@ -215,7 +215,7 @@
    "place": "越喜来",
    "old_name": "越喜来村",
    "kind": "宿泊地",
-   "km": 1784.4,
+   "km": 1785.9,
    "date": "1801-10-29",
    "diary": true,
    "specialty": {
@@ -254,7 +254,7 @@
    "place": "唐丹",
    "old_name": "唐丹村",
    "kind": "宿泊地",
-   "km": 1809.3,
+   "km": 1810.8,
    "date": "1801-10-30",
    "diary": true,
    "specialty": {
@@ -293,7 +293,7 @@
    "place": "釜石",
    "old_name": "釜石村",
    "kind": "宿泊地",
-   "km": 1831.3,
+   "km": 1832.8,
    "date": "1801-11-01",
    "diary": true,
    "specialty": {
@@ -332,7 +332,7 @@
    "place": "大槌",
    "old_name": "大槌町",
    "kind": "宿泊地",
-   "km": 1848.9,
+   "km": 1850.4,
    "date": "1801-11-02",
    "diary": true,
    "specialty": {
@@ -375,7 +375,7 @@
    "place": "山田",
    "old_name": "山田村",
    "kind": "宿泊地",
-   "km": 1871.6,
+   "km": 1873.1,
    "date": "1801-11-04",
    "diary": true,
    "specialty": {
@@ -416,7 +416,7 @@
    "place": "津軽石",
    "old_name": "津軽石村",
    "kind": "宿泊地",
-   "km": 1887.2,
+   "km": 1888.7,
    "date": "1801-11-05",
    "diary": true,
    "specialty": {
@@ -455,7 +455,7 @@
    "place": "宮古",
    "old_name": "宮古町",
    "kind": "宿泊地",
-   "km": 1897.3,
+   "km": 1898.8,
    "date": "1801-11-06",
    "diary": true,
    "specialty": {
@@ -498,7 +498,7 @@
    "place": "田老",
    "old_name": "田老村",
    "kind": "宿泊地",
-   "km": 1911.1,
+   "km": 1912.6,
    "date": "1801-11-07",
    "diary": true,
    "specialty": {
@@ -537,7 +537,7 @@
    "place": "小本",
    "old_name": "小本村",
    "kind": "宿泊地",
-   "km": 1932.8,
+   "km": 1934.3,
    "date": "1801-11-08",
    "diary": true,
    "specialty": {
@@ -580,7 +580,7 @@
    "place": "田野畑",
    "old_name": "田野畑村",
    "kind": "宿泊地",
-   "km": 1945.1,
+   "km": 1946.6,
    "date": "1801-11-09",
    "diary": true,
    "specialty": {
@@ -621,7 +621,7 @@
    "place": "黒崎",
    "old_name": "黒崎村",
    "kind": "宿泊地",
-   "km": 1962.2,
+   "km": 1963.7,
    "date": "1801-11-10",
    "diary": true,
    "specialty": {
@@ -660,7 +660,7 @@
    "place": "野田",
    "old_name": "野田村",
    "kind": "宿泊地",
-   "km": 1979.9,
+   "km": 1981.4,
    "date": "1801-11-11",
    "diary": true,
    "specialty": {
@@ -699,7 +699,7 @@
    "place": "久慈",
    "old_name": "久慈湊",
    "kind": "宿泊地",
-   "km": 1994.0,
+   "km": 1995.5,
    "date": "1801-11-12",
    "diary": true,
    "specialty": {
@@ -742,7 +742,7 @@
    "place": "中野",
    "old_name": "中野村",
    "kind": "宿泊地",
-   "km": 2013.1,
+   "km": 2014.6,
    "date": "1801-11-13",
    "diary": true,
    "specialty": {
@@ -783,7 +783,7 @@
    "place": "角浜",
    "old_name": "角浜村",
    "kind": "宿泊地",
-   "km": 2030.2,
+   "km": 2031.7,
    "date": "1801-11-14",
    "diary": true,
    "specialty": {
@@ -822,7 +822,7 @@
    "place": "鮫",
    "old_name": "鮫村",
    "kind": "宿泊地",
-   "km": 2049.7,
+   "km": 2051.2,
    "date": "1801-11-15",
    "diary": true,
    "specialty": {
@@ -865,16 +865,18 @@
    "place": "市川",
    "old_name": "市川村",
    "kind": "宿泊地",
-   "km": 2068.7,
+   "km": 2070.2,
    "date": "1801-11-16",
    "diary": true,
    "specialty": {
-    "title": "",
-    "era": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "八戸の市川いちご",
+    "era": "現在",
+    "sub": "八戸市の特産品",
+    "body": "八戸市の特産品には、市川いちごや糠塚きゅうりなどがあります。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/八戸市"
+    ],
+    "checked": "合っている"
    },
    "episode": {
     "title": "兵太方に泊まる",
@@ -904,16 +906,18 @@
    "place": "浜三沢",
    "old_name": "浜三沢村",
    "kind": "宿泊地",
-   "km": 2096.1,
+   "km": 2097.6,
    "date": "1801-11-17",
    "diary": true,
    "specialty": {
-    "title": "",
-    "era": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "三沢の長芋・ゴボウ・ニンニク",
+    "era": "現在",
+    "sub": "有数の生産地",
+    "body": "三沢市は、長芋、ゴボウ、ニンニクの有数の生産地です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/三沢市"
+    ],
+    "checked": "合っている"
    },
    "episode": {
     "title": "嘉茂助方に泊まる",
@@ -943,7 +947,7 @@
    "place": "平沼",
    "old_name": "平沼村",
    "kind": "宿泊地",
-   "km": 2114.7,
+   "km": 2116.2,
    "date": "1801-11-18",
    "diary": true,
    "specialty": {
@@ -982,7 +986,7 @@
    "place": "尾駮",
    "old_name": "尾鮫村",
    "kind": "宿泊地",
-   "km": 2137.5,
+   "km": 2139.0,
    "date": "1801-11-19",
    "diary": true,
    "specialty": {
@@ -1021,7 +1025,7 @@
    "place": "泊",
    "old_name": "泊村",
    "kind": "宿泊地",
-   "km": 2157.7,
+   "km": 2159.2,
    "date": "1801-11-20",
    "diary": true,
    "specialty": {
@@ -1060,7 +1064,7 @@
    "place": "小田野沢",
    "old_name": "小田野沢村",
    "kind": "宿泊地",
-   "km": 2175.3,
+   "km": 2176.8,
    "date": "1801-11-21",
    "diary": true,
    "specialty": {
@@ -1099,7 +1103,7 @@
    "place": "尻労",
    "old_name": "尻労村",
    "kind": "通過点",
-   "km": 2204.1,
+   "km": 2205.6,
    "date": "1801-11-22",
    "diary": true,
    "specialty": {
@@ -1123,7 +1127,7 @@
    "place": "尻屋",
    "old_name": "尻谷村",
    "kind": "宿泊地",
-   "km": 2218.1,
+   "km": 2219.6,
    "date": "1801-11-22",
    "diary": true,
    "specialty": {
@@ -1137,7 +1141,7 @@
    "episode": {
     "title": "小兵衛方に泊まる",
     "sub": "享和元年10月17日(1801年11月22日)、前の宿は小田野沢",
-    "body": "享和元年10月17日(1801年11月22日)、測量隊は小田野沢を発って尻谷村に着きました。途中の中食(昼食)は尻労でした。宿は小兵衛方でした。「尻谷村」は尻屋とみなした(推定)。",
+    "body": "享和元年10月17日(1801年11月22日)、測量隊は小田野沢を発って尻谷村に着きました。途中の中食(昼食)は尻労でした。宿は小兵衛方でした。日記の「尻谷村」は「尻屋村」の誤り(InoPedia)。",
     "sources": [
      "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
      "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
@@ -1162,7 +1166,7 @@
    "place": "大畑",
    "old_name": "大畑村",
    "kind": "宿泊地",
-   "km": 2265.5,
+   "km": 2267.0,
    "date": "1801-11-23",
    "diary": true,
    "specialty": {

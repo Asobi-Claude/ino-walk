@@ -12,7 +12,7 @@
    "place": "石橋",
    "old_name": "石橋",
    "kind": "通過点",
-   "km": 3445.6,
+   "km": 3449.7,
    "date": "1802-01-07",
    "diary": false,
    "specialty": {
@@ -40,7 +40,7 @@
    "place": "間々田",
    "old_name": "間々田宿",
    "kind": "宿泊地",
-   "km": 3468.0,
+   "km": 3472.2,
    "date": "1802-01-07",
    "diary": true,
    "specialty": {
@@ -84,7 +84,7 @@
    "place": "中田",
    "old_name": "中田",
    "kind": "通過点",
-   "km": 3486.3,
+   "km": 3490.5,
    "date": "1802-01-08",
    "diary": false,
    "specialty": {
@@ -108,7 +108,7 @@
    "place": "幸手",
    "old_name": "幸手宿",
    "kind": "宿泊地",
-   "km": 3498.4,
+   "km": 3502.6,
    "date": "1802-01-08",
    "diary": true,
    "specialty": {
@@ -147,7 +147,7 @@
    "place": "粕壁",
    "old_name": "粕壁",
    "kind": "通過点",
-   "km": 3510.9,
+   "km": 3515.0,
    "date": "1802-01-09",
    "diary": false,
    "specialty": {
@@ -173,7 +173,7 @@
    "place": "草加",
    "old_name": "草加宿",
    "kind": "宿泊地",
-   "km": 3529.8,
+   "km": 3534.0,
    "date": "1802-01-09",
    "diary": true,
    "specialty": {
@@ -212,7 +212,7 @@
    "place": "深川黒江町",
    "old_name": "深川黒江町",
    "kind": "終点",
-   "km": 3550.3,
+   "km": 3554.4,
    "date": "1802-01-10",
    "diary": true,
    "specialty": {

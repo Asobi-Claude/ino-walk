@@ -12,7 +12,7 @@
    "place": "三島",
    "old_name": "三島駅",
    "kind": "宿泊地",
-   "km": 494.2,
+   "km": 494.3,
    "date": "1801-07-10",
    "diary": true,
    "specialty": {
@@ -55,16 +55,18 @@
    "place": "箱根",
    "old_name": "箱根宿",
    "kind": "宿泊地",
-   "km": 513.7,
+   "km": 513.8,
    "date": "1801-07-11",
    "diary": true,
    "specialty": {
-    "title": "",
-    "era": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "箱根の寄木細工",
+    "era": "現在",
+    "sub": "箱根町の伝統工芸",
+    "body": "箱根町の産業として、観光や温泉のほかに、伝統工芸の寄木細工が挙げられます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/箱根町"
+    ],
+    "checked": "合っている"
    },
    "episode": {
     "title": "山本屋喜右衛門方に泊まる",
@@ -96,7 +98,7 @@
    "place": "小田原",
    "old_name": "小田原城下",
    "kind": "宿泊地",
-   "km": 529.7,
+   "km": 529.8,
    "date": "1801-07-12",
    "diary": true,
    "specialty": {
@@ -139,7 +141,7 @@
    "place": "平塚",
    "old_name": "平塚宿",
    "kind": "宿泊地",
-   "km": 550.8,
+   "km": 551.0,
    "date": "1801-07-13",
    "diary": true,
    "specialty": {
@@ -180,7 +182,7 @@
    "place": "戸塚",
    "old_name": "戸塚宿",
    "kind": "宿泊地",
-   "km": 572.5,
+   "km": 572.6,
    "date": "1801-07-14",
    "diary": true,
    "specialty": {
@@ -221,7 +223,7 @@
    "place": "川崎",
    "old_name": "川崎宿",
    "kind": "宿泊地",
-   "km": 598.7,
+   "km": 598.8,
    "date": "1801-07-15",
    "diary": true,
    "specialty": {
@@ -260,7 +262,7 @@
    "place": "品川",
    "old_name": "品川",
    "kind": "通過点",
-   "km": 610.6,
+   "km": 610.7,
    "date": "1801-07-16",
    "diary": false,
    "specialty": {
@@ -284,7 +286,7 @@
    "place": "深川黒江町",
    "old_name": "深川黒江町",
    "kind": "宿泊地",
-   "km": 621.2,
+   "km": 621.3,
    "date": "1801-07-16",
    "diary": true,
    "specialty": {
@@ -330,7 +332,7 @@
    "place": "船橋",
    "old_name": "船橋",
    "kind": "通過点",
-   "km": 641.5,
+   "km": 641.6,
    "date": "1801-07-29",
    "diary": false,
    "specialty": {
@@ -356,7 +358,7 @@
    "place": "検見川",
    "old_name": "検見川村",
    "kind": "宿泊地",
-   "km": 666.2,
+   "km": 666.3,
    "date": "1801-07-30",
    "diary": true,
    "specialty": {
@@ -395,7 +397,7 @@
    "place": "五井",
    "old_name": "五井村",
    "kind": "宿泊地",
-   "km": 686.1,
+   "km": 686.2,
    "date": "1801-07-31",
    "diary": true,
    "specialty": {
@@ -438,7 +440,7 @@
    "place": "中島",
    "old_name": "中島村",
    "kind": "宿泊地",
-   "km": 709.2,
+   "km": 709.3,
    "date": "1801-08-01",
    "diary": true,
    "specialty": {
@@ -479,7 +481,7 @@
    "place": "富津",
    "old_name": "富津村",
    "kind": "宿泊地",
-   "km": 732.1,
+   "km": 732.2,
    "date": "1801-08-03",
    "diary": true,
    "specialty": {
@@ -520,7 +522,7 @@
    "place": "湊",
    "old_name": "湊村天神山",
    "kind": "宿泊地",
-   "km": 748.0,
+   "km": 748.1,
    "date": "1801-08-04",
    "diary": true,
    "specialty": {
@@ -561,7 +563,7 @@
    "place": "吉浜",
    "old_name": "吉浜村",
    "kind": "宿泊地",
-   "km": 766.0,
+   "km": 766.1,
    "date": "1801-08-06",
    "diary": true,
    "specialty": {
@@ -600,7 +602,7 @@
    "place": "岡本",
    "old_name": "岡本村",
    "kind": "宿泊地",
-   "km": 780.7,
+   "km": 780.8,
    "date": "1801-08-08",
    "diary": true,
    "specialty": {
@@ -639,7 +641,7 @@
    "place": "洲崎",
    "old_name": "洲崎村",
    "kind": "宿泊地",
-   "km": 799.5,
+   "km": 799.7,
    "date": "1801-08-10",
    "diary": true,
    "specialty": {
@@ -680,7 +682,7 @@
    "place": "滝口",
    "old_name": "滝口村",
    "kind": "宿泊地",
-   "km": 816.4,
+   "km": 816.5,
    "date": "1801-08-14",
    "diary": true,
    "specialty": {
@@ -721,7 +723,7 @@
    "place": "北朝夷",
    "old_name": "北朝夷村",
    "kind": "宿泊地",
-   "km": 833.8,
+   "km": 833.9,
    "date": "1801-08-15",
    "diary": true,
    "specialty": {
@@ -762,7 +764,7 @@
    "place": "江見",
    "old_name": "江見村",
    "kind": "宿泊地",
-   "km": 850.5,
+   "km": 850.6,
    "date": "1801-08-16",
    "diary": true,
    "specialty": {
@@ -803,7 +805,7 @@
    "place": "天津",
    "old_name": "天津村",
    "kind": "宿泊地",
-   "km": 869.8,
+   "km": 869.9,
    "date": "1801-08-17",
    "diary": true,
    "specialty": {
@@ -842,7 +844,7 @@
    "place": "興津",
    "old_name": "興津村",
    "kind": "宿泊地",
-   "km": 883.8,
+   "km": 883.9,
    "date": "1801-08-18",
    "diary": true,
    "specialty": {
@@ -883,7 +885,7 @@
    "place": "岩和田",
    "old_name": "岩和田村",
    "kind": "宿泊地",
-   "km": 903.4,
+   "km": 903.6,
    "date": "1801-08-20",
    "diary": true,
    "specialty": {
@@ -922,7 +924,7 @@
    "place": "小浜",
    "old_name": "小浜村",
    "kind": "宿泊地",
-   "km": 917.2,
+   "km": 917.3,
    "date": "1801-08-21",
    "diary": true,
    "specialty": {
@@ -938,7 +940,7 @@
    "episode": {
     "title": "小浜に泊まる",
     "sub": "享和元年7月13日(1801年8月21日)、前の宿は岩和田",
-    "body": "享和元年7月13日(1801年8月21日)、測量隊は岩和田を発って小浜村に着きました。位置は推定(今のいすみ市岬町あたり)。",
+    "body": "享和元年7月13日(1801年8月21日)、測量隊は岩和田を発って小浜村に着きました。いすみ市はInoPedia確認。市内の位置は推定(岬町あたり)。",
     "sources": [
      "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
      "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
@@ -965,7 +967,7 @@
    "place": "中里",
    "old_name": "中里村",
    "kind": "宿泊地",
-   "km": 935.6,
+   "km": 935.8,
    "date": "1801-08-22",
    "diary": true,
    "specialty": {
@@ -1008,7 +1010,7 @@
    "place": "本須賀",
    "old_name": "本須賀村",
    "kind": "宿泊地",
-   "km": 953.3,
+   "km": 953.4,
    "date": "1801-08-23",
    "diary": true,
    "specialty": {
@@ -1047,7 +1049,7 @@
    "place": "井戸野",
    "old_name": "井戸野村",
    "kind": "宿泊地",
-   "km": 980.0,
+   "km": 980.1,
    "date": "1801-08-25",
    "diary": true,
    "specialty": {
@@ -1088,7 +1090,7 @@
    "place": "飯沼",
    "old_name": "飯沼村東町",
    "kind": "宿泊地",
-   "km": 1005.1,
+   "km": 1005.2,
    "date": "1801-08-26",
    "diary": true,
    "specialty": {
@@ -1131,7 +1133,7 @@
    "place": "矢田部",
    "old_name": "矢田部村",
    "kind": "宿泊地",
-   "km": 1019.1,
+   "km": 1019.2,
    "date": "1801-09-04",
    "diary": true,
    "specialty": {
@@ -1170,7 +1172,7 @@
    "place": "国末",
    "old_name": "国末村",
    "kind": "宿泊地",
-   "km": 1044.8,
+   "km": 1044.9,
    "date": "1801-09-05",
    "diary": true,
    "specialty": {

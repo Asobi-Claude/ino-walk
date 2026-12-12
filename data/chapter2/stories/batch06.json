@@ -12,7 +12,7 @@
    "place": "鬼柳",
    "old_name": "鬼柳",
    "kind": "通過点",
-   "km": 2973.7,
+   "km": 2977.9,
    "date": "1801-12-23",
    "diary": false,
    "specialty": {
@@ -38,7 +38,7 @@
    "place": "金ケ崎",
    "old_name": "金ケ崎",
    "kind": "通過点",
-   "km": 2986.9,
+   "km": 2991.1,
    "date": "1801-12-23",
    "diary": false,
    "specialty": {
@@ -64,7 +64,7 @@
    "place": "水沢",
    "old_name": "水沢宿",
    "kind": "宿泊地",
-   "km": 3003.1,
+   "km": 3007.3,
    "date": "1801-12-23",
    "diary": true,
    "specialty": {
@@ -110,7 +110,7 @@
    "place": "前沢",
    "old_name": "前沢",
    "kind": "通過点",
-   "km": 3017.6,
+   "km": 3021.8,
    "date": "1801-12-24",
    "diary": false,
    "specialty": {
@@ -137,7 +137,7 @@
    "place": "一関",
    "old_name": "一関町",
    "kind": "宿泊地",
-   "km": 3032.1,
+   "km": 3036.3,
    "date": "1801-12-24",
    "diary": true,
    "specialty": {
@@ -180,7 +180,7 @@
    "place": "金成",
    "old_name": "金成",
    "kind": "通過点",
-   "km": 3050.6,
+   "km": 3054.7,
    "date": "1801-12-25",
    "diary": false,
    "specialty": {
@@ -206,7 +206,7 @@
    "place": "築館",
    "old_name": "築館",
    "kind": "宿泊地",
-   "km": 3064.9,
+   "km": 3069.1,
    "date": "1801-12-25",
    "diary": true,
    "specialty": {
@@ -250,7 +250,7 @@
    "place": "高清水",
    "old_name": "高清水",
    "kind": "通過点",
-   "km": 3075.7,
+   "km": 3079.9,
    "date": "1801-12-26",
    "diary": false,
    "specialty": {
@@ -276,7 +276,7 @@
    "place": "古川",
    "old_name": "古川",
    "kind": "通過点",
-   "km": 3088.9,
+   "km": 3093.1,
    "date": "1801-12-26",
    "diary": false,
    "specialty": {
@@ -302,7 +302,7 @@
    "place": "吉岡",
    "old_name": "吉岡",
    "kind": "宿泊地",
-   "km": 3111.3,
+   "km": 3115.5,
    "date": "1801-12-26",
    "diary": true,
    "specialty": {
@@ -339,7 +339,7 @@
    "place": "七北田",
    "old_name": "七北田",
    "kind": "通過点",
-   "km": 3127.6,
+   "km": 3131.8,
    "date": "1801-12-27",
    "diary": false,
    "specialty": {
@@ -366,7 +366,7 @@
    "place": "仙台",
    "old_name": "仙台城下",
    "kind": "宿泊地",
-   "km": 3138.2,
+   "km": 3142.3,
    "date": "1801-12-27",
    "diary": true,
    "specialty": {
@@ -410,7 +410,7 @@
    "place": "岩沼",
    "old_name": "岩沼",
    "kind": "通過点",
-   "km": 3156.9,
+   "km": 3161.0,
    "date": "1801-12-29",
    "diary": false,
    "specialty": {
@@ -437,7 +437,7 @@
    "place": "大河原",
    "old_name": "大河原",
    "kind": "宿泊地",
-   "km": 3177.8,
+   "km": 3182.0,
    "date": "1801-12-29",
    "diary": true,
    "specialty": {
@@ -481,7 +481,7 @@
    "place": "白石",
    "old_name": "白石",
    "kind": "通過点",
-   "km": 3195.6,
+   "km": 3199.7,
    "date": "1801-12-30",
    "diary": false,
    "specialty": {
@@ -508,7 +508,7 @@
    "place": "越河",
    "old_name": "越河宿",
    "kind": "宿泊地",
-   "km": 3209.7,
+   "km": 3213.9,
    "date": "1801-12-30",
    "diary": true,
    "specialty": {
@@ -553,7 +553,7 @@
    "place": "桑折",
    "old_name": "桑折",
    "kind": "通過点",
-   "km": 3223.8,
+   "km": 3228.0,
    "date": "1801-12-31",
    "diary": false,
    "specialty": {
@@ -579,7 +579,7 @@
    "place": "福島",
    "old_name": "福島城下",
    "kind": "宿泊地",
-   "km": 3237.2,
+   "km": 3241.3,
    "date": "1801-12-31",
    "diary": true,
    "specialty": {
@@ -618,7 +618,7 @@
    "place": "二本松",
    "old_name": "二本松",
    "kind": "通過点",
-   "km": 3263.6,
+   "km": 3267.8,
    "date": "1802-01-01",
    "diary": false,
    "specialty": {
@@ -647,7 +647,7 @@
    "place": "本宮",
    "old_name": "本宮",
    "kind": "宿泊地",
-   "km": 3273.8,
+   "km": 3277.9,
    "date": "1802-01-01",
    "diary": true,
    "specialty": {
@@ -694,7 +694,7 @@
    "place": "郡山",
    "old_name": "郡山",
    "kind": "通過点",
-   "km": 3289.3,
+   "km": 3293.5,
    "date": "1802-01-02",
    "diary": false,
    "specialty": {
@@ -720,7 +720,7 @@
    "place": "須賀川",
    "old_name": "須賀川",
    "kind": "宿泊地",
-   "km": 3302.7,
+   "km": 3306.9,
    "date": "1802-01-02",
    "diary": true,
    "specialty": {
@@ -763,7 +763,7 @@
    "place": "矢吹",
    "old_name": "矢吹",
    "kind": "通過点",
-   "km": 3315.0,
+   "km": 3319.2,
    "date": "1802-01-03",
    "diary": false,
    "specialty": {
@@ -791,7 +791,7 @@
    "place": "白河",
    "old_name": "白河城下",
    "kind": "宿泊地",
-   "km": 3332.0,
+   "km": 3336.2,
    "date": "1802-01-03",
    "diary": true,
    "specialty": {
@@ -834,7 +834,7 @@
    "place": "芦野",
    "old_name": "芦野",
    "kind": "通過点",
-   "km": 3351.5,
+   "km": 3355.7,
    "date": "1802-01-04",
    "diary": false,
    "specialty": {
@@ -860,7 +860,7 @@
    "place": "鍋掛",
    "old_name": "鍋掛",
    "kind": "宿泊地",
-   "km": 3365.9,
+   "km": 3370.0,
    "date": "1802-01-04",
    "diary": true,
    "specialty": {
@@ -899,7 +899,7 @@
    "place": "大田原",
    "old_name": "大田原",
    "kind": "通過点",
-   "km": 3377.8,
+   "km": 3381.9,
    "date": "1802-01-05",
    "diary": false,
    "specialty": {
@@ -926,7 +926,7 @@
    "place": "喜連川",
    "old_name": "喜連川宿",
    "kind": "宿泊地",
-   "km": 3397.7,
+   "km": 3401.9,
    "date": "1802-01-05",
    "diary": true,
    "specialty": {
@@ -972,7 +972,7 @@
    "place": "氏家",
    "old_name": "氏家",
    "kind": "通過点",
-   "km": 3409.5,
+   "km": 3413.7,
    "date": "1802-01-06",
    "diary": false,
    "specialty": {
@@ -998,7 +998,7 @@
    "place": "宇都宮",
    "old_name": "宇都宮",
    "kind": "通過点",
-   "km": 3430.1,
+   "km": 3434.3,
    "date": "1802-01-06",
    "diary": false,
    "specialty": {

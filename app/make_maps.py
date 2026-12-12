@@ -1,4 +1,4 @@
-# 塗った絵地図をアプリ用にする: maps/chapter1/{large,mid}/<id>_painted.png があるものだけ、
+# 塗った絵地図をアプリ用にする: maps/chapter{1,2}/{large,mid}/<id>_painted.png があるものだけ、
 # スマホ向けに縮めた WebP(app/maps/<id>.webp)と座標の JSON(app/maps/<id>.json)を作り、図の一覧 app/maps/index.json を書く。
 # 塗った絵が増えたら、もう一度実行する:  python -X utf8 app/make_maps.py
 # 小図(日本全体)は maps/chapter1/small/small_painted.png から作る(色あわせ・境目なじませは要らない。1枚だけ)。元の *_painted.png は書きかえない。
@@ -132,7 +132,7 @@ def seams(tiles):
 
 index = {'small': [], 'mid': [], 'large': []}
 for level in ('mid', 'large'):
-    painted = sorted((ROOT / 'maps' / 'chapter1' / level).glob('*_painted.png'))
+    painted = sorted(p for ch in ('chapter1', 'chapter2') for p in (ROOT / 'maps' / ch / level).glob('*_painted.png'))  # 章ごとの絵を全部。無い章は飛ばす
     if not painted:
         continue
     metas = {p.name.removesuffix('_painted.png'): json.loads((p.parent / f"{p.name.removesuffix('_painted.png')}.json").read_text(encoding='utf8')) for p in painted}

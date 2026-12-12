@@ -12,7 +12,7 @@
    "place": "汲上",
    "old_name": "汲上村",
    "kind": "宿泊地",
-   "km": 1068.1,
+   "km": 1068.2,
    "date": "1801-09-06",
    "diary": true,
    "specialty": {
@@ -53,7 +53,7 @@
    "place": "成田",
    "old_name": "成田村",
    "kind": "宿泊地",
-   "km": 1088.0,
+   "km": 1088.1,
    "date": "1801-09-07",
    "diary": true,
    "specialty": {
@@ -94,7 +94,7 @@
    "place": "村松",
    "old_name": "村松村",
    "kind": "宿泊地",
-   "km": 1112.5,
+   "km": 1112.6,
    "date": "1801-09-08",
    "diary": true,
    "specialty": {
@@ -137,7 +137,7 @@
    "place": "会瀬",
    "old_name": "会瀬村",
    "kind": "宿泊地",
-   "km": 1130.5,
+   "km": 1130.6,
    "date": "1801-09-09",
    "diary": true,
    "specialty": {
@@ -176,7 +176,7 @@
    "place": "足洗",
    "old_name": "足洗村",
    "kind": "宿泊地",
-   "km": 1166.7,
+   "km": 1166.8,
    "date": "1801-09-10",
    "diary": true,
    "specialty": {
@@ -215,7 +215,7 @@
    "place": "小名浜米野",
    "old_name": "小名浜米野村",
    "kind": "宿泊地",
-   "km": 1191.7,
+   "km": 1191.8,
    "date": "1801-09-12",
    "diary": true,
    "specialty": {
@@ -256,7 +256,7 @@
    "place": "四倉",
    "old_name": "四倉村",
    "kind": "宿泊地",
-   "km": 1217.7,
+   "km": 1217.9,
    "date": "1801-09-15",
    "diary": true,
    "specialty": {
@@ -295,7 +295,7 @@
    "place": "下北迫",
    "old_name": "下北迫村",
    "kind": "宿泊地",
-   "km": 1239.9,
+   "km": 1240.0,
    "date": "1801-09-17",
    "diary": true,
    "specialty": {
@@ -336,7 +336,7 @@
    "place": "小浜",
    "old_name": "小浜村",
    "kind": "宿泊地",
-   "km": 1254.4,
+   "km": 1254.5,
    "date": "1801-09-18",
    "diary": true,
    "specialty": {
@@ -377,7 +377,7 @@
    "place": "受戸",
    "old_name": "受戸村",
    "kind": "宿泊地",
-   "km": 1279.4,
+   "km": 1279.5,
    "date": "1801-09-19",
    "diary": true,
    "specialty": {
@@ -420,7 +420,7 @@
    "place": "塚原",
    "old_name": "塚原村",
    "kind": "宿泊地",
-   "km": 1308.8,
+   "km": 1308.9,
    "date": "1801-09-20",
    "diary": true,
    "specialty": {
@@ -459,7 +459,7 @@
    "place": "烏崎",
    "old_name": "烏崎村",
    "kind": "宿泊地",
-   "km": 1337.3,
+   "km": 1337.4,
    "date": "1801-09-21",
    "diary": true,
    "specialty": {
@@ -498,7 +498,7 @@
    "place": "原釜",
    "old_name": "原釜村",
    "kind": "宿泊地",
-   "km": 1358.0,
+   "km": 1358.1,
    "date": "1801-09-23",
    "diary": true,
    "specialty": {
@@ -541,7 +541,7 @@
    "place": "新地",
    "old_name": "新地",
    "kind": "通過点",
-   "km": 1368.0,
+   "km": 1368.1,
    "date": "1801-09-24",
    "diary": false,
    "specialty": {
@@ -565,7 +565,7 @@
    "place": "吉田浜",
    "old_name": "吉田浜",
    "kind": "宿泊地",
-   "km": 1389.6,
+   "km": 1389.7,
    "date": "1801-09-24",
    "diary": true,
    "specialty": {
@@ -608,16 +608,18 @@
    "place": "閖上浜",
    "old_name": "閖上浜",
    "kind": "宿泊地",
-   "km": 1414.0,
+   "km": 1414.1,
    "date": "1801-09-25",
    "diary": true,
    "specialty": {
-    "title": "",
-    "era": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "閖上の赤貝と焼き鰈",
+    "era": "現在",
+    "sub": "閖上港の海の幸",
+    "body": "名取市の閖上港では、ヒラメ、赤貝、シャコエビなどの海産物が水揚げされます。名産・特産に挙げられる焼き鰈は、その昔、閖上で採れた鰈に塩をふって焼き、日持ちのする状態にして仙台方面へ出荷したものだといいます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/名取市"
+    ],
+    "checked": "合っている"
    },
    "episode": {
     "title": "金右衛門方に泊まる",
@@ -649,7 +651,7 @@
    "place": "蒲生",
    "old_name": "蒲生村",
    "kind": "宿泊地",
-   "km": 1427.2,
+   "km": 1427.3,
    "date": "1801-09-27",
    "diary": true,
    "specialty": {
@@ -688,7 +690,7 @@
    "place": "松島",
    "old_name": "松島",
    "kind": "宿泊地",
-   "km": 1447.2,
+   "km": 1447.3,
    "date": "1801-09-29",
    "diary": true,
    "specialty": {
@@ -731,7 +733,7 @@
    "place": "大塚浜",
    "old_name": "大塚浜",
    "kind": "宿泊地",
-   "km": 1459.6,
+   "km": 1459.8,
    "date": "1801-10-01",
    "diary": true,
    "specialty": {
@@ -770,7 +772,7 @@
    "place": "門脇",
    "old_name": "門脇村",
    "kind": "宿泊地",
-   "km": 1481.9,
+   "km": 1482.0,
    "date": "1801-10-04",
    "diary": true,
    "specialty": {
@@ -811,7 +813,7 @@
    "place": "桃浦",
    "old_name": "桃浦",
    "kind": "宿泊地",
-   "km": 1498.1,
+   "km": 1498.2,
    "date": "1801-10-06",
    "diary": true,
    "specialty": {
@@ -852,7 +854,7 @@
    "place": "狐崎浜",
    "old_name": "狐崎浜",
    "kind": "宿泊地",
-   "km": 1512.4,
+   "km": 1512.6,
    "date": "1801-10-07",
    "diary": true,
    "specialty": {
@@ -891,7 +893,7 @@
    "place": "小渕浦",
    "old_name": "小渕浦",
    "kind": "宿泊地",
-   "km": 1524.3,
+   "km": 1524.4,
    "date": "1801-10-08",
    "diary": true,
    "specialty": {
@@ -930,7 +932,7 @@
    "place": "新山浜",
    "old_name": "新山浜",
    "kind": "宿泊地",
-   "km": 1539.0,
+   "km": 1539.1,
    "date": "1801-10-11",
    "diary": true,
    "specialty": {
@@ -969,7 +971,7 @@
    "place": "鮫浦",
    "old_name": "鮫浦",
    "kind": "宿泊地",
-   "km": 1555.0,
+   "km": 1555.1,
    "date": "1801-10-12",
    "diary": true,
    "specialty": {
@@ -1008,7 +1010,7 @@
    "place": "女川浜",
    "old_name": "女川浜",
    "kind": "宿泊地",
-   "km": 1572.9,
+   "km": 1573.0,
    "date": "1801-10-14",
    "diary": true,
    "specialty": {
@@ -1051,7 +1053,7 @@
    "place": "分浜",
    "old_name": "分浜",
    "kind": "宿泊地",
-   "km": 1584.9,
+   "km": 1585.0,
    "date": "1801-10-15",
    "diary": true,
    "specialty": {
@@ -1090,7 +1092,7 @@
    "place": "大須浜",
    "old_name": "大須浜",
    "kind": "宿泊地",
-   "km": 1602.0,
+   "km": 1602.2,
    "date": "1801-10-16",
    "diary": true,
    "specialty": {
@@ -1129,7 +1131,7 @@
    "place": "長面浜",
    "old_name": "長面浜",
    "kind": "宿泊地",
-   "km": 1624.7,
+   "km": 1624.2,
    "date": "1801-10-17",
    "diary": true,
    "specialty": {
@@ -1168,7 +1170,7 @@
    "place": "水戸辺",
    "old_name": "水戸辺村",
    "kind": "宿泊地",
-   "km": 1660.1,
+   "km": 1661.6,
    "date": "1801-10-19",
    "diary": true,
    "specialty": {

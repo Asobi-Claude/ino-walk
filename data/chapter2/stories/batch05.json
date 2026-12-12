@@ -12,7 +12,7 @@
    "place": "易国間",
    "old_name": "異国間村",
    "kind": "宿泊地",
-   "km": 2303.1,
+   "km": 2304.6,
    "date": "1801-11-24",
    "diary": true,
    "specialty": {
@@ -51,7 +51,7 @@
    "place": "佐井",
    "old_name": "佐井村",
    "kind": "宿泊地",
-   "km": 2333.4,
+   "km": 2334.9,
    "date": "1801-11-25",
    "diary": true,
    "specialty": {
@@ -94,16 +94,18 @@
    "place": "下風呂",
    "old_name": "下風呂村",
    "kind": "宿泊地",
-   "km": 2368.4,
+   "km": 2369.9,
    "date": "1801-11-26",
    "diary": true,
    "specialty": {
-    "title": "",
-    "era": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "風間浦のアンコウ",
+    "era": "現在",
+    "sub": "急峻な海底地形の好漁場",
+    "body": "風間浦村の付近は海底地形が急峻で、アンコウの好漁場となっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/風間浦村"
+    ],
+    "checked": "合っている"
    },
    "episode": {
     "title": "長右衛門方に泊まる",
@@ -135,7 +137,7 @@
    "place": "大畑",
    "old_name": "大畑村",
    "kind": "宿泊地",
-   "km": 2393.9,
+   "km": 2395.4,
    "date": "1801-11-27",
    "diary": true,
    "specialty": {
@@ -174,7 +176,7 @@
    "place": "田名部",
    "old_name": "田名部町",
    "kind": "宿泊地",
-   "km": 2422.6,
+   "km": 2424.1,
    "date": "1801-11-28",
    "diary": true,
    "specialty": {
@@ -215,7 +217,7 @@
    "place": "有畑",
    "old_name": "有畑村",
    "kind": "宿泊地",
-   "km": 2446.1,
+   "km": 2447.6,
    "date": "1801-11-30",
    "diary": true,
    "specialty": {
@@ -258,7 +260,7 @@
    "place": "有戸",
    "old_name": "有戸村",
    "kind": "宿泊地",
-   "km": 2472.4,
+   "km": 2473.9,
    "date": "1801-12-01",
    "diary": true,
    "specialty": {
@@ -299,7 +301,7 @@
    "place": "小湊",
    "old_name": "小湊村",
    "kind": "宿泊地",
-   "km": 2500.0,
+   "km": 2501.5,
    "date": "1801-12-03",
    "diary": true,
    "specialty": {
@@ -344,7 +346,7 @@
    "place": "野内",
    "old_name": "野内村",
    "kind": "宿泊地",
-   "km": 2518.7,
+   "km": 2522.8,
    "date": "1801-12-04",
    "diary": true,
    "specialty": {
@@ -385,7 +387,7 @@
    "place": "蟹田",
    "old_name": "蟹田村",
    "kind": "宿泊地",
-   "km": 2553.4,
+   "km": 2557.6,
    "date": "1801-12-06",
    "diary": true,
    "specialty": {
@@ -422,7 +424,7 @@
    "place": "袰月",
    "old_name": "母衣月村",
    "kind": "宿泊地",
-   "km": 2580.4,
+   "km": 2584.6,
    "date": "1801-12-07",
    "diary": true,
    "specialty": {
@@ -462,7 +464,7 @@
    "place": "三厩",
    "old_name": "三厩村",
    "kind": "宿泊地",
-   "km": 2597.3,
+   "km": 2601.5,
    "date": "1801-12-08",
    "diary": true,
    "specialty": {
@@ -508,7 +510,7 @@
    "place": "平舘",
    "old_name": "平館村",
    "kind": "宿泊地",
-   "km": 2634.6,
+   "km": 2638.7,
    "date": "1801-12-10",
    "diary": true,
    "specialty": {
@@ -555,7 +557,7 @@
    "place": "蓬田",
    "old_name": "蓬田",
    "kind": "通過点",
-   "km": 2649.4,
+   "km": 2653.5,
    "date": "1801-12-11",
    "diary": false,
    "specialty": {
@@ -581,7 +583,7 @@
    "place": "青森",
    "old_name": "青森町",
    "kind": "宿泊地",
-   "km": 2669.6,
+   "km": 2673.8,
    "date": "1801-12-11",
    "diary": true,
    "specialty": {
@@ -628,7 +630,7 @@
    "place": "浅虫",
    "old_name": "浅虫",
    "kind": "通過点",
-   "km": 2685.4,
+   "km": 2689.5,
    "date": "1801-12-12",
    "diary": false,
    "specialty": {
@@ -654,7 +656,7 @@
    "place": "小湊",
    "old_name": "小湊",
    "kind": "通過点",
-   "km": 2697.7,
+   "km": 2701.9,
    "date": "1801-12-12",
    "diary": false,
    "specialty": {
@@ -681,7 +683,7 @@
    "place": "野辺地",
    "old_name": "野辺地町",
    "kind": "宿泊地",
-   "km": 2716.5,
+   "km": 2720.7,
    "date": "1801-12-12",
    "diary": true,
    "specialty": {
@@ -728,7 +730,7 @@
    "place": "七戸",
    "old_name": "七ノ戸宿",
    "kind": "宿泊地",
-   "km": 2733.1,
+   "km": 2737.2,
    "date": "1801-12-14",
    "diary": true,
    "specialty": {
@@ -773,7 +775,7 @@
    "place": "五戸",
    "old_name": "五ノ戸宿",
    "kind": "宿泊地",
-   "km": 2766.1,
+   "km": 2770.3,
    "date": "1801-12-16",
    "diary": true,
    "specialty": {
@@ -821,7 +823,7 @@
    "place": "三戸",
    "old_name": "三ノ戸宿",
    "kind": "宿泊地",
-   "km": 2790.1,
+   "km": 2794.3,
    "date": "1801-12-17",
    "diary": true,
    "specialty": {
@@ -865,7 +867,7 @@
    "place": "福岡",
    "old_name": "福岡",
    "kind": "通過点",
-   "km": 2807.1,
+   "km": 2811.3,
    "date": "1801-12-18",
    "diary": false,
    "specialty": {
@@ -891,7 +893,7 @@
    "place": "一戸",
    "old_name": "一ノ戸宿",
    "kind": "宿泊地",
-   "km": 2824.3,
+   "km": 2828.4,
    "date": "1801-12-18",
    "diary": true,
    "specialty": {
@@ -937,7 +939,7 @@
    "place": "小繋",
    "old_name": "小繋",
    "kind": "通過点",
-   "km": 2839.5,
+   "km": 2843.7,
    "date": "1801-12-19",
    "diary": false,
    "specialty": {
@@ -963,7 +965,7 @@
    "place": "沼宮内",
    "old_name": "沼宮内宿",
    "kind": "宿泊地",
-   "km": 2863.1,
+   "km": 2867.2,
    "date": "1801-12-19",
    "diary": true,
    "specialty": {
@@ -1008,7 +1010,7 @@
    "place": "渋民",
    "old_name": "渋民",
    "kind": "通過点",
-   "km": 2888.6,
+   "km": 2892.8,
    "date": "1801-12-20",
    "diary": false,
    "specialty": {
@@ -1034,7 +1036,7 @@
    "place": "盛岡",
    "old_name": "盛岡城下",
    "kind": "宿泊地",
-   "km": 2909.6,
+   "km": 2913.7,
    "date": "1801-12-20",
    "diary": true,
    "specialty": {
@@ -1080,7 +1082,7 @@
    "place": "日詰",
    "old_name": "日詰",
    "kind": "通過点",
-   "km": 2928.3,
+   "km": 2932.5,
    "date": "1801-12-22",
    "diary": false,
    "specialty": {
@@ -1107,7 +1109,7 @@
    "place": "石鳥谷",
    "old_name": "石鳥谷",
    "kind": "通過点",
-   "km": 2946.7,
+   "km": 2950.9,
    "date": "1801-12-22",
    "diary": false,
    "specialty": {
@@ -1133,7 +1135,7 @@
    "place": "花巻",
    "old_name": "花巻宿",
    "kind": "宿泊地",
-   "km": 2958.3,
+   "km": 2962.5,
    "date": "1801-12-22",
    "diary": true,
    "specialty": {

@@ -247,7 +247,7 @@
    "place": "上宮田",
    "old_name": "上宮田村",
    "kind": "宿泊地",
-   "km": 105.6,
+   "km": 100.5,
    "date": "1801-05-26",
    "diary": true,
    "specialty": {
@@ -288,7 +288,7 @@
    "place": "佐島",
    "old_name": "佐島村",
    "kind": "宿泊地",
-   "km": 121.9,
+   "km": 122.0,
    "date": "1801-05-29",
    "diary": true,
    "specialty": {
@@ -327,16 +327,18 @@
    "place": "小坪",
    "old_name": "小坪村",
    "kind": "宿泊地",
-   "km": 135.0,
+   "km": 135.1,
    "date": "1801-06-01",
    "diary": true,
    "specialty": {
-    "title": "",
-    "era": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "小坪のアカモクとシラス",
+    "era": "現在",
+    "sub": "漁港のある逗子の名産品",
+    "body": "逗子市の名産品・土産物として、キャベツウニ、アカモク、シラスなどが挙げられます。市内には小坪漁港があります。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/逗子市"
+    ],
+    "checked": "合っている"
    },
    "episode": {
     "title": "年寄十郎右衛門方に泊まる",
@@ -368,7 +370,7 @@
    "place": "江ノ島",
    "old_name": "江ノ島",
    "kind": "宿泊地",
-   "km": 145.4,
+   "km": 145.5,
    "date": "1801-06-02",
    "diary": true,
    "specialty": {
@@ -411,7 +413,7 @@
    "place": "茅ヶ崎",
    "old_name": "茅ヶ崎村南郷",
    "kind": "宿泊地",
-   "km": 156.3,
+   "km": 156.4,
    "date": "1801-06-03",
    "diary": true,
    "specialty": {
@@ -452,7 +454,7 @@
    "place": "山西",
    "old_name": "山西村",
    "kind": "宿泊地",
-   "km": 172.4,
+   "km": 172.5,
    "date": "1801-06-04",
    "diary": true,
    "specialty": {
@@ -491,7 +493,7 @@
    "place": "根府川",
    "old_name": "根府川村",
    "kind": "宿泊地",
-   "km": 192.1,
+   "km": 192.2,
    "date": "1801-06-05",
    "diary": true,
    "specialty": {
@@ -530,7 +532,7 @@
    "place": "吉浜",
    "old_name": "吉浜村",
    "kind": "宿泊地",
-   "km": 206.4,
+   "km": 206.5,
    "date": "1801-06-06",
    "diary": true,
    "specialty": {
@@ -573,7 +575,7 @@
    "place": "熱海",
    "old_name": "熱海村",
    "kind": "宿泊地",
-   "km": 220.8,
+   "km": 220.9,
    "date": "1801-06-07",
    "diary": true,
    "specialty": {
@@ -614,7 +616,7 @@
    "place": "和田",
    "old_name": "和田村",
    "kind": "宿泊地",
-   "km": 242.0,
+   "km": 242.1,
    "date": "1801-06-15",
    "diary": true,
    "specialty": {
@@ -653,7 +655,7 @@
    "place": "八幡野",
    "old_name": "八幡野村",
    "kind": "宿泊地",
-   "km": 259.1,
+   "km": 259.2,
    "date": "1801-06-16",
    "diary": true,
    "specialty": {
@@ -692,7 +694,7 @@
    "place": "大川",
    "old_name": "大川村",
    "kind": "宿泊地",
-   "km": 272.3,
+   "km": 272.4,
    "date": "1801-06-18",
    "diary": true,
    "specialty": {
@@ -733,7 +735,7 @@
    "place": "白田",
    "old_name": "白田村",
    "kind": "通過点",
-   "km": 292.1,
+   "km": 292.2,
    "date": "1801-06-19",
    "diary": true,
    "specialty": {
@@ -757,16 +759,18 @@
    "place": "稲取",
    "old_name": "稲取村",
    "kind": "宿泊地",
-   "km": 303.9,
+   "km": 304.0,
    "date": "1801-06-19",
    "diary": true,
    "specialty": {
-    "title": "",
-    "era": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "稲取の雛のつるし飾り",
+    "era": "現在",
+    "sub": "初節句に吊す細工物",
+    "body": "東伊豆町の稲取では「雛のつるし飾りまつり」が開かれます。つるし飾りは、長女の初節句に、雛壇の両脇に無病息災や良縁を祈願して細工を吊すものです。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/東伊豆町"
+    ],
+    "checked": "合っている"
    },
    "episode": {
     "title": "名主善四郎方に泊まる",
@@ -798,7 +802,7 @@
    "place": "浜",
    "old_name": "浜村",
    "kind": "宿泊地",
-   "km": 315.6,
+   "km": 315.7,
    "date": "1801-06-20",
    "diary": true,
    "specialty": {
@@ -841,7 +845,7 @@
    "place": "下田",
    "old_name": "下田町",
    "kind": "宿泊地",
-   "km": 336.6,
+   "km": 336.7,
    "date": "1801-06-23",
    "diary": true,
    "specialty": {
@@ -884,7 +888,7 @@
    "place": "長津呂",
    "old_name": "長津呂村",
    "kind": "宿泊地",
-   "km": 354.5,
+   "km": 354.6,
    "date": "1801-06-29",
    "diary": true,
    "specialty": {
@@ -925,7 +929,7 @@
    "place": "子浦",
    "old_name": "子浦村",
    "kind": "宿泊地",
-   "km": 371.1,
+   "km": 371.2,
    "date": "1801-06-30",
    "diary": true,
    "specialty": {
@@ -966,16 +970,18 @@
    "place": "岩地",
    "old_name": "岩地村",
    "kind": "宿泊地",
-   "km": 387.3,
+   "km": 387.4,
    "date": "1801-07-01",
    "diary": true,
    "specialty": {
-    "title": "",
-    "era": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "松崎の桜葉の塩漬け",
+    "era": "現在",
+    "sub": "桜餅に使われる地域資源",
+    "body": "松崎町の登録地域資源のひとつが「塩漬けのさくら葉」です。桜葉漬けとも呼ばれ、桜餅などに使われます。「かおり風景100選」にも松崎町の桜葉の塩漬けが選ばれています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/松崎町"
+    ],
+    "checked": "合っている"
    },
    "episode": {
     "title": "名主幾右衛門方に泊まる",
@@ -1007,7 +1013,7 @@
    "place": "井田子",
    "old_name": "井田子村",
    "kind": "宿泊地",
-   "km": 399.5,
+   "km": 399.7,
    "date": "1801-07-02",
    "diary": true,
    "specialty": {
@@ -1050,7 +1056,7 @@
    "place": "土肥",
    "old_name": "土肥村",
    "kind": "宿泊地",
-   "km": 424.9,
+   "km": 425.1,
    "date": "1801-07-05",
    "diary": true,
    "specialty": {
@@ -1093,16 +1099,18 @@
    "place": "戸田",
    "old_name": "戸田村",
    "kind": "宿泊地",
-   "km": 446.4,
+   "km": 446.5,
    "date": "1801-07-06",
    "diary": true,
    "specialty": {
-    "title": "",
-    "era": "",
-    "sub": "",
-    "body": "",
-    "sources": [],
-    "checked": "なし"
+    "title": "沼津のアジの開き",
+    "era": "現在",
+    "sub": "干物の生産で日本一の規模だった港町",
+    "body": "沼津市は沼津港を中心に水産業が盛んで、アジの開きの干物や雑節の生産は、市ごとの統計が廃止される2005年まで日本一の規模でした。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/沼津市"
+    ],
+    "checked": "合っている"
    },
    "episode": {
     "title": "名主弥兵衛方に泊まる",
@@ -1132,7 +1140,7 @@
    "place": "江梨",
    "old_name": "江梨村",
    "kind": "宿泊地",
-   "km": 464.0,
+   "km": 464.2,
    "date": "1801-07-07",
    "diary": true,
    "specialty": {
@@ -1171,7 +1179,7 @@
    "place": "口野",
    "old_name": "口野村",
    "kind": "宿泊地",
-   "km": 482.9,
+   "km": 483.0,
    "date": "1801-07-09",
    "diary": true,
    "specialty": {
