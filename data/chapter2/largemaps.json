@@ -1,0 +1,587 @@
+{
+ "note": "第2次測量の道(船の区間を除く、0.5kmごとに調べた点)を覆う大図の枠。画像の大きさは第1次と同じ(2048×1674px、1px 約 36.6m)。reused_from_chapter1 がある枠は第1次の枠をそのまま使い回す(新しく作らない。built は第1次で下絵を作ってあるか)。stays はその枠の宿泊地・出発・終点",
+ "count": 27,
+ "new": 14,
+ "reused": 13,
+ "frames": [
+  {
+   "id": "large-001",
+   "reused_from_chapter1": {
+    "id": "large-001",
+    "built": false
+   },
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 139.05,
+   "east": 139.95,
+   "south": 35.575164,
+   "north": 36.171192,
+   "km_on_route": 126,
+   "first_km": 0,
+   "stays": [
+    "深川黒江町",
+    "行徳",
+    "幸手",
+    "草加"
+   ]
+  },
+  {
+   "id": "large-027",
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 139.05,
+   "east": 139.95,
+   "south": 34.974667,
+   "north": 35.575164,
+   "km_on_route": 415,
+   "first_km": 16.5,
+   "stays": [
+    "川崎",
+    "保土ヶ谷",
+    "本郷",
+    "富岡",
+    "町屋",
+    "浦郷",
+    "横須賀",
+    "走水",
+    "西浦賀",
+    "上宮田",
+    "三崎",
+    "下宮田",
+    "佐島",
+    "小坪",
+    "江ノ島",
+    "茅ヶ崎",
+    "山西",
+    "根府川",
+    "吉浜",
+    "熱海",
+    "網代",
+    "小田原",
+    "平塚",
+    "戸塚",
+    "中島",
+    "木更津",
+    "富津",
+    "湊",
+    "金谷",
+    "勝山",
+    "岡本",
+    "那古"
+   ]
+  },
+  {
+   "id": "large-028",
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 139.05,
+   "east": 139.95,
+   "south": 34.369736,
+   "north": 34.974667,
+   "km_on_route": 79,
+   "first_km": 241.5,
+   "stays": [
+    "和田",
+    "八幡野",
+    "洲崎",
+    "滝口"
+   ]
+  },
+  {
+   "id": "large-029",
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 138.15,
+   "east": 139.05,
+   "south": 34.369736,
+   "north": 34.974667,
+   "km_on_route": 161,
+   "first_km": 271.5,
+   "stays": [
+    "大川",
+    "稲取",
+    "浜",
+    "白浜",
+    "須崎",
+    "下田",
+    "手石",
+    "長津呂",
+    "子浦",
+    "岩地",
+    "井田子",
+    "宇久須",
+    "土肥",
+    "戸田"
+   ]
+  },
+  {
+   "id": "large-030",
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 138.15,
+   "east": 139.05,
+   "south": 34.974667,
+   "north": 35.575164,
+   "km_on_route": 66,
+   "first_km": 449.5,
+   "stays": [
+    "江梨",
+    "久連",
+    "口野",
+    "三島",
+    "箱根"
+   ]
+  },
+  {
+   "id": "large-031",
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 139.95,
+   "east": 140.85,
+   "south": 35.575164,
+   "north": 36.171192,
+   "km_on_route": 148,
+   "first_km": 638.5,
+   "stays": [
+    "検見川",
+    "屋形",
+    "井戸野",
+    "飯沼",
+    "矢田部",
+    "国末",
+    "汲上"
+   ]
+  },
+  {
+   "id": "large-032",
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 139.95,
+   "east": 140.85,
+   "south": 34.974667,
+   "north": 35.575164,
+   "km_on_route": 144,
+   "first_km": 677,
+   "stays": [
+    "五井",
+    "江見",
+    "天津",
+    "興津",
+    "勝浦",
+    "岩和田",
+    "小浜",
+    "中里",
+    "本須賀"
+   ]
+  },
+  {
+   "id": "large-033",
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 139.95,
+   "east": 140.85,
+   "south": 34.369736,
+   "north": 34.974667,
+   "km_on_route": 2,
+   "first_km": 833.5,
+   "stays": [
+    "北朝夷"
+   ]
+  },
+  {
+   "id": "large-003",
+   "reused_from_chapter1": {
+    "id": "large-003",
+    "built": false
+   },
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 139.95,
+   "east": 140.85,
+   "south": 36.171192,
+   "north": 36.762721,
+   "km_on_route": 103.5,
+   "first_km": 1074,
+   "stays": [
+    "成田",
+    "村松",
+    "会瀬",
+    "喜連川"
+   ]
+  },
+  {
+   "id": "large-004",
+   "reused_from_chapter1": {
+    "id": "large-004",
+    "built": false
+   },
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 139.95,
+   "east": 140.85,
+   "south": 36.762721,
+   "north": 37.349723,
+   "km_on_route": 130.5,
+   "first_km": 1154.5,
+   "stays": [
+    "足洗",
+    "平潟",
+    "須賀川",
+    "白河",
+    "鍋掛"
+   ]
+  },
+  {
+   "id": "large-034",
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 140.85,
+   "east": 141.75,
+   "south": 36.762721,
+   "north": 37.349723,
+   "km_on_route": 69.5,
+   "first_km": 1187.5,
+   "stays": [
+    "小名浜米野",
+    "四倉",
+    "下北迫",
+    "小浜"
+   ]
+  },
+  {
+   "id": "large-035",
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 140.85,
+   "east": 141.75,
+   "south": 37.349723,
+   "north": 37.93217,
+   "km_on_route": 121.5,
+   "first_km": 1257,
+   "stays": [
+    "受戸",
+    "塚原",
+    "烏崎",
+    "原釜"
+   ]
+  },
+  {
+   "id": "large-007",
+   "reused_from_chapter1": {
+    "id": "large-007",
+    "built": false
+   },
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 140.85,
+   "east": 141.75,
+   "south": 37.93217,
+   "north": 38.51004,
+   "km_on_route": 269,
+   "first_km": 1378.5,
+   "stays": [
+    "吉田浜",
+    "閖上浜",
+    "荒浜",
+    "蒲生",
+    "塩釜",
+    "松島",
+    "大塚浜",
+    "門脇",
+    "桃浦",
+    "狐崎浜",
+    "小渕浦",
+    "鮎川浜",
+    "新山浜",
+    "鮫浦",
+    "野々浜",
+    "女川浜",
+    "分浜",
+    "吉岡",
+    "仙台"
+   ]
+  },
+  {
+   "id": "large-008",
+   "reused_from_chapter1": {
+    "id": "large-008",
+    "built": false
+   },
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 140.85,
+   "east": 141.75,
+   "south": 38.51004,
+   "north": 39.083308,
+   "km_on_route": 256.5,
+   "first_km": 1587,
+   "stays": [
+    "大須浜",
+    "長面浜",
+    "水戸辺",
+    "伊里前",
+    "平磯",
+    "気仙沼",
+    "小館",
+    "大沢浜",
+    "小友",
+    "門浜",
+    "一関",
+    "築館"
+   ]
+  },
+  {
+   "id": "large-036",
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 141.75,
+   "east": 142.65,
+   "south": 38.51004,
+   "north": 39.083308,
+   "km_on_route": 14.5,
+   "first_km": 1756,
+   "stays": [
+    "綾里"
+   ]
+  },
+  {
+   "id": "large-037",
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 141.75,
+   "east": 142.65,
+   "south": 39.083308,
+   "north": 39.651956,
+   "km_on_route": 129.5,
+   "first_km": 1770.5,
+   "stays": [
+    "越喜来",
+    "唐丹",
+    "釜石",
+    "大槌",
+    "山田",
+    "津軽石",
+    "宮古"
+   ]
+  },
+  {
+   "id": "large-038",
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 141.75,
+   "east": 142.65,
+   "south": 39.651956,
+   "north": 40.215965,
+   "km_on_route": 98.5,
+   "first_km": 1900,
+   "stays": [
+    "田老",
+    "小本",
+    "田野畑",
+    "黒崎",
+    "野田",
+    "久慈"
+   ]
+  },
+  {
+   "id": "large-039",
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 141.75,
+   "east": 142.65,
+   "south": 40.215965,
+   "north": 40.775317,
+   "km_on_route": 24,
+   "first_km": 1998.5,
+   "stays": []
+  },
+  {
+   "id": "large-011",
+   "reused_from_chapter1": {
+    "id": "large-011",
+    "built": false
+   },
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 140.85,
+   "east": 141.75,
+   "south": 40.215965,
+   "north": 40.775317,
+   "km_on_route": 168,
+   "first_km": 2013,
+   "stays": [
+    "中野",
+    "角浜",
+    "鮫",
+    "市川",
+    "浜三沢",
+    "七戸",
+    "五戸",
+    "三戸",
+    "一戸"
+   ]
+  },
+  {
+   "id": "large-012",
+   "reused_from_chapter1": {
+    "id": "large-012",
+    "built": false
+   },
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 140.85,
+   "east": 141.75,
+   "south": 40.775317,
+   "north": 41.33,
+   "km_on_route": 244.5,
+   "first_km": 2093.5,
+   "stays": [
+    "平沼",
+    "尾駮",
+    "泊",
+    "小田野沢",
+    "田名部",
+    "有畑",
+    "有戸",
+    "野辺地",
+    "小湊"
+   ]
+  },
+  {
+   "id": "large-040",
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 140.85,
+   "east": 141.75,
+   "south": 41.33,
+   "north": 41.88,
+   "km_on_route": 223.5,
+   "first_km": 2189.5,
+   "stays": [
+    "尻屋",
+    "大畑",
+    "易国間",
+    "佐井",
+    "下風呂"
+   ]
+  },
+  {
+   "id": "large-013",
+   "reused_from_chapter1": {
+    "id": "large-013",
+    "built": false
+   },
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 139.95,
+   "east": 140.85,
+   "south": 40.775317,
+   "north": 41.33,
+   "km_on_route": 167.5,
+   "first_km": 2514,
+   "stays": [
+    "野内",
+    "青森",
+    "蟹田",
+    "袰月",
+    "三厩",
+    "平舘"
+   ]
+  },
+  {
+   "id": "large-010",
+   "reused_from_chapter1": {
+    "id": "large-010",
+    "built": false
+   },
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 140.85,
+   "east": 141.75,
+   "south": 39.651956,
+   "north": 40.215965,
+   "km_on_route": 91,
+   "first_km": 2826,
+   "stays": [
+    "沼宮内",
+    "盛岡"
+   ]
+  },
+  {
+   "id": "large-009",
+   "reused_from_chapter1": {
+    "id": "large-009",
+    "built": false
+   },
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 140.85,
+   "east": 141.75,
+   "south": 39.083308,
+   "north": 39.651956,
+   "km_on_route": 95,
+   "first_km": 2917,
+   "stays": [
+    "花巻",
+    "水沢"
+   ]
+  },
+  {
+   "id": "large-006",
+   "reused_from_chapter1": {
+    "id": "large-006",
+    "built": false
+   },
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 139.95,
+   "east": 140.85,
+   "south": 37.93217,
+   "north": 38.51004,
+   "km_on_route": 44,
+   "first_km": 3160,
+   "stays": [
+    "大河原"
+   ]
+  },
+  {
+   "id": "large-005",
+   "reused_from_chapter1": {
+    "id": "large-005",
+    "built": false
+   },
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 139.95,
+   "east": 140.85,
+   "south": 37.349723,
+   "north": 37.93217,
+   "km_on_route": 91,
+   "first_km": 3204,
+   "stays": [
+    "越河",
+    "福島",
+    "本宮"
+   ]
+  },
+  {
+   "id": "large-002",
+   "reused_from_chapter1": {
+    "id": "large-002",
+    "built": false
+   },
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 139.05,
+   "east": 139.95,
+   "south": 36.171192,
+   "north": 36.762721,
+   "km_on_route": 68,
+   "first_km": 3415.5,
+   "stays": [
+    "雀宮",
+    "間々田"
+   ]
+  }
+ ]
+}

@@ -128,7 +128,7 @@ def build(kind, fr, out_dir):
     Image.fromarray(guide, "RGB").save(os.path.join(out_dir, f"{name}_guide.png"), optimize=True)
 
     meta = {
-        "name": name, "title": f"{'大図' if kind == 'large' else '中図'} {name}(蝦夷地編)", "image": f"{name}.png",
+        "name": name, "title": f"{'大図' if kind == 'large' else '中図'} {name}({fr.get('chapter_label', '蝦夷地編')})", "image": f"{name}.png",
         "landmask": f"{name}_landmask.png", "guide": f"{name}_guide.png", "width": W, "height": H,
         "projection": "EPSG:3857 Web Mercator(緯線・経線はまっすぐ。経度は横に比例、緯度はメルカトル)",
         "bounds": {b: fr[b] for b in ("west", "east", "south", "north")},
