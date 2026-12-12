@@ -33,6 +33,7 @@ python -X utf8 maps/chapter1/paint_flash.py --selftest     # API を呼ばない
 - 塗り済みの `*_painted.png` は `--force` なしでは上書きしない。蝦夷地の塗り済みの絵は置き換えない。
 - 蝦夷地の国(渡島・胆振など)は `provinces.json` にまだ無い。大図 large-021〜026 を塗るときは、先にそこへ足す。
 - API キー: 環境変数 `GEMINI_API_KEY`。google-genai の入ったグローバルの `python` で動かす。
+- **小図(日本全体。`maps/chapter1/small/`)**: 下絵・陸地マスク・guide は `proto/basemaps/small*`・`proto/guides/small.png` の写し(122.5〜149E・24〜46N。北海道の東端から九州の南まで全章が入る)。国でなく地方ごとの色は `provinces_small.json`。`paint_flash.py small` で塗る(見本は mid-004)。1px が約1.2km なので、岸の線の合格は「0.3km」でなく中図と同じ **2.5px(約3km)** 以内(完璧な絵でも 1.4px = 1.7km 出るため。`paint_flash.py` の `PASS_EDGE_PX`)。色の食い違いは 2% 以内のまま。2026-12-12 に 2回(約$0.20)で合格: 岸の線 1.21km(1.0px)・食い違い 0.71%。`app/make_maps.py` が `app/maps/small.webp` にする。
 - 本州の中図の細かい手順は [`mid/HONSHU_PAINT.md`](mid/HONSHU_PAINT.md)。
 
 ## 試作から直したこと

@@ -1,7 +1,7 @@
 # 塗った絵地図をアプリ用にする: maps/chapter1/{large,mid}/<id>_painted.png があるものだけ、
 # スマホ向けに縮めた WebP(app/maps/<id>.webp)と座標の JSON(app/maps/<id>.json)を作り、図の一覧 app/maps/index.json を書く。
 # 塗った絵が増えたら、もう一度実行する:  python -X utf8 app/make_maps.py
-# 小図はまだ試作の proto/painted/small(app/maps/small.jpg)を使う。元の *_painted.png は書きかえない。
+# 小図(日本全体)は maps/chapter1/small/small_painted.png から作る(色あわせ・境目なじませは要らない。1枚だけ)。元の *_painted.png は書きかえない。
 #
 # アプリは同じ段の図を並べて1枚にするので、枠ごとの塗りの色あいの違いを、画像生成を使わずにここでそろえる:
 #  1. 色あわせ: 陸と海(陸地マスクで分ける)それぞれ、色の平均と広がり(標準偏差)を基準の図(REF)にそろえる。
@@ -130,7 +130,7 @@ def seams(tiles):
     return {n: tiles[n][1] + adds[n] for n in tiles}
 
 
-index = {'small': ['small.json'], 'mid': [], 'large': []}
+index = {'small': [], 'mid': [], 'large': []}
 for level in ('mid', 'large'):
     painted = sorted((ROOT / 'maps' / 'chapter1' / level).glob('*_painted.png'))
     if not painted:
@@ -146,6 +146,16 @@ for level in ('mid', 'large'):
         keep = {k: metas[n][k] for k in ('name', 'title', 'width', 'height', 'bounds', 'meters_per_pixel_at_center')}
         (OUT / f'{n}.json').write_text(json.dumps({**keep, 'image': webp.name}, ensure_ascii=False, indent=1), encoding='utf8')
         index[level].append(f'{n}.json')
+
+sp = ROOT / 'maps' / 'chapter1' / 'small' / 'small_painted.png'
+if sp.exists():
+    meta = json.loads((sp.parent / 'small.json').read_text(encoding='utf8'))
+    rgb, _ = load(sp, meta)
+    Image.fromarray(np.clip(rgb + 0.5, 0, 255).astype(np.uint8)).save(OUT / 'small.webp', quality=80, method=6)
+    keep = {k: meta[k] for k in ('name', 'title', 'width', 'height', 'bounds', 'meters_per_pixel_at_center')}
+    (OUT / 'small.json').write_text(json.dumps({**keep, 'image': 'small.webp'}, ensure_ascii=False, indent=1), encoding='utf8')
+    index['small'].append('small.json')
+    print('作った small.webp', (OUT / 'small.webp').stat().st_size // 1024, 'KB')
 
 (OUT / 'index.json').write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding='utf8')
 print({k: len(v) for k, v in index.items()})

@@ -20,12 +20,12 @@ sys.path.insert(0, str(ROOT / "proto"))
 MODEL = "gemini-3.1-flash-image"
 USD_PER_CALL = 0.101  # 2K 1枚(aistudio.google.com/docs/pricing)
 MAX_TRIES = 3
-PASS_EDGE_KM, PASS_MISMATCH = 0.3, 2.0
+PASS_EDGE_KM, PASS_MISMATCH, PASS_EDGE_PX = 0.3, 2.0, 2.5
 LOG = HERE / "paint_log.json"
 
 
 def frame_dir(fid):
-    return HERE / ("mid" if fid.startswith("mid-") else "large")
+    return HERE / ("small" if fid == "small" else "mid" if fid.startswith("mid-") else "large")
 
 
 def merc(lat):
@@ -34,7 +34,7 @@ def merc(lat):
 
 def tint(guide, meta, landmask):
     """陸の画素に、国ごとの淡い色をかける(墨の線は残る)。国の外は変えない。"""
-    cfg = json.loads((HERE / "provinces.json").read_text(encoding="utf-8"))
+    cfg = json.loads((HERE / ("provinces_small.json" if meta["name"] == "small" else "provinces.json")).read_text(encoding="utf-8"))
     b, (W, H) = meta["bounds"], guide.size
     X = lambda lon: (lon - b["west"]) / (b["east"] - b["west"]) * W
     Y = lambda lat: (merc(b["north"]) - merc(lat)) / (merc(b["north"]) - merc(b["south"])) * H
@@ -112,8 +112,9 @@ def resea(fid, ref_id, src=None):
 
 def judge(res):
     e, m = res["edge"]["coast_to_nearest_edge"]["p90"]["km"], res["color"]["mismatch_percent"] if isinstance(res["color"], dict) else res["water_mismatch_percent"]
+    pass_edge = max(PASS_EDGE_KM, PASS_EDGE_PX * res["meters_per_pixel"] / 1000)  # 小図は 1px が 1.2km。0.3km(中図で 2.5px)は 1px に満たず、完璧な絵でも通らないので、同じ 2.5px を使う
     if res.get("water_mismatch_percent", 0) > 6: m = max(m, res["water_mismatch_percent"])  # 海に陸を描いた絵を通さない
-    return e, m, (res["warning"] is None and e <= PASS_EDGE_KM and m <= PASS_MISMATCH)
+    return e, m, (res["warning"] is None and e <= pass_edge and m <= PASS_MISMATCH)
 
 
 def paint(fid, style, force, prep_only):
@@ -130,6 +131,8 @@ def paint(fid, style, force, prep_only):
         print("下絵(国の色つき・正方形):", sq_path); return
     style = pathlib.Path(style or d.parent / "mid" / "mid-004_painted.png")
     prompt = (HERE / "paint_prompt.txt").read_text(encoding="utf-8")
+    if fid == "small":  # 見本は縮尺の大きい図。日本全体の小図では山の陰影をひかえめに
+        prompt += " The FIRST image shows the whole Japanese archipelago at a very small scale (the sample shows one small area at a large scale): keep mountain shading subtle and broad, do not paint individual hills, trees or buildings. Land outside Japan (the continent) stays plain washi paper without tints."
     log = json.loads(LOG.read_text(encoding="utf-8")) if LOG.exists() else {}
     ent = log.setdefault(fid, {"calls": 0, "usd_est": 0, "runs": []})
     run = {"date": datetime.date.today().isoformat(), "model": MODEL, "style": style.name, "attempts": []}

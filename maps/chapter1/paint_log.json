@@ -260,5 +260,32 @@
     "kept": "large-026_try1.png"
    }
   ]
+ },
+ "small": {
+  "calls": 2,
+  "usd_est": 0.2,
+  "runs": [
+   {
+    "date": "2026-12-12",
+    "model": "gemini-3.1-flash-image",
+    "style": "mid-004_painted.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 1.21,
+      "mismatch_percent": 3.46,
+      "passed": false
+     },
+     {
+      "n": 2,
+      "edge_p90_km": 1.21,
+      "mismatch_percent": 0.71,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "kept": "small_try2.png"
+   }
+  ]
  }
 }
