@@ -16,10 +16,14 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'app' / 'maps'
 MAX_PX = 1600   # 長い辺。大図はスマホでは等倍で見るので、これで足りる(1枚 数百KB)
 REF = {'large': 'large-015', 'mid': 'mid-004'}  # 色の基準
-FEATHER = 48    # 境目をなじませる幅(出力の px)
+FEATHER = 48    # 陸の境目をなじませる幅(出力の px)
+FEATHER_SEA = 240  # 海の境目をなじませる幅。海は色の差が大きく、広くなだらかに戻さないと段や帯に見える
+EDGE = 2      # 縁の色が飛んでいる幅(縮める前の1画素が縮めた後に及ぶ分)
 STRIP = 6       # 境目の色を測る帯の幅(px)
 SMOOTH = 41     # 境目にそった色の変化をならす幅(px)。絵の中身(海岸など)の違いまで写さないため
+SMOOTH_SEA = 81  # 海の境目では、もっと広くならす
 MAX_SHIFT = 30  # 境目で動かす色の上限(0〜255)。陸と海がずれて向き合う所で色が大きく変わらないように
+MAX_SHIFT_SEA = 40  # 海どうしの境目の上限
 
 merc = lambda lat: math.log(math.tan(math.pi / 4 + math.radians(lat) / 2))
 
@@ -30,6 +34,8 @@ def load(painted, meta):
     s = MAX_PX / max(im.size)
     size = (round(im.width * s), round(im.height * s))
     rgb = np.asarray(im.resize(size, Image.LANCZOS), dtype=np.float32)
+    # 塗った絵の最外周の1画素は色が飛んでいる(縁だけ明るい)。隣の図と並べると淡い筋になるので、内側の色で埋める
+    rgb[:EDGE], rgb[-EDGE:], rgb[:, :EDGE], rgb[:, -EDGE:] = rgb[EDGE], rgb[-EDGE - 1], rgb[:, EDGE:EDGE + 1], rgb[:, -EDGE - 1:-EDGE]
     mask = Image.open(painted.parent / f"{meta['name']}_landmask.png").convert('L').resize(size, Image.BILINEAR)
     land = np.asarray(mask.filter(ImageFilter.GaussianBlur(3)), dtype=np.float32) / 255  # 1=陸、0=海。海岸はなめらかに
     return rgb, land
@@ -56,49 +62,71 @@ def match(rgb, land, ref):
     return res['land'] * a + res['water'] * (1 - a)
 
 
-def smooth(prof):  # 辺にそった移動平均(端は短い窓)
-    k = np.ones(SMOOTH) / SMOOTH
-    num = np.stack([np.convolve(prof[:, c], k, 'same') for c in range(3)], 1)
+def smooth(prof, win=SMOOTH):  # 辺にそった移動平均(端は短い窓)
+    k = np.ones(win) / win
+    num = np.stack([np.convolve(prof[:, c], k, 'same') for c in range(prof.shape[1])], 1)
     return num / np.convolve(np.ones(len(prof)), k, 'same')[:, None]
 
 
 def seams(tiles):
-    # tiles: {name: (meta, rgb)}。隣どうしの辺の色を中間に寄せる量を、元の(なじませる前の)絵から計算して足す
-    adds = {n: np.zeros_like(rgb) for n, (_, rgb) in tiles.items()}
-    ramp = np.linspace(1, 0, FEATHER, dtype=np.float32)  # 境目で1、内側へ0
-    for a, (ma, A) in tiles.items():
-        for b, (mb, B) in tiles.items():
+    # tiles: {name: (meta, rgb, land)}。隣どうしの辺の色を中間に寄せる量を、元の(なじませる前の)絵から計算して足す。
+    # 陸と海は別々に差を測る(海の差は大きく、広くなだらかに戻す。陸は細かい絵なので狭く戻す)
+    adds = {n: np.zeros_like(t[1]) for n, t in tiles.items()}
+    ramps = {c: np.linspace(1, 0, w, dtype=np.float32) for c, w in (('land', FEATHER), ('sea', FEATHER_SEA))}
+    for a, (ma, A, LA) in tiles.items():
+        for b, (mb, B, LB) in tiles.items():
             ba, bb = ma['bounds'], mb['bounds']
             H, W = A.shape[:2]
             ky = H / (merc(ba['north']) - merc(ba['south']))
             kx = W / (ba['east'] - ba['west'])
+            # 辺を縦に直して扱う(南どなりは転置)。a の右の辺と b の左の辺をあわせる
             if abs(bb['west'] - ba['east']) < 1e-5:      # b は a の東どなり。b の行 = a の行 + d
                 d = round((merc(bb['north']) - merc(ba['north'])) * ky)
-                pa, pb, off = A[:, -STRIP:].mean(1), B[:, :STRIP].mean(1), d
-                side = 'east'
+                T = lambda x: x
             elif abs(bb['north'] - ba['south']) < 1e-5:  # b は a の南どなり。b の列 = a の列 + d
                 d = round((ba['west'] - bb['west']) * kx)
-                pa, pb, off = A[-STRIP:].mean(0), B[:STRIP].mean(0), d
-                side = 'south'
+                T = lambda x: x.swapaxes(0, 1)
             else:
                 continue
-            n = len(pa)
-            idx = np.arange(n) + off
-            ok = (idx >= 0) & (idx < len(pb))
+            At, Bt, lat, lbt = T(A), T(B), T(LA), T(LB)
+            n, nb = len(At), len(Bt)
+            idx = np.arange(n) + d
+            ok = (idx >= 0) & (idx < nb)
             if not ok.any():
                 continue
-            diff = np.zeros((n, 3), np.float32)
-            diff[ok] = (smooth(pb)[idx[ok]] - smooth(pa)[ok]) / 2
-            diff = np.clip(diff, -MAX_SHIFT, MAX_SHIFT)
-            other = np.zeros((len(pb), 3), np.float32)
-            other[idx[ok]] = -diff[ok]
-            if side == 'east':
-                adds[a][:, -FEATHER:] += diff[:, None] * ramp[::-1][None, :, None]
-                adds[b][:, :FEATHER] += other[:, None] * ramp[None, :, None]
-            else:
-                adds[a][-FEATHER:] += diff[None, :] * ramp[::-1][:, None, None]
-                adds[b][:FEATHER] += other[None, :] * ramp[:, None, None]
-            print(f'  境目 {a}|{b}: 色の差 平均 {np.abs(diff[ok]).mean() * 2:.1f}')
+            pa, pb = At[:, -STRIP:].mean(1), Bt[:, :STRIP].mean(1)
+            wa, wb = lat[:, -STRIP:].mean(1), lbt[:, :STRIP].mean(1)
+            diffs, wts = {}, {}
+            for c, f in (('land', lambda x: x), ('sea', lambda x: 1 - x)):
+                w = np.zeros(n, np.float32)
+                w[ok] = np.minimum(f(wa[ok]), f(wb[idx[ok]]))  # 両側ともその種類の所だけ数える
+                if w.sum() < 1:   # その種類が境目にほとんど無い
+                    continue
+                dd = np.zeros((n, 3), np.float32)
+                dd[ok] = pb[idx[ok]] - pa[ok]
+                dm = (dd * w[:, None]).sum(0) / w.sum()  # この種類の境目全体の平均の差
+                # 場所ごとの差: 近くの同じ種類の平均。遠いほど全体の平均へなだらかに寄せる(急に切り替わると四角いムラになる)
+                win = SMOOTH_SEA if c == 'sea' else SMOOTH
+                num, den = smooth(dd * w[:, None], win), smooth(w[:, None], win)
+                kk = 0.4 if c == 'sea' else 0.02  # 海は広く広がるので、近くに海が少ない所では全体の平均へ強く寄せる
+                loc = (num + kk * dm) / (den + kk) / 2  # 半分ずつ寄せる
+                cap = MAX_SHIFT_SEA if c == 'sea' else MAX_SHIFT
+                diffs[c] = np.clip(loc, -cap, cap) * ok[:, None]
+            addA, addB = np.zeros_like(At), np.zeros_like(Bt)
+            for c, diff in diffs.items():
+                r = ramps[c]
+                m = len(r)
+                dA = diff[:, None, :] * r[::-1][None, :, None]
+                other = np.zeros((nb, 3), np.float32)
+                other[idx[ok]] = -diff[ok]
+                dB = other[:, None, :] * r[None, :, None]
+                wA = (lat[:, -m:] if c == 'land' else 1 - lat[:, -m:])[..., None]
+                wB = (lbt[:, :m] if c == 'land' else 1 - lbt[:, :m])[..., None]
+                addA[:, -m:] += dA * wA
+                addB[:, :m] += dB * wB
+            adds[a] += T(addA)
+            adds[b] += T(addB)
+            print(f'  境目 {a}|{b}: ' + ' '.join(f'{c} 差 {np.abs(v[ok]).mean() * 2:.1f}' for c, v in diffs.items()))
     return {n: tiles[n][1] + adds[n] for n in tiles}
 
 
@@ -110,7 +138,7 @@ for level in ('mid', 'large'):
     metas = {p.name.removesuffix('_painted.png'): json.loads((p.parent / f"{p.name.removesuffix('_painted.png')}.json").read_text(encoding='utf8')) for p in painted}
     raw = {n: load(p, metas[n]) for n, p in zip(metas, painted)}
     ref = stats(*raw[REF[level] if REF[level] in raw else next(iter(raw))])
-    tiles = {n: (metas[n], match(rgb, land, ref)) for n, (rgb, land) in raw.items()}
+    tiles = {n: (metas[n], match(rgb, land, ref), land) for n, (rgb, land) in raw.items()}
     for n, rgb in seams(tiles).items():
         webp = OUT / f'{n}.webp'
         Image.fromarray(np.clip(rgb + 0.5, 0, 255).astype(np.uint8)).save(webp, quality=80, method=6)
