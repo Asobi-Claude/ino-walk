@@ -242,10 +242,37 @@ function placeTiles(mo, level, frameW, frameH) {
     img.dataset.src = t.meta.src.replace(/[^/]*$/, '') + t.meta.image;
     Object.assign(img.style, { left: `${t.left / mo.width * 100}%`, top: `${t.top / mo.height * 100}%`,
       width: `${t.width / mo.width * 100}%`, height: `${t.height / mo.height * 100}%` });
+    // 隣の図が無い辺は、下に敷いた絵になだらかに溶かす(絵の端で色がすっぱり変わらないように)
+    const hit = (x, y) => mo.tiles.some(o => o !== t && x >= o.left && x < o.left + o.width && y >= o.top && y < o.top + o.height);
+    const open = pt => [1, 2, 3, 4, 5].every(i => !hit(...pt(i / 6)));
+    const sides = [
+      ['to right', open(f => [t.left - 2, t.top + t.height * f])], ['to left', open(f => [t.left + t.width + 2, t.top + t.height * f])],
+      ['to bottom', open(f => [t.left + t.width * f, t.top - 2])], ['to top', open(f => [t.left + t.width * f, t.top + t.height + 2])],
+    ].filter(s => s[1] && UNDER[level].length).map(s => `linear-gradient(${s[0]}, transparent, #000 56px)`);
+    if (sides.length) Object.assign(img.style, { maskImage: sides.join(','), webkitMaskImage: sides.join(','), maskComposite: 'intersect', webkitMaskComposite: 'source-in' });
+    inner.prepend(img);
+    tileWatch.observe(img);
+  }
+  // 上の段に絵の無い所(道が通らない所・枠の間)が白地にならないよう、下の段の絵を敷く(中図 → 小図の順に下へ)。色は make_maps.py で段をまたいでそろえてある
+  const b = mo.bounds, kx = mo.width / (b.east - b.west), ky = mo.height / (merc(b.north) - merc(b.south));
+  for (const lv of UNDER[level]) for (const meta of metas[lv] || []) {
+    const mb = meta.bounds;
+    if (mb.east <= b.west || mb.west >= b.east || mb.north <= b.south || mb.south >= b.north) continue;
+    const img = document.createElement('img');
+    img.className = 'tile under';
+    img.alt = '';
+    img.dataset.src = meta.src.replace(/[^/]*$/, '') + (meta.soft || meta.image);
+    Object.assign(img.style, { left: `${(mb.west - b.west) * kx / mo.width * 100}%`, top: `${(merc(b.north) - merc(mb.north)) * ky / mo.height * 100}%`,
+      width: `${(mb.east - mb.west) * kx / mo.width * 100}%`, height: `${(merc(mb.north) - merc(mb.south)) * ky / mo.height * 100}%` });
+    if (lv === 'mid') { // 重なった中図どうしの境目もなだらかに(四辺を溶かす)
+      const m4 = ['to right', 'to left', 'to bottom', 'to top'].map(d => `linear-gradient(${d}, transparent, #000 90px)`).join(',');
+      Object.assign(img.style, { maskImage: m4, webkitMaskImage: m4, maskComposite: 'intersect', webkitMaskComposite: 'source-in' });
+    }
     inner.prepend(img);
     tileWatch.observe(img);
   }
 }
+const UNDER = { large: ['mid', 'small'], mid: ['small'], small: [] };
 
 // 赤札を押したとき: その土地の「忠敬の時代」と「現在」の2面、名産・エピソード
 const srcList = sources => {

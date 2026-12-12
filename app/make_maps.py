@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'app' / 'maps'
 MAX_PX = 1600   # 長い辺。大図はスマホでは等倍で見るので、これで足りる(1枚 数百KB)
 REF = {'large': 'large-015', 'mid': 'mid-004'}  # 色の基準
+SOFT_PX = 700   # 下地用のぼかした絵の幅
 FEATHER = 48    # 陸の境目をなじませる幅(出力の px)
 FEATHER_SEA = 240  # 海の境目をなじませる幅。海は色の差が大きく、広くなだらかに戻さないと段や帯に見える
 EDGE = 2      # 縁の色が飛んでいる幅(縮める前の1画素が縮めた後に及ぶ分)
@@ -130,30 +131,45 @@ def seams(tiles):
     return {n: tiles[n][1] + adds[n] for n in tiles}
 
 
+def soften(rgb, name):
+    # 上の段に絵の無い所に敷く下地用: 縮めてぼかした絵(拡大しても、線がぶれた粗い絵にならず、なだらかな色の地になる)
+    im = Image.fromarray(np.clip(rgb + 0.5, 0, 255).astype(np.uint8))
+    im = im.resize((SOFT_PX, round(SOFT_PX * im.height / im.width)), Image.LANCZOS).filter(ImageFilter.GaussianBlur(2))
+    out = name.replace('.webp', '.soft.webp')
+    im.save(OUT / out, quality=70, method=6)
+    return out
+
+
 index = {'small': [], 'mid': [], 'large': []}
-for level in ('mid', 'large'):
+BASE = None  # 大図の基準の色。中図・小図の平均もこれにそろえる(図の段を切り替えても、海と陸の色が変わらないように)
+for level in ('large', 'mid'):
     painted = sorted(p for ch in ('chapter1', 'chapter2') for p in (ROOT / 'maps' / ch / level).glob('*_painted.png'))  # 章ごとの絵を全部。無い章は飛ばす
     if not painted:
         continue
     metas = {p.name.removesuffix('_painted.png'): json.loads((p.parent / f"{p.name.removesuffix('_painted.png')}.json").read_text(encoding='utf8')) for p in painted}
     raw = {n: load(p, metas[n]) for n, p in zip(metas, painted)}
     ref = stats(*raw[REF[level] if REF[level] in raw else next(iter(raw))])
+    ref = {c: (BASE[c][0], ref[c][1]) if ref[c] and BASE[c] else ref[c] for c in ref} if BASE else ref
+    BASE = BASE or ref
     tiles = {n: (metas[n], match(rgb, land, ref), land) for n, (rgb, land) in raw.items()}
     for n, rgb in seams(tiles).items():
         webp = OUT / f'{n}.webp'
         Image.fromarray(np.clip(rgb + 0.5, 0, 255).astype(np.uint8)).save(webp, quality=80, method=6)
+        soft = soften(rgb, webp.name) if level == 'mid' else None
         print('作った', webp.name, webp.stat().st_size // 1024, 'KB')
         keep = {k: metas[n][k] for k in ('name', 'title', 'width', 'height', 'bounds', 'meters_per_pixel_at_center')}
-        (OUT / f'{n}.json').write_text(json.dumps({**keep, 'image': webp.name}, ensure_ascii=False, indent=1), encoding='utf8')
+        (OUT / f'{n}.json').write_text(json.dumps({**keep, 'image': webp.name, **({'soft': soft} if soft else {})}, ensure_ascii=False, indent=1), encoding='utf8')
         index[level].append(f'{n}.json')
 
 sp = ROOT / 'maps' / 'chapter1' / 'small' / 'small_painted.png'
 if sp.exists():
     meta = json.loads((sp.parent / 'small.json').read_text(encoding='utf8'))
-    rgb, _ = load(sp, meta)
+    rgb, land = load(sp, meta)
+    rgb = match(rgb, land, ref)  # 中図と同じ海・陸の色に(ref は最後に処理した段=中図の基準)
     Image.fromarray(np.clip(rgb + 0.5, 0, 255).astype(np.uint8)).save(OUT / 'small.webp', quality=80, method=6)
+    soft = soften(rgb, 'small.webp')
     keep = {k: meta[k] for k in ('name', 'title', 'width', 'height', 'bounds', 'meters_per_pixel_at_center')}
-    (OUT / 'small.json').write_text(json.dumps({**keep, 'image': 'small.webp'}, ensure_ascii=False, indent=1), encoding='utf8')
+    (OUT / 'small.json').write_text(json.dumps({**keep, 'image': 'small.webp', 'soft': soft}, ensure_ascii=False, indent=1), encoding='utf8')
     index['small'].append('small.json')
     print('作った small.webp', (OUT / 'small.webp').stat().st_size // 1024, 'KB')
 

@@ -1,24 +1,24 @@
 {
   "map": "large-029",
-  "painted": "large-029_try1.png",
+  "painted": "large-029_rs2.png",
   "meters_per_pixel": 40.2,
   "warning": null,
   "color": {
     "coast_to_painted_border": {
       "median": {
-        "px": 2.0,
-        "km": 0.08
+        "px": 5.7,
+        "km": 0.23
       },
       "p90": {
-        "px": 7.8,
-        "km": 0.31
+        "px": 9.2,
+        "km": 0.37
       },
       "max": {
-        "px": 32.2,
-        "km": 1.3
+        "px": 35.1,
+        "km": 1.41
       }
     },
-    "mismatch_percent": 1.13
+    "mismatch_percent": 1.36
   },
   "edge": {
     "coast_to_nearest_edge": {
@@ -36,6 +36,6 @@
       }
     }
   },
-  "overlay": "C:\\Users\\Hiraku\\projects\\tools\\ino-walk\\proto\\out\\paint\\large-029_try1_check.png",
+  "overlay": "C:\\Users\\Hiraku\\projects\\tools\\ino-walk\\maps\\chapter2\\large\\large-029_check.png",
   "water_mismatch_percent": 0.21
 }

@@ -10,5 +10,6 @@
   "north": 43.2
  },
  "meters_per_pixel_at_center": 120.8,
- "image": "mid-004.webp"
+ "image": "mid-004.webp",
+ "soft": "mid-004.soft.webp"
 }

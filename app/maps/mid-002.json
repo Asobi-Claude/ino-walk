@@ -10,5 +10,6 @@
   "north": 39.427272
  },
  "meters_per_pixel_at_center": 127.8,
- "image": "mid-002.webp"
+ "image": "mid-002.webp",
+ "soft": "mid-002.soft.webp"
 }
