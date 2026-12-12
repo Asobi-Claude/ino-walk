@@ -8,5 +8,14 @@
   "candidates": "../data/chapter1/candidates.json",
   "story_batches": ["../data/chapter1/stories/batch01.json", "../data/chapter1/stories/batch02.json", "../data/chapter1/stories/batch03.json", "../data/chapter1/stories/batch04.json", "../data/chapter1/stories/batch05.json", "../data/chapter1/stories/batch06.json", "../data/chapter1/stories/batch07.json"],
   "maps": "maps/index.json"
+ },
+ {
+  "id": "chapter2",
+  "title": "第2次測量・相模伊豆〜本州東海岸編",
+  "distance_km": 3122.38,
+  "route": "../data/chapter2/route.geojson",
+  "candidates": "../data/chapter2/candidates.json",
+  "story_batches": ["../data/chapter2/stories/batch01.json", "../data/chapter2/stories/batch02.json", "../data/chapter2/stories/batch03.json", "../data/chapter2/stories/batch04.json", "../data/chapter2/stories/batch05.json", "../data/chapter2/stories/batch06.json", "../data/chapter2/stories/batch07.json"],
+  "maps": "maps/index.json"
  }
 ]

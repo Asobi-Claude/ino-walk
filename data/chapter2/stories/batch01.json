@@ -1,0 +1,1209 @@
+{
+ "batch": 1,
+ "description": "伊能歩記 第2章(第2次測量編) 名産・エピソード下書き 第1弾 (1〜30番目)",
+ "range": [
+  0,
+  29
+ ],
+ "count": 30,
+ "items": [
+  {
+   "index": 1,
+   "place": "深川黒江町",
+   "old_name": "深川黒江町",
+   "kind": "出発",
+   "km": 0.0,
+   "date": "1801-05-14",
+   "diary": true,
+   "specialty": {
+    "title": "深川めし",
+    "era": "江戸時代から現在",
+    "sub": "江戸の漁師町で生まれたアサリの郷土料理",
+    "body": "江戸時代、深川浦の干潟はアサリやアオヤギなどの貝類が豊富に獲れる漁師町でした。生のアサリとネギを味噌で煮てご飯にかける「ぶっかけ」と、醤油味で炊き込むスタイルの2つがあり、今は日本の五大銘飯のひとつにも挙げられる郷土料理として親しまれています。",
+    "sources": [
+     "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/34_1_tokyo.html",
+     "https://koto-kanko.jp/fukagawameshi/"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "富岡八幡宮に参詣して旅立つ",
+    "sub": "享和元年4月2日(1801年5月14日)、深川黒江町を出発",
+    "body": "享和元年4月2日(1801年5月14日)、測量隊は深川黒江町を出発し、この日は川崎宿に泊まりました。日記の表の特記事項には、富岡八幡宮に参詣したことが記されています。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 2,
+   "place": "川崎",
+   "old_name": "川崎宿",
+   "kind": "宿泊地",
+   "km": 21.9,
+   "date": "1801-05-14",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "新田屋平三郎方に泊まる",
+    "sub": "享和元年4月2日(1801年5月14日)、前の宿は深川黒江町",
+    "body": "享和元年4月2日(1801年5月14日)、測量隊は深川黒江町を発って川崎宿に着きました。宿は新田屋平三郎方でした。2泊目は阿州候の出立で鶴屋十右衛門に宿替。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "東海道2番目の宿場",
+    "body": "川崎宿は、東海道五十三次の2番目の宿場である。江戸幕府による東海道の成立時点では宿場ではなかった。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/川崎宿"
+    ]
+   },
+   "now": {
+    "title": "川崎宿のいま",
+    "body": "川崎宿は、東海道五十三次の2番目の宿場である。武蔵国橘樹郡川崎領に置かれた。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/川崎宿"
+    ]
+   }
+  },
+  {
+   "index": 3,
+   "place": "保土ヶ谷",
+   "old_name": "保土ヶ谷宿",
+   "kind": "宿泊地",
+   "km": 37.6,
+   "date": "1801-05-16",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "桔梗屋利兵衛方に泊まる",
+    "sub": "享和元年4月4日(1801年5月16日)、前の宿は川崎",
+    "body": "享和元年4月4日(1801年5月16日)、測量隊は川崎を発って保土ヶ谷宿に着きました。宿は桔梗屋利兵衛方でした。川崎から大師河原へ測量。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "東海道の宿場町、保土ヶ谷宿",
+    "body": "1601年徳川家康が定めた東海道の駅制により東海道五十三次保土ヶ谷宿が成立し、江戸時代は宿場町として発展した。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/保土ケ谷区"
+    ]
+   },
+   "now": {
+    "title": "保土ケ谷区のいま",
+    "body": "保土ケ谷区は、横浜市を構成する18行政区のうちの一つである。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/保土ケ谷区"
+    ]
+   }
+  },
+  {
+   "index": 4,
+   "place": "富岡",
+   "old_name": "富岡村",
+   "kind": "宿泊地",
+   "km": 58.6,
+   "date": "1801-05-18",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "名主十郎左衛門方に泊まる",
+    "sub": "享和元年4月6日(1801年5月18日)、前の宿は本郷",
+    "body": "享和元年4月6日(1801年5月18日)、測量隊は本郷を発って富岡村に着きました。途中の中食(昼食)は滝頭でした。宿は名主十郎左衛門方でした。雨で2日逗留、地図仕立。ここで3泊しました。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "六浦藩のおかれた金沢",
+    "body": "江戸時代に入ると、1722年に米倉忠仰が下野国皆川から陣屋を金沢に移し、六浦藩が成立する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/金沢区"
+    ]
+   },
+   "now": {
+    "title": "金沢区のいま",
+    "body": "金沢区は、横浜市の18行政区の一つ。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/金沢区"
+    ]
+   }
+  },
+  {
+   "index": 5,
+   "place": "浦郷",
+   "old_name": "浦郷村",
+   "kind": "宿泊地",
+   "km": 70.9,
+   "date": "1801-05-22",
+   "diary": true,
+   "specialty": {
+    "title": "横須賀の海軍カレー",
+    "era": "現在",
+    "sub": "軍港のまちおこしから広まったご当地グルメ",
+    "body": "横須賀市では、海軍カレーやヨコスカネイビーバーガーといったご当地グルメを使ったまちおこしが行われています。横須賀は江戸時代から国防の拠点とされ、のちに軍港都市として栄えた土地です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/横須賀市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "市左衛門方に泊まる",
+    "sub": "享和元年4月10日(1801年5月22日)、前の宿は町屋",
+    "body": "享和元年4月10日(1801年5月22日)、測量隊は町屋を発って浦郷村に着きました。宿は市左衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "横須賀市のいま",
+    "body": "横須賀市は、神奈川県南東部の三浦半島に位置する市。中核市に指定されている。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/横須賀市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 6,
+   "place": "走水",
+   "old_name": "走水村",
+   "kind": "宿泊地",
+   "km": 87.2,
+   "date": "1801-05-24",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "名主七左衛門方に泊まる",
+    "sub": "享和元年4月12日(1801年5月24日)、前の宿は横須賀",
+    "body": "享和元年4月12日(1801年5月24日)、測量隊は横須賀を発って走水村に着きました。宿は名主七左衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "海上からの首都の玄関口",
+    "body": "江戸時代に入ると海上からの首都の玄関口となり、燈明堂や奉行所がおかれた。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/横須賀市"
+    ]
+   },
+   "now": {
+    "title": "横須賀市のいま",
+    "body": "横須賀市は、神奈川県南東部の三浦半島に位置する市。中核市に指定されている。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/横須賀市"
+    ]
+   }
+  },
+  {
+   "index": 7,
+   "place": "上宮田",
+   "old_name": "上宮田村",
+   "kind": "宿泊地",
+   "km": 105.6,
+   "date": "1801-05-26",
+   "diary": true,
+   "specialty": {
+    "title": "三崎のマグロ",
+    "era": "現在",
+    "sub": "三浦半島の南の端の漁港",
+    "body": "三浦市は、マグロの水揚げで有名な三崎漁港や農業で知られます。特産のキャベツもあり、規格外のキャベツを与えて養殖したウニが「キャベツウニ」としてブランド化されています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/三浦市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "名主円蔵方に泊まる",
+    "sub": "享和元年4月14日(1801年5月26日)、前の宿は西浦賀",
+    "body": "享和元年4月14日(1801年5月26日)、測量隊は西浦賀を発って上宮田村に着きました。宿は名主円蔵方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "三浦市のいま",
+    "body": "三浦市は、神奈川県南東部、三浦半島最南端に位置する市。マグロの水揚げで有名な三崎漁港や農業などで知られる。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/三浦市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 8,
+   "place": "佐島",
+   "old_name": "佐島村",
+   "kind": "宿泊地",
+   "km": 121.9,
+   "date": "1801-05-29",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "名主青池儀兵衛方に泊まる",
+    "sub": "享和元年4月17日(1801年5月29日)、前の宿は下宮田",
+    "body": "享和元年4月17日(1801年5月29日)、測量隊は下宮田を発って佐島村に着きました。宿は名主青池儀兵衛方でした。雨で3泊。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "横須賀市のいま",
+    "body": "横須賀市は、神奈川県南東部の三浦半島に位置する市。中核市に指定されている。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/横須賀市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 9,
+   "place": "小坪",
+   "old_name": "小坪村",
+   "kind": "宿泊地",
+   "km": 135.0,
+   "date": "1801-06-01",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "年寄十郎右衛門方に泊まる",
+    "sub": "享和元年4月20日(1801年6月1日)、前の宿は佐島",
+    "body": "享和元年4月20日(1801年6月1日)、測量隊は佐島を発って小坪村に着きました。宿は年寄十郎右衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "「逗子」の字が使われ始めたころ",
+    "body": "なお、戦国時代頃には「豆師」「豆子」「図師」「厨子」などの字が当てられており、「逗子」の字が使われるようになったのは江戸時代からであるという。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/逗子市"
+    ]
+   },
+   "now": {
+    "title": "逗子市のいま",
+    "body": "逗子市は、神奈川県南東部の市。横須賀三浦地域に所在し、三浦半島の西側の付け根に位置する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/逗子市"
+    ]
+   }
+  },
+  {
+   "index": 10,
+   "place": "江ノ島",
+   "old_name": "江ノ島",
+   "kind": "宿泊地",
+   "km": 145.4,
+   "date": "1801-06-02",
+   "diary": true,
+   "specialty": {
+    "title": "江の島の海苔羊羹",
+    "era": "大正時代から現在",
+    "sub": "島の菓子屋が工夫して生んだ名産",
+    "body": "江の島らしい名産をと工夫を重ねた菓子屋が、大正に入って「海苔羊羹」を完成させました。今では江の島を代表する特産物といえます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/江の島"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "夷屋吉右衛門方に泊まる",
+    "sub": "享和元年4月21日(1801年6月2日)、前の宿は小坪",
+    "body": "享和元年4月21日(1801年6月2日)、測量隊は小坪を発って江ノ島に着きました。宿は夷屋吉右衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "江戸庶民の行楽地",
+    "body": "落語の大山詣りに見られるように、江戸時代後期には江戸庶民の行楽地として大山 - 江の島 - 鎌倉 - 金沢八景を結ぶ観光ルートが流行した。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/江の島"
+    ]
+   },
+   "now": {
+    "title": "江の島のいま",
+    "body": "江の島は、神奈川県藤沢市にある陸繋島であり、また同島全体を指した町名。湘南エリアを代表する観光地である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/江の島"
+    ]
+   }
+  },
+  {
+   "index": 11,
+   "place": "茅ヶ崎",
+   "old_name": "茅ヶ崎村南郷",
+   "kind": "宿泊地",
+   "km": 156.3,
+   "date": "1801-06-03",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "江戸屋八郎左衛門方に泊まる",
+    "sub": "享和元年4月22日(1801年6月3日)、前の宿は江ノ島",
+    "body": "享和元年4月22日(1801年6月3日)、測量隊は江ノ島を発って茅ヶ崎村南郷に着きました。宿は江戸屋八郎左衛門方でした。江ノ島三弁天に参詣。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "左富士の見える村",
+    "body": "江戸時代は東海道五十三次藤沢宿と平塚宿の間の農村地帯で、東海道中に2か所しかない左富士の場所として浮世絵の題材としても知られた。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/茅ヶ崎市"
+    ]
+   },
+   "now": {
+    "title": "茅ヶ崎市のいま",
+    "body": "茅ヶ崎市は、神奈川県の湘南地域中部に位置する市。施行時特例市に指定されている。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/茅ヶ崎市"
+    ]
+   }
+  },
+  {
+   "index": 12,
+   "place": "山西",
+   "old_name": "山西村",
+   "kind": "宿泊地",
+   "km": 172.4,
+   "date": "1801-06-04",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "鳥屋藤八方に泊まる",
+    "sub": "享和元年4月23日(1801年6月4日)、前の宿は茅ヶ崎",
+    "body": "享和元年4月23日(1801年6月4日)、測量隊は茅ヶ崎を発って山西村に着きました。途中の中食(昼食)は大磯でした。宿は鳥屋藤八方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "二宮町のいま",
+    "body": "二宮町は、神奈川県の湘南地域西部に位置し、中郡に属する町。町名は相模国の二宮である川勾神社があることに因む。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/二宮町"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 13,
+   "place": "根府川",
+   "old_name": "根府川村",
+   "kind": "宿泊地",
+   "km": 192.1,
+   "date": "1801-06-05",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "広井長十郎方に泊まる",
+    "sub": "享和元年4月24日(1801年6月5日)、前の宿は山西",
+    "body": "享和元年4月24日(1801年6月5日)、測量隊は山西を発って根府川村に着きました。宿は広井長十郎方でした。酒匂川を蓮台で渡る。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "小田原市のいま",
+    "body": "小田原市は、神奈川県の南西部に位置する市。施行時特例市に指定されている。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/小田原市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 14,
+   "place": "吉浜",
+   "old_name": "吉浜村",
+   "kind": "宿泊地",
+   "km": 206.4,
+   "date": "1801-06-06",
+   "diary": true,
+   "specialty": {
+    "title": "湯河原の焼きそば",
+    "era": "現在",
+    "sub": "温泉町の新しい名物",
+    "body": "湯河原町は、観光客数の伸び悩みから、2007年11月に焼きそばを新名物とする取り組みを始めました。商工会と横浜市のたれメーカーが共同開発したピリ辛ソースを使います。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/湯河原町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "彦右衛門方に泊まる",
+    "sub": "享和元年4月25日(1801年6月6日)、前の宿は根府川",
+    "body": "享和元年4月25日(1801年6月6日)、測量隊は根府川を発って吉浜村に着きました。宿は彦右衛門方でした。根府川関所で通行手形。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "土肥6ケ村",
+    "body": "江戸時代：宮上村・宮下村・門川村・城堀村・鍛冶屋村・吉浜村を土肥6ケ村とした。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/湯河原町"
+    ]
+   },
+   "now": {
+    "title": "湯河原町のいま",
+    "body": "湯河原町は、神奈川県の南西部に位置し、足柄下郡に属する町。湯河原温泉で有名な温泉町としてよく知られている。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/湯河原町"
+    ]
+   }
+  },
+  {
+   "index": 15,
+   "place": "熱海",
+   "old_name": "熱海村",
+   "kind": "宿泊地",
+   "km": 220.8,
+   "date": "1801-06-07",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "相模屋要右衛門方に泊まる",
+    "sub": "享和元年4月26日(1801年6月7日)、前の宿は吉浜",
+    "body": "享和元年4月26日(1801年6月7日)、測量隊は吉浜を発って熱海村に着きました。宿は相模屋要右衛門方でした。温泉。雨と地図下書きで7泊。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "湯戸が連なる湯治場",
+    "body": "江戸時代の熱海温泉は、「大湯」の周辺周辺）に27戸程度の「湯戸」と呼ばれる引湯権を持った特権的な温泉宿が連なって湯治場が形成されていた。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/熱海市"
+    ]
+   },
+   "now": {
+    "title": "熱海市のいま",
+    "body": "熱海市は、静岡県最東部に位置する人口約3.1万人の市。熱海温泉などの温泉街がある。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/熱海市"
+    ]
+   }
+  },
+  {
+   "index": 16,
+   "place": "和田",
+   "old_name": "和田村",
+   "kind": "宿泊地",
+   "km": 242.0,
+   "date": "1801-06-15",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "名主新左衛門方に泊まる",
+    "sub": "享和元年5月5日(1801年6月15日)、前の宿は網代",
+    "body": "享和元年5月5日(1801年6月15日)、測量隊は網代を発って和田村に着きました。宿は名主新左衛門方でした。網代観音で方位を測る。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "伊東市のいま",
+    "body": "伊東市は、静岡県の最東部に位置する市。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/伊東市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 17,
+   "place": "八幡野",
+   "old_name": "八幡野村",
+   "kind": "宿泊地",
+   "km": 259.1,
+   "date": "1801-06-16",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "名主八兵衛方に泊まる",
+    "sub": "享和元年5月6日(1801年6月16日)、前の宿は和田",
+    "body": "享和元年5月6日(1801年6月16日)、測量隊は和田を発って八幡野村に着きました。宿は名主八兵衛方でした。雨で2泊。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "伊東市のいま",
+    "body": "伊東市は、静岡県の最東部に位置する市。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/伊東市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 18,
+   "place": "大川",
+   "old_name": "大川村",
+   "kind": "宿泊地",
+   "km": 272.3,
+   "date": "1801-06-18",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "名主四郎右衛門方に泊まる",
+    "sub": "享和元年5月8日(1801年6月18日)、前の宿は八幡野",
+    "body": "享和元年5月8日(1801年6月18日)、測量隊は八幡野を発って大川村に着きました。宿は名主四郎右衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "沼津藩領の村",
+    "body": "旧高旧領取調帳では白田村・片瀬村は旗本領、稲取村・奈良本村・大川村は沼津藩領。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/東伊豆町"
+    ]
+   },
+   "now": {
+    "title": "東伊豆町のいま",
+    "body": "東伊豆町は、静岡県賀茂郡にある町。伊豆半島東岸に位置する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/東伊豆町"
+    ]
+   }
+  },
+  {
+   "index": 19,
+   "place": "白田",
+   "old_name": "白田村",
+   "kind": "通過点",
+   "km": 292.1,
+   "date": "1801-06-19",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 20,
+   "place": "稲取",
+   "old_name": "稲取村",
+   "kind": "宿泊地",
+   "km": 303.9,
+   "date": "1801-06-19",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "名主善四郎方に泊まる",
+    "sub": "享和元年5月9日(1801年6月19日)、前の宿は大川",
+    "body": "享和元年5月9日(1801年6月19日)、測量隊は大川を発って稲取村に着きました。途中の中食(昼食)は白田でした。宿は名主善四郎方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "沼津藩領の稲取村",
+    "body": "旧高旧領取調帳では白田村・片瀬村は旗本領、稲取村・奈良本村・大川村は沼津藩領。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/東伊豆町"
+    ]
+   },
+   "now": {
+    "title": "東伊豆町のいま",
+    "body": "東伊豆町は、静岡県賀茂郡にある町。伊豆半島東岸に位置する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/東伊豆町"
+    ]
+   }
+  },
+  {
+   "index": 21,
+   "place": "浜",
+   "old_name": "浜村",
+   "kind": "宿泊地",
+   "km": 315.6,
+   "date": "1801-06-20",
+   "diary": true,
+   "specialty": {
+    "title": "河津七滝のわさび丼",
+    "era": "現在",
+    "sub": "七滝地区の名物",
+    "body": "河津町の七滝地区の名物が「わさび丼」です。2013年7月、テレビ東京『孤独のグルメ』で生ワサビ付きのわさび丼が取り上げられました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/河津町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "名主幸左衛門方に泊まる",
+    "sub": "享和元年5月10日(1801年6月20日)、前の宿は稲取",
+    "body": "享和元年5月10日(1801年6月20日)、測量隊は稲取を発って浜村に着きました。宿は名主幸左衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "幕府領・旗本領・藩領の入りまじる土地",
+    "body": "幕府領・旗本領・掛川藩領・沼津藩領で構成された。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/河津町"
+    ]
+   },
+   "now": {
+    "title": "河津町のいま",
+    "body": "河津町は、伊豆半島南部に位置する静岡県の都市。静岡県賀茂郡に属し、伊豆東海岸都市圏に属する町。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/河津町"
+    ]
+   }
+  },
+  {
+   "index": 22,
+   "place": "下田",
+   "old_name": "下田町",
+   "kind": "宿泊地",
+   "km": 336.6,
+   "date": "1801-06-23",
+   "diary": true,
+   "specialty": {
+    "title": "下田のみかんとわさび",
+    "era": "現在",
+    "sub": "小さな農家が育てる柑橘と野菜",
+    "body": "下田市では、みかんなどの柑橘類をはじめ、米、わさび、花卉、露地野菜などが栽培されています。収穫物の一部は地元の特産品直売所に出回ります。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/下田市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "長野庄左衛門方に泊まる",
+    "sub": "享和元年5月13日(1801年6月23日)、前の宿は須崎",
+    "body": "享和元年5月13日(1801年6月23日)、測量隊は須崎を発って下田町に着きました。宿は長野庄左衛門方でした。4泊。大浦灯明堂から測る。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "風待ち湊として栄えた下田",
+    "body": "江戸時代、江戸 - 大坂間あるいは東・西廻海運の風待ち湊として栄え、「伊豆の下田に長居はおよし、縞の財布が空になる」と唄われた。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/下田市"
+    ]
+   },
+   "now": {
+    "title": "下田市のいま",
+    "body": "下田市は、伊豆半島南部に位置する静岡県の都市。明治以前は旧伊豆国賀茂郡。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/下田市"
+    ]
+   }
+  },
+  {
+   "index": 23,
+   "place": "長津呂",
+   "old_name": "長津呂村",
+   "kind": "宿泊地",
+   "km": 354.5,
+   "date": "1801-06-29",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "名主与三左衛門方に泊まる",
+    "sub": "享和元年5月19日(1801年6月29日)、前の宿は手石",
+    "body": "享和元年5月19日(1801年6月29日)、測量隊は手石を発って長津呂村に着きました。宿は名主与三左衛門方でした。石廊権現に参詣。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "旗本領が多かった南伊豆",
+    "body": "旧高旧領取調帳の記載によると主に旗本領で構成された。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/南伊豆町"
+    ]
+   },
+   "now": {
+    "title": "南伊豆町のいま",
+    "body": "南伊豆町は、静岡県東部の伊豆半島の最南端にある町。賀茂郡に属しており、伊豆東海岸都市圏に属する町である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/南伊豆町"
+    ]
+   }
+  },
+  {
+   "index": 24,
+   "place": "子浦",
+   "old_name": "子浦村",
+   "kind": "宿泊地",
+   "km": 371.1,
+   "date": "1801-06-30",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "名主甚兵衛方に泊まる",
+    "sub": "享和元年5月20日(1801年6月30日)、前の宿は長津呂",
+    "body": "享和元年5月20日(1801年6月30日)、測量隊は長津呂を発って子浦村に着きました。宿は名主甚兵衛方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "旗本領が多かった南伊豆",
+    "body": "旧高旧領取調帳の記載によると主に旗本領で構成された。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/南伊豆町"
+    ]
+   },
+   "now": {
+    "title": "南伊豆町のいま",
+    "body": "南伊豆町は、静岡県東部の伊豆半島の最南端にある町。賀茂郡に属しており、伊豆東海岸都市圏に属する町である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/南伊豆町"
+    ]
+   }
+  },
+  {
+   "index": 25,
+   "place": "岩地",
+   "old_name": "岩地村",
+   "kind": "宿泊地",
+   "km": 387.3,
+   "date": "1801-07-01",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "名主幾右衛門方に泊まる",
+    "sub": "享和元年5月21日(1801年7月1日)、前の宿は子浦",
+    "body": "享和元年5月21日(1801年7月1日)、測量隊は子浦を発って岩地村に着きました。宿は名主幾右衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "掛川藩の代官屋敷(江奈陣屋)",
+    "body": "1772年：江奈村に掛川藩の代官屋敷が設けられる。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/松崎町"
+    ]
+   },
+   "now": {
+    "title": "松崎町のいま",
+    "body": "松崎町は、静岡県賀茂郡にある町。伊豆半島南西部の海岸沿いに位置する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/松崎町"
+    ]
+   }
+  },
+  {
+   "index": 26,
+   "place": "井田子",
+   "old_name": "井田子村",
+   "kind": "宿泊地",
+   "km": 399.5,
+   "date": "1801-07-02",
+   "diary": true,
+   "specialty": {
+    "title": "西伊豆のしおかつお",
+    "era": "現在",
+    "sub": "鰹節より前の保存食から生まれたご当地グルメ",
+    "body": "西伊豆町では、鰹節が生まれる前の日本で利用されていたカツオの保存食「しおかつお」を使ったご当地グルメの開発や地域おこしが行われています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/西伊豆町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "利右衛門方に泊まる",
+    "sub": "享和元年5月22日(1801年7月2日)、前の宿は岩地",
+    "body": "享和元年5月22日(1801年7月2日)、測量隊は岩地を発って井田子村に着きました。途中の中食(昼食)は江奈でした。宿は利右衛門方でした。2泊。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "掛川藩領の田子村",
+    "body": "掛川藩領：宇久須村・田子村・浜村・中村。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/西伊豆町"
+    ]
+   },
+   "now": {
+    "title": "西伊豆町のいま",
+    "body": "西伊豆町は、静岡県の伊豆半島西岸に位置する町。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/西伊豆町"
+    ]
+   }
+  },
+  {
+   "index": 27,
+   "place": "土肥",
+   "old_name": "土肥村",
+   "kind": "宿泊地",
+   "km": 424.9,
+   "date": "1801-07-05",
+   "diary": true,
+   "specialty": {
+    "title": "伊豆のワサビ",
+    "era": "江戸時代から現在",
+    "sub": "天城山のふもとの清らかな水で育つ",
+    "body": "天城山の山麓では、清涼な水を利用して江戸時代からワサビ栽培が行われています。中伊豆地区には大規模なワサビ田が広がります。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/伊豆市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "名主源八方に泊まる",
+    "sub": "享和元年5月25日(1801年7月5日)、前の宿は宇久須",
+    "body": "享和元年5月25日(1801年7月5日)、測量隊は宇久須を発って土肥村に着きました。宿は名主源八方でした。村上嶋之丞の伊豆の国図を得る。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "ワサビ栽培が始まった天城の麓",
+    "body": "天城山の山麓では清涼な水を利用して江戸時代からワサビ栽培が行われ、中伊豆地区の筏場地区や地蔵堂地区では大規模なワサビ田が広がる。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/伊豆市"
+    ]
+   },
+   "now": {
+    "title": "伊豆市のいま",
+    "body": "伊豆市は、静岡県の伊豆半島中央部に位置する市。この半島で最大の面積を占める基礎自治体である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/伊豆市"
+    ]
+   }
+  },
+  {
+   "index": 28,
+   "place": "戸田",
+   "old_name": "戸田村",
+   "kind": "宿泊地",
+   "km": 446.4,
+   "date": "1801-07-06",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "名主弥兵衛方に泊まる",
+    "sub": "享和元年5月26日(1801年7月6日)、前の宿は土肥",
+    "body": "享和元年5月26日(1801年7月6日)、測量隊は土肥を発って戸田村に着きました。宿は名主弥兵衛方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "沼津市のいま",
+    "body": "沼津市は、静岡県の東部にある市。伊豆半島の付け根西側に位置する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/沼津市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 29,
+   "place": "江梨",
+   "old_name": "江梨村",
+   "kind": "宿泊地",
+   "km": 464.0,
+   "date": "1801-07-07",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "名主平左衛門方に泊まる",
+    "sub": "享和元年5月27日(1801年7月7日)、前の宿は戸田",
+    "body": "享和元年5月27日(1801年7月7日)、測量隊は戸田を発って江梨村に着きました。宿は名主平左衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "沼津市のいま",
+    "body": "沼津市は、静岡県の東部にある市。伊豆半島の付け根西側に位置する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/沼津市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 30,
+   "place": "口野",
+   "old_name": "口野村",
+   "kind": "宿泊地",
+   "km": 482.9,
+   "date": "1801-07-09",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "名主武兵衛方に泊まる",
+    "sub": "享和元年5月29日(1801年7月9日)、前の宿は久連",
+    "body": "享和元年5月29日(1801年7月9日)、測量隊は久連を発って口野村に着きました。宿は名主武兵衛方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "沼津市のいま",
+    "body": "沼津市は、静岡県の東部にある市。伊豆半島の付け根西側に位置する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/沼津市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  }
+ ]
+}

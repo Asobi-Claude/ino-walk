@@ -364,3 +364,17 @@ test('船の区間: 出口に着いたら、入口のカードも残す(入口�
   const w = L.whereAmI(r, L.walkBetween(r, 0, r.places.find(p => p.name === '三厩').at));
   assert.deepEqual(L.cardPlaces(r, cs, w.pos).map(c => `${c.name}${c.visit}`), ['三厩1', '吉岡1']);
 });
+
+test('本番のデータ(data/chapter2): 地点の km、深川は3回、名産・エピソードの下書きが候補地に合う', () => {
+  const read = p => JSON.parse(readFileSync(new URL(p, import.meta.url), 'utf8'));
+  const g = read('../../data/chapter2/route.geojson'), cands = read('../../data/chapter2/candidates.json');
+  const r = L.buildRoute(g, 3122.38);
+  near(r.total, 3122.38, 1e-6, '記録の距離に合わせる');
+  for (let i = 1; i < r.places.length; i++) assert.ok(r.places[i].order > r.places[i - 1].order, '行程の順のまま');
+  assert.equal(r.places.filter(p => p.name === '深川黒江町').length, 3, '出発・自宅で13泊・帰着');
+  for (const p of r.places) assert.ok(L.haversineKm(L.pointAt(r, p.at), p.coord) < 1.5, `${p.name} ${p.at}km`);
+  const chapters = read('../../app/chapters.json');
+  assert.deepEqual(chapters.map(c => c.id), ['chapter1', 'chapter2']);
+  const cards = chapters[1].story_batches.flatMap(u => L.storiesFromBatch(read(new URL(u, new URL('../', import.meta.url))), cands));
+  assert.ok(cards.length > 300 && cards.every(c => c.body && c.sources.length && cands.some(x => x.name === c.place && x.visit === c.visit)), `${cards.length} 件`);
+});

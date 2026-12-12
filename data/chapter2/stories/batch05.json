@@ -1,0 +1,1176 @@
+{
+ "batch": 5,
+ "description": "伊能歩記 第2章(第2次測量編) 名産・エピソード下書き 第5弾 (121〜150番目)",
+ "range": [
+  120,
+  149
+ ],
+ "count": 30,
+ "items": [
+  {
+   "index": 121,
+   "place": "易国間",
+   "old_name": "異国間村",
+   "kind": "宿泊地",
+   "km": 2303.1,
+   "date": "1801-11-24",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "市左衛門方に泊まる",
+    "sub": "享和元年10月19日(1801年11月24日)、前の宿は大畑",
+    "body": "享和元年10月19日(1801年11月24日)、測量隊は大畑を発って異国間村に着きました。宿は市左衛門方でした。「異国間村」は易国間のこと。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "風間浦村のいま",
+    "body": "風間浦村は、青森県下北半島北部の津軽海峡に面した本州最北の村。村の総面積の約96%が山林や原野である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/風間浦村"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 122,
+   "place": "佐井",
+   "old_name": "佐井村",
+   "kind": "宿泊地",
+   "km": 2333.4,
+   "date": "1801-11-25",
+   "diary": true,
+   "specialty": {
+    "title": "佐井のヒバ",
+    "era": "江戸時代から現在",
+    "sub": "積出し港で栄えた村",
+    "body": "佐井村は江戸時代に南部藩領となり、ヒバの産地および積出し港として、また蝦夷地への渡船港として栄えました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/佐井村"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "佐井に泊まる",
+    "sub": "享和元年10月20日(1801年11月25日)、前の宿は易国間",
+    "body": "享和元年10月20日(1801年11月25日)、測量隊は易国間を発って佐井村に着きました。ここから隊を分けて測る。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "ヒバの積出し港、蝦夷地への渡船港",
+    "body": "江戸時代には南部藩領となり、ヒバの産地および積出し港として、また、蝦夷地への渡船港として栄える。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/佐井村"
+    ]
+   },
+   "now": {
+    "title": "佐井村のいま",
+    "body": "佐井村は、青森県下北半島の西側にある村。むつ市などとともに下北地域に属する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/佐井村"
+    ]
+   }
+  },
+  {
+   "index": 123,
+   "place": "下風呂",
+   "old_name": "下風呂村",
+   "kind": "宿泊地",
+   "km": 2368.4,
+   "date": "1801-11-26",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "長右衛門方に泊まる",
+    "sub": "享和元年10月21日(1801年11月26日)、前の宿は佐井",
+    "body": "享和元年10月21日(1801年11月26日)、測量隊は佐井を発って下風呂村に着きました。宿は長右衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "藩政時代からの湯治場",
+    "body": "観光：下風呂地区は藩政時代より湯治場として知られ、毎年多くの観光客が訪れる。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/風間浦村"
+    ]
+   },
+   "now": {
+    "title": "風間浦村のいま",
+    "body": "風間浦村は、青森県下北半島北部の津軽海峡に面した本州最北の村。村の総面積の約96%が山林や原野である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/風間浦村"
+    ]
+   }
+  },
+  {
+   "index": 124,
+   "place": "大畑",
+   "old_name": "大畑村",
+   "kind": "宿泊地",
+   "km": 2393.9,
+   "date": "1801-11-27",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "大畑に泊まる",
+    "sub": "享和元年10月22日(1801年11月27日)、前の宿は下風呂",
+    "body": "享和元年10月22日(1801年11月27日)、測量隊は下風呂を発って大畑村に着きました。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "むつ市のいま",
+    "body": "むつ市は、青森県東北部の下北地方にある市。本州最北端の市である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/むつ市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 125,
+   "place": "田名部",
+   "old_name": "田名部町",
+   "kind": "宿泊地",
+   "km": 2422.6,
+   "date": "1801-11-28",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "菊池重右衛門方に泊まる",
+    "sub": "享和元年10月23日(1801年11月28日)、前の宿は大畑",
+    "body": "享和元年10月23日(1801年11月28日)、測量隊は大畑を発って田名部町に着きました。宿は菊池重右衛門方でした。出会った人々に引き止められ2泊。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "南部藩の代官所のあった田名部",
+    "body": "田名部は藩政時代には南部藩の代官所が置かれていた。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/むつ市"
+    ]
+   },
+   "now": {
+    "title": "むつ市のいま",
+    "body": "むつ市は、青森県東北部の下北地方にある市。本州最北端の市である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/むつ市"
+    ]
+   }
+  },
+  {
+   "index": 126,
+   "place": "有畑",
+   "old_name": "有畑村",
+   "kind": "宿泊地",
+   "km": 2446.1,
+   "date": "1801-11-30",
+   "diary": true,
+   "specialty": {
+    "title": "横浜町の毛豆",
+    "era": "現在",
+    "sub": "ブランド化を目ざす特産",
+    "body": "青森県の横浜町では、特産の毛豆「あおもり豊丸」「あおもり福丸」のブランド化を目ざした取り組みが行われています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/横浜町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "佐治兵衛方に泊まる",
+    "sub": "享和元年10月25日(1801年11月30日)、前の宿は田名部",
+    "body": "享和元年10月25日(1801年11月30日)、測量隊は田名部を発って有畑村に着きました。宿は佐治兵衛方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "北郡四宿場の一つ",
+    "body": "横浜は北郡四宿場の一つであり、宿屋、給水所、高札場が設けられていた。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/横浜町"
+    ]
+   },
+   "now": {
+    "title": "横浜町のいま",
+    "body": "横浜町は、青森県下北半島の中間部、陸奥湾に面する町。上北郡に属する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/横浜町"
+    ]
+   }
+  },
+  {
+   "index": 127,
+   "place": "有戸",
+   "old_name": "有戸村",
+   "kind": "宿泊地",
+   "km": 2472.4,
+   "date": "1801-12-01",
+   "diary": true,
+   "specialty": {
+    "title": "野辺地のホタテ",
+    "era": "現在",
+    "sub": "町の主要な海産物",
+    "body": "野辺地町の主要な海産物はホタテの養殖です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/野辺地町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "新兵衛方に泊まる",
+    "sub": "享和元年10月26日(1801年12月1日)、前の宿は有畑",
+    "body": "享和元年10月26日(1801年12月1日)、測量隊は有畑を発って有戸村に着きました。宿は新兵衛方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "野辺地町のいま",
+    "body": "野辺地町は、青森県下北半島の基部陸奥湾の湾頭に位置する町。上北郡に属する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/野辺地町"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 128,
+   "place": "小湊",
+   "old_name": "小湊村",
+   "kind": "宿泊地",
+   "km": 2500.0,
+   "date": "1801-12-03",
+   "diary": true,
+   "specialty": {
+    "title": "平内のほたて",
+    "era": "現在",
+    "sub": "養殖ほたて生産量日本一を誇る「ほたての町」の恵み",
+    "body": "小湊を中心とする平内町は、養殖ほたての生産量日本一を誇る「ほたての町」です。陸奥湾を取り囲む緑豊かな山々から流れ込む水が栄養を運び、旨味たっぷりに育ったほたてを町の「ほたて広場」などで味わうことができます。",
+    "sources": [
+     "https://aomori-tourism.com/spot/detail_4449.html"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "黒石藩の治めた夏泊半島と雷電宮",
+    "body": "小湊は夏泊半島のつけ根にあり、半島一帯は弘前藩の支藩である黒石藩が治めました。浅所海岸の雷電宮は歴代藩主の信仰を集め、松前藩主や幕府の巡見使も参詣したと伝わります。忠敬は寛政12年(1800)の往きにこの近くを通り、帰りの9月23日に小湊に泊まりました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/夏泊半島",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=152"
+    ]
+   },
+   "now": {
+    "title": "ハクチョウの来る町 平内町小湊",
+    "body": "小湊は今の平内町の中心で、町役場が置かれています。昭和3年(1928)に中平内村が小湊町となり、昭和30年(1955)に東平内村・西平内村と合併して平内町が生まれました。小湊川の河口の浅所海岸はハクチョウの渡来地として知られ、「小湊のハクチョウおよびその渡来地」として国の特別天然記念物になっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/平内町",
+     "https://ja.wikipedia.org/wiki/夏泊半島"
+    ]
+   },
+   "episode": {
+    "title": "寺島屋六郎兵衛方に泊まる",
+    "sub": "享和元年10月28日(1801年12月3日)、前の宿は野辺地",
+    "body": "享和元年10月28日(1801年12月3日)、測量隊は野辺地を発って小湊村に着きました。宿は寺島屋六郎兵衛方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 129,
+   "place": "野内",
+   "old_name": "野内村",
+   "kind": "宿泊地",
+   "km": 2518.7,
+   "date": "1801-12-04",
+   "diary": true,
+   "specialty": {
+    "title": "青森のホタテ",
+    "era": "現在",
+    "sub": "穏やかな湾で育つ",
+    "body": "青森市の沿岸では、陸奥湾の安定した海の環境を生かして、ホタテの養殖が営まれています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/青森市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "野内に泊まる",
+    "sub": "享和元年10月29日(1801年12月4日)、前の宿は小湊",
+    "body": "享和元年10月29日(1801年12月4日)、測量隊は小湊を発って野内村に着きました。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "青森市のいま",
+    "body": "青森市は、青森県の津軽地方・東青地域にある市。青森県の県庁所在地および人口が最多の都市であり、県内では八戸市とともに中核市に指定されている。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/青森市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 130,
+   "place": "蟹田",
+   "old_name": "蟹田村",
+   "kind": "宿泊地",
+   "km": 2553.4,
+   "date": "1801-12-06",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "大治郎方に泊まる",
+    "sub": "享和元年11月1日(1801年12月6日)、前の宿は青森",
+    "body": "享和元年11月1日(1801年12月6日)、測量隊は青森を発って蟹田村に着きました。宿は大治郎方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   },
+   "now": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 131,
+   "place": "袰月",
+   "old_name": "母衣月村",
+   "kind": "宿泊地",
+   "km": 2580.4,
+   "date": "1801-12-07",
+   "diary": true,
+   "specialty": {
+    "title": "袰月天然岩わかめ・岩もずく",
+    "era": "現在",
+    "sub": "津軽半島北端の荒波が育む豊かな海の恵み",
+    "body": "今別町袰月では、津軽海峡に面した豊かな海岸で採れる「袰月天然岩わかめ」「茎わかめ」「岩もずく」などの海産物が特産品として知られています。また美しい舎利石が拾える「舎利浜」や高野崎の景勝地としても名高い地域です。",
+    "sources": [
+     "https://fromvillage.org/articles/horoduki",
+     "https://aomori-tourism.com/spot/detail_2125.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "袰月に泊まる",
+    "sub": "享和元年11月2日(1801年12月7日)、前の宿は蟹田",
+    "body": "享和元年11月2日(1801年12月7日)、測量隊は蟹田を発って母衣月村に着きました。途中の中食(昼食)は平舘でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   },
+   "now": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 132,
+   "place": "三厩",
+   "old_name": "三厩村",
+   "kind": "宿泊地",
+   "km": 2597.3,
+   "date": "1801-12-08",
+   "diary": true,
+   "specialty": {
+    "title": "三厩マグロ",
+    "era": "現在",
+    "sub": "「ダンブ流し」の一本釣りで獲られる津軽海峡のクロマグロ",
+    "body": "龍飛岬の沖に広がる津軽海峡では、日本海から流れ込む対馬暖流の速い潮と複雑な海底地形によってマグロの好漁場が形成されています。三厩では浮きを使う伝統の一本釣り漁「ダンブ流し」で釣り上げられる「三厩マグロ」が名産です。",
+    "sources": [
+     "https://www.aomorimaguro.jp/maguro/minmaya.html"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "津軽海峡を渡る江戸後期の渡海港・三厩",
+    "body": "本州最北の津軽半島に位置する三厩は、江戸時代に奥州街道を北上してきた役人や旅人が松前・蝦夷地へ向けて船出する重要な渡海港でした。寛政12年(1800)5月10日に入った伊能忠敬一行は、工藤忠兵衛方に滞在しながら悪天候のため9日間の風待ちを余儀なくされました。5月19日になってようやく津軽侯の御船で出帆し、帰路(9月18日)や翌年の第2次測量でも再び訪れています。",
+    "sources": [
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3",
+     "https://www.aotabi.com/aomori/monogatari/inou.html",
+     "https://www.town.fukushima.hokkaido.jp/kyouiku/%E7%A6%8F%E5%B3%B6%E7%94%BA%E3%81%AE%E6%96%87%E5%8C%96%E8%B2%A1/%E7%A6%8F%E5%B3%B6%E7%94%BA%E3%81%A8%E4%BC%8A%E8%83%BD%E5%BF%A0%E6%95%AC%E5%85%A8%E5%9B%BD%E6%B8%AC%E9%87%8F/"
+    ]
+   },
+   "now": {
+    "title": "龍飛岬を望む一本釣りマグロと外ヶ浜の北端",
+    "body": "現在の三厩は青森県外ヶ浜町の北部に位置し、青森市から龍飛に至る陸奥湾・津軽海峡沿いの自然豊かな風土に息づいています。龍飛岬前の複雑な海底地形と速い対馬暖流が好漁場をつくり、「ダンブ流し」と呼ばれる独自の一本釣り漁法で「三厩マグロ」が水揚げされています。太宰治や棟方志功ら文化人に愛された物語と、青函トンネルのある地域の歴史をあわせて伝えています。",
+    "sources": [
+     "https://www.kazenomachi.net/about-1",
+     "https://www.aomorimaguro.jp/maguro/minmaya.html"
+    ]
+   },
+   "episode": {
+    "title": "工藤忠兵衛方に泊まる",
+    "sub": "享和元年11月3日(1801年12月8日)、前の宿は袰月",
+    "body": "享和元年11月3日(1801年12月8日)、測量隊は袰月を発って三厩村に着きました。宿は工藤忠兵衛方でした。2泊。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 133,
+   "place": "平舘",
+   "old_name": "平館村",
+   "kind": "宿泊地",
+   "km": 2634.6,
+   "date": "1801-12-10",
+   "diary": true,
+   "specialty": {
+    "title": "平舘の焼干し",
+    "era": "現在",
+    "sub": "陸奥湾の新鮮な魚を手作業で焼き上げる伝統のだし素材",
+    "body": "陸奥湾に面した外ヶ浜町平舘地区では、水揚げ直後の新鮮なイワシやアジなどを手作業で丁寧に焼き上げる「焼干し」が作られています。旨味をぎゅっと閉じ込めた焼干しに醤油を注いで仕上げる「焼干し醤油の素」などの特産品も人気です。",
+    "sources": [
+     "https://www.aomori-sangyo.or.jp/brand-info/sotogahama_bussan.html"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "俵ものと西洋式台場が物語る津軽海峡の要衝",
+    "body": "江戸時代の外ヶ浜地域は材木の切り出しや鉄鋼、製塩などで栄え、干し昆布や干し貝柱といった高級な「俵もの」が北前船で関西へ運ばれていました。忠敬も寛政12年(1800)5月9日に平館へ宿泊した記録が残っています。さらに幕末の弘化4年(1847)に平舘沖へ異国船が現れたことを受け、嘉永2年(1849)には弘前藩が7門の砲台を備えた西洋流の「平舘台場」を海岸の平坦地に築造しました。",
+    "sources": [
+     "https://www.kazenomachi.net/about-1",
+     "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kensiseki_20.html",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ]
+   },
+   "now": {
+    "title": "県史跡・平舘台場跡と陸奥湾の幸を守る外ヶ浜",
+    "body": "現在の平舘は、蟹田・平舘・三厩の3町村が合併して誕生した青森県外ヶ浜町の中核エリアの一つです。海岸部には土塁や砲台跡の窪地7か所・松林が残る県史跡「平舘台場跡」が保存され、幕末の海防史を今に伝えています。陸奥湾の前沖でとれる新鮮な魚介を丁寧に加工した「焼干し」など、豊かな海の恵みも地域で受け継がれています。",
+    "sources": [
+     "https://www.kazenomachi.net/about-1",
+     "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kensiseki_20.html",
+     "https://www.aomori-sangyo.or.jp/brand-info/sotogahama_bussan.html"
+    ]
+   },
+   "episode": {
+    "title": "久治郎方に泊まる",
+    "sub": "享和元年11月5日(1801年12月10日)、前の宿は三厩",
+    "body": "享和元年11月5日(1801年12月10日)、測量隊は三厩を発って平館村に着きました。宿は久治郎方でした。宗平が病気で薬を飲ませる。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 134,
+   "place": "蓬田",
+   "old_name": "蓬田",
+   "kind": "通過点",
+   "km": 2649.4,
+   "date": "1801-12-11",
+   "diary": false,
+   "specialty": {
+    "title": "蓬田村のトマト",
+    "era": "現在",
+    "sub": "4つの厳選品種が育つ津軽のトマト名産地",
+    "body": "陸奥湾沿いの蓬田村は、青森県のなかでもトマトの栽培が盛んな地域です。「津軽の雫(桃太郎)」「北の雅」「サマーセレブ」「よもぎたbabybaby」の4品種が育てられており、玉松海岸の「よもぎた物産館マルシェよもぎた」では生鮮トマトやジャム・ソースなどの加工品も並びます。",
+    "sources": [
+     "https://aomori-tourism.com/spot/detail_375.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 135,
+   "place": "青森",
+   "old_name": "青森町",
+   "kind": "宿泊地",
+   "km": 2669.6,
+   "date": "1801-12-11",
+   "diary": true,
+   "specialty": {
+    "title": "元祖 青森のっけ丼",
+    "era": "現在",
+    "sub": "市場の好きな魚介や惣菜を温かいご飯にのせる名物丼",
+    "body": "青森市内の市場で、青森ならではの新鮮な魚介類や惣菜、地元の特産物から好みの具材と量を選び、温かいご飯の上にのせて食べる名物グルメです。観光客から地元の人まで手軽に青森の海の幸を楽しめる食文化として人気を集めています。",
+    "sources": [
+     "https://nokkedon.jp/"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "寛永3年の開港で誕生した弘前藩の商港青森",
+    "body": "寛永3年(1626)、弘前藩2代藩主・津軽信枚が家臣の森山弥七郎に命じ、善知鳥村から堤ヶ浦にかけて港と町場を整えさせたことが近世都市「青森」の始まりです。その後寛文11年(1671)に御仮屋が置かれ、外が浜での商船入港を青森湊に限定したことから近江や越前の商人が集まり、弘前藩最大の商業都市へ発展しました。伊能忠敬も寛政12年(1800)5月8日に青森へ泊まり、蝦夷地への北上の道中に名を刻んでいます。",
+    "sources": [
+     "https://www.city.aomori.aomori.jp/area/aomoriayumi/im094.html",
+     "https://www.aotabi.com/ao/aomori.html",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ]
+   },
+   "now": {
+    "title": "青函連絡船の記憶とねぶたが息づく県都青森",
+    "body": "明治4年(1871)に県庁が弘前から移って以降、青森市は青森県の中心都市となり、鉄道や空港、1908年から80年間続いた青函連絡船の拠点として発展しました。現在は青森港に係留保存された「青函連絡船メモリアルシップ八甲田丸」が海の街の記憶を伝え、北海道へは新幹線と青函トンネルが結んでいます。夏を彩る青森ねぶた祭や市場で楽しむ「青森のっけ丼」が多くの旅人を惹きつけています。",
+    "sources": [
+     "https://www.aotabi.com/ao/aomori.html",
+     "https://aomori-tourism.com/spot/detail_3.html",
+     "https://nokkedon.jp/"
+    ]
+   },
+   "episode": {
+    "title": "西沢伝兵衛方に泊まる",
+    "sub": "享和元年11月6日(1801年12月11日)、前の宿は平舘",
+    "body": "享和元年11月6日(1801年12月11日)、測量隊は平舘を発って青森町に着きました。宿は西沢伝兵衛方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 136,
+   "place": "浅虫",
+   "old_name": "浅虫",
+   "kind": "通過点",
+   "km": 2685.4,
+   "date": "1801-12-12",
+   "diary": false,
+   "specialty": {
+    "title": "久慈良餅（くじらもち）",
+    "era": "現在",
+    "sub": "浅虫温泉の名を冠した老舗の伝統蒸し菓子",
+    "body": "浅虫温泉の定番銘菓として知られる「永井久慈良餅店」の蒸し菓子です。「いく久しく慈しまれる良い餅であるように」との願いが込められた名前をもち、温泉街を訪れる人々の土産として親しまれています。",
+    "sources": [
+     "https://www.kujiramochi.jp/"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 137,
+   "place": "小湊",
+   "old_name": "小湊",
+   "kind": "通過点",
+   "km": 2697.7,
+   "date": "1801-12-12",
+   "diary": false,
+   "specialty": {
+    "title": "養殖ホタテ生産量日本一の平内",
+    "era": "現在",
+    "sub": "「ホタテの町」平内町の陸奥湾ホタテ",
+    "body": "小湊を中心とする平内町は、養殖ホタテの生産量が日本一の町です。夏泊半島をかかえる平内の浜には小湊漁港をはじめ多くの漁港があり、半島には青森県のホタテガイ養殖の研究を担う県の研究所も置かれています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/平内町",
+     "https://ja.wikipedia.org/wiki/夏泊半島"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 138,
+   "place": "野辺地",
+   "old_name": "野辺地町",
+   "kind": "宿泊地",
+   "km": 2716.5,
+   "date": "1801-12-12",
+   "diary": true,
+   "specialty": {
+    "title": "ぢまきほたて・かわらけつめい茶",
+    "era": "現在",
+    "sub": "海底で自由に育つホタテと特産の薬草を練り込んだ麺",
+    "body": "陸奥湾の海底に直接稚貝をまいて育てる野辺地特産「ぢまきほたて」は、海中を自由に泳ぎ回るため身が引き締まりプリッとした歯ごたえと甘みが特徴で、平成19年(2007)に商標登録されました。特産「カワラケツメイ」を麺に練り込みホタテ出汁を合わせた「のへじ北前ラーメン」も名物です。",
+    "sources": [
+     "https://noheji-kankou.com/specialty/",
+     "https://noheji-kankou.com/kawaraketsumei/"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "盛岡藩最大の商港と北前船で栄えた野辺地湊",
+    "body": "江戸時代の野辺地湊は盛岡藩有数の商港として多くの北前船で賑わい、海と陸の交流拠点として上方からの文化も流入しました。文政10年(1827)には廻船問屋・野村治三郎によって浜町の常夜燈が建てられ、夜間に出入りする船の安全を見守りました。町の総鎮守・野辺地八幡宮の祭礼では、上方から北前船で伝わったとされる行事と陸路の文化が混ざり合う祭りが江戸期から行われていました。",
+    "sources": [
+     "https://www.town.noheji.aomori.jp/kanko/spot/293",
+     "https://www.town.noheji.aomori.jp/kanko/culture"
+    ]
+   },
+   "now": {
+    "title": "常夜燈と日本遺産を受け継ぐ陸奥湾岸の町",
+    "body": "現在の野辺地町では、文政10年建立の浜町の常夜燈が町指定史跡かつ北前船寄港地としての町のシンボルとして大切に守られています。夏まつり「のへじ祇園まつり(野辺地の山車行事)」は日本遺産構成文化財・町指定無形民俗文化財として受け継がれ、船山車と風流山車が町を練り歩きます。陸奥湾の恵みや日本一の手掘りの葉つきこかぶなど、海と大地の特産品も地域の誇りです。",
+    "sources": [
+     "https://www.town.noheji.aomori.jp/kanko/spot/293",
+     "https://www.town.noheji.aomori.jp/kanko/culture",
+     "https://noheji-kankou.com/specialty/"
+    ]
+   },
+   "episode": {
+    "title": "野坂屋与治兵衛方に泊まる",
+    "sub": "享和元年11月7日(1801年12月12日)、前の宿は青森",
+    "body": "享和元年11月7日(1801年12月12日)、測量隊は青森を発って野辺地町に着きました。宿は野坂屋与治兵衛方でした。吹雪で長者ヶ窪から引き返し、2泊。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 139,
+   "place": "七戸",
+   "old_name": "七ノ戸宿",
+   "kind": "宿泊地",
+   "km": 2733.1,
+   "date": "1801-12-14",
+   "diary": true,
+   "specialty": {
+    "title": "七戸のながいも・にんにく",
+    "era": "現在",
+    "sub": "ながいも栽培発祥の地が誇る青森の二大農産物",
+    "body": "出荷量全国1位を誇る青森県産ながいものなかでも、七戸町はながいも栽培発祥の地として知られています。地元の農協が低温貯蔵庫を活用して一年を通して出荷しているほか、同じく全国1位の青森県産にんにくの産地としても名高い町です。",
+    "sources": [
+     "https://aomori-tourism.com/gourmet/detail_2906.html"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "代官所の置かれた七戸城",
+    "body": "七戸は平安時代の後期には開かれていた土地で、南北朝時代には七戸城が南朝方の大きな拠点になりました。江戸時代は盛岡藩(南部氏)の領地で、寛文4年(1664)からは七戸城の中に代官所が置かれました。忠敬は寛政12年(1800)の往きにこの地を通り、帰りの9月25日には江渡宇右衛門の宅に泊まっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/七戸城",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=154"
+    ]
+   },
+   "now": {
+    "title": "国史跡の七戸城跡と馬産の町",
+    "body": "明治2年(1869)には七戸藩が置かれて七戸城が藩庁となり、城跡は今、国の史跡です。今の七戸町は平成17年(2005)に天間林村と合併してできた町で、ナガイモやニンニクの畑作、酪農、競走馬の生産が盛んです。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/七戸城",
+     "https://ja.wikipedia.org/wiki/七戸町"
+    ]
+   },
+   "episode": {
+    "title": "江渡宇右衛門方に泊まる",
+    "sub": "享和元年11月9日(1801年12月14日)、前の宿は野辺地",
+    "body": "享和元年11月9日(1801年12月14日)、測量隊は野辺地を発って七ノ戸宿に着きました。宿は江渡宇右衛門方でした。宗平の病で2泊。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 140,
+   "place": "五戸",
+   "old_name": "五ノ戸宿",
+   "kind": "宿泊地",
+   "km": 2766.1,
+   "date": "1801-12-16",
+   "diary": true,
+   "specialty": {
+    "title": "五戸の馬肉（桜鍋）となんばんみそ",
+    "era": "現在",
+    "sub": "みそ仕立ての桜鍋と季節の薬味として愛される郷土の味",
+    "body": "五戸町は馬肉料理の名所として知られ、老舗の尾形精肉店などが提供するみそ仕立ての桜鍋には、鍋用の南部せんべいを入れて味わう文化があります。薬味やご飯のお供として親しまれる「なんばんみそ」も五戸の特産品として人気です。",
+    "sources": [
+     "https://aomori-tourism.com/blog/2006/10/2110.html",
+     "https://www.banikuya-ogata-shop.com/"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "五戸代官所が地域を統括した奥州街道の宿場",
+    "body": "江戸時代から明治初期にかけて、五戸には周辺地域一帯を統括する「五戸代官所」が置かれ、行政と治安の拠点となっていました。南部藩内を貫く奥州街道の宿場町(五ノ戸宿)でもあり、寛政12年(1800)5月6日には伊能忠敬一行もこの地に宿泊しています。現在も町内の旧道や江渡家住宅などの歴史的資産が、往時の宿場と武士の暮らしを偲ばせています。",
+    "sources": [
+     "https://aomori-tourism.com/spot/detail_3231.html",
+     "https://www.town.gonohe.aomori.jp/kankou/annai/003.html",
+     "https://web.archive.org/web/20250615053049/https://www.inopedia.tokyo/database/diary/survey.php?id=3"
+    ]
+   },
+   "now": {
+    "title": "歴史みらいパークと馬肉食文化が息づく五戸町",
+    "body": "平成10年(1998)に開園した町内の「歴史みらいパーク」には、五戸代官所を復元した施設や図書館・木村秀政ホールが並び、地域住民の学びと憩いの場となっています。近年は八戸圏域連携中枢都市圏と連動しつつリノベーションまちづくり構想を進めるなど、暮らしやすい地域づくりにも力を入れています。馬産地ゆかりの馬肉食文化(桜鍋)やなんばんみそなど、伝統の味も今に受け継がれています。",
+    "sources": [
+     "https://aomori-tourism.com/spot/detail_3231.html",
+     "https://www.town.gonohe.aomori.jp/chosei/2026-0425-1903-104.html",
+     "https://aomori-tourism.com/blog/2006/10/2110.html"
+    ]
+   },
+   "episode": {
+    "title": "野沢屋伊八方に泊まる",
+    "sub": "享和元年11月11日(1801年12月16日)、前の宿は七戸",
+    "body": "享和元年11月11日(1801年12月16日)、測量隊は七戸を発って五ノ戸宿に着きました。宿は野沢屋伊八方でした。中食は藤島。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 141,
+   "place": "三戸",
+   "old_name": "三ノ戸宿",
+   "kind": "宿泊地",
+   "km": 2790.1,
+   "date": "1801-12-17",
+   "diary": true,
+   "specialty": {
+    "title": "三戸せんべい",
+    "era": "現在",
+    "sub": "薄くサクサクとした軽い食感が特徴の南部せんべい",
+    "body": "青森県南部地方から岩手県で親しまれる小麦粉と水で作る南部せんべいのなかでも、三戸町のものは特に薄くサクサクとした軽い食感が特徴です。焼き型の縁にできる薄い「みみ」の部分もおつまみとして好まれ、名物として親しまれています。",
+    "sources": [
+     "https://aomori-tourism.com/gourmet/detail_8774.html"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "南部氏のもとの本城 三戸城",
+    "body": "三戸は鎌倉時代のはじめに南部光行が糠部五郡を与えられて以来、南部氏の地となりました。戦国時代には南部氏の本城として三戸城が築かれ、城下町として栄えましたが、江戸時代に本城が盛岡城へ移ると、三戸には代官所が置かれました。忠敬は寛政12年(1800)の帰りの9月27日に、三戸の山辺源兵衛の宅に泊まっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/三戸町",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=156"
+    ]
+   },
+   "now": {
+    "title": "国史跡になった三戸城跡",
+    "body": "三戸城跡は町の中心の高台にあり、今は城山公園として整えられ、昭和42年(1967)に建てられた天守風の建物「温故館」が歴史資料館になっています。平成元年(1989)には綱御門が復元され、令和4年(2022)に城跡が国の史跡に指定されました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/三戸城"
+    ]
+   },
+   "episode": {
+    "title": "山野辺源兵衛方に泊まる",
+    "sub": "享和元年11月12日(1801年12月17日)、前の宿は五戸",
+    "body": "享和元年11月12日(1801年12月17日)、測量隊は五戸を発って三ノ戸宿に着きました。宿は山野辺源兵衛方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 142,
+   "place": "福岡",
+   "old_name": "福岡",
+   "kind": "通過点",
+   "km": 2807.1,
+   "date": "1801-12-18",
+   "diary": false,
+   "specialty": {
+    "title": "南部せんべい",
+    "era": "江戸時代から現在",
+    "sub": "旧南部領で450年前から親しまれてきた素朴な焼き菓子",
+    "body": "二戸や盛岡など旧南部領では、450年ほど前から野戦食や日常の主食として、かまどや囲炉裏で蕎麦粉や小麦のせんべいが焼かれてきました。福岡のある二戸市に本社を置く昭和23年創業の「巖手屋」などが、「胡麻」「落花生」「醤油」といった伝統の味を守り続けています。",
+    "sources": [
+     "https://www.iwateya.co.jp/%e5%95%86%e5%93%81%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85/"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 143,
+   "place": "一戸",
+   "old_name": "一ノ戸宿",
+   "kind": "宿泊地",
+   "km": 2824.3,
+   "date": "1801-12-18",
+   "diary": true,
+   "specialty": {
+    "title": "一戸のくるみもなかと奥中山高原の乳製品",
+    "era": "現在",
+    "sub": "町で愛される銘菓とジャージー牛乳のヨーグルト",
+    "body": "一戸町で長く親しまれる北舘菓子舗では、「くるみもなか」や世界遺産・御所野遺跡にちなんだ「はなまがりクッキー」などの銘菓が作られています。また奥中山高原のジャージー牛乳から造られるヨーグルトやアイスクリームも地域の人気特産品です。",
+    "sources": [
+     "https://www.ichinohekankou.jp/store/souvenir-2/"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "一戸南部氏の城と奥州街道の一戸宿",
+    "body": "一戸には、南部氏の一族である一戸南部氏の居城、一戸城がありました。江戸時代には奥州街道(このあたりでは松前道とも呼ばれた)の宿場一戸宿が置かれ、江戸中期からは蝦夷地の開発や防衛のための往来が増えました。忠敬は寛政12年(1800)の往きにここを通り、帰りの9月28日、雪の中を一戸に着いて泊まっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/一戸城",
+     "https://ja.wikipedia.org/wiki/奥州街道",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=157"
+    ]
+   },
+   "now": {
+    "title": "街道の面影が残る一戸町",
+    "body": "一戸城の跡は今「一戸公園」になっています。岩手町から一戸町にかけての奥州街道の跡7区間、延長8.86kmは、浪打峠をはじめ往時の姿をとどめる街道や一里塚がよく残ることから、国の史跡「奥州街道」に指定されています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/一戸城",
+     "https://ja.wikipedia.org/wiki/奥州街道"
+    ]
+   },
+   "episode": {
+    "title": "太郎兵衛方に泊まる",
+    "sub": "享和元年11月13日(1801年12月18日)、前の宿は三戸",
+    "body": "享和元年11月13日(1801年12月18日)、測量隊は三戸を発って一ノ戸宿に着きました。宿は太郎兵衛方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 144,
+   "place": "小繋",
+   "old_name": "小繋",
+   "kind": "通過点",
+   "km": 2839.5,
+   "date": "1801-12-19",
+   "diary": false,
+   "specialty": {
+    "title": "鳥越の竹細工",
+    "era": "現在（古くから受け継がれる伝統工芸）",
+    "sub": "スズタケを使って編み上げる一戸町の伝統手仕事",
+    "body": "小繋のある一戸町の鳥越地区に受け継がれる伝統工芸で、材料となるスズタケを細く割いてしなやかな籠やざるに編み上げます。地区の拠点「鳥越もみじ交遊舎」では作品の展示・販売とともに技術伝承の体験が行われています。",
+    "sources": [
+     "https://www.ichinohekankou.jp/sightseeing/activity-2/momiji-2/"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 145,
+   "place": "沼宮内",
+   "old_name": "沼宮内宿",
+   "kind": "宿泊地",
+   "km": 2863.1,
+   "date": "1801-12-19",
+   "diary": true,
+   "specialty": {
+    "title": "いわてまち焼きうどん",
+    "era": "現在",
+    "sub": "「宮古の塩」を練り込んだ麺と地元キャベツのグルメ",
+    "body": "沼宮内のある岩手町では、特産品を生かしたご当地グルメ「いわてまち焼きうどん」が親しまれています。生地に岩手県産の「宮古の塩」を練り込んだ塩味の白い生うどんを使い、地元産のキャベツなどと合わせてレストランや町内の飲食店で提供されています。",
+    "sources": [
+     "https://isigaminooka.jp/restaurantmenu/tomato_sauce_yakiudon/"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "新幹線駅とホッケー・石彫が息づく岩手町",
+    "body": "昭和30年(1955)7月に沼宮内町・一方井村・川口村・御堂村の1町3村が合併して発足した岩手町の中心地区が沼宮内です。平成14年(2002)12月に東北新幹線「いわて沼宮内駅」が開業したほか、年間約50万人が利用する道の駅「石神の丘」や国際石彫シンポジウムで知られています。また1970年の岩手国体を機にホッケーが盛んになり、オリンピック選手も輩出するスポーツのまちとなっています。",
+    "sources": [
+     "https://town.iwate.iwate.jp/town/business/kigyoyuchi-gaiyo/",
+     "https://iwate-seihoku.jp/message/iwate/"
+    ]
+   },
+   "then": {
+    "title": "奥州街道の宿場 沼宮内",
+    "body": "沼宮内は、盛岡から北へ向かう奥州街道(松前道)の宿場で、江戸中期以降は蝦夷地の開発や防衛のために往来が増えていきました。忠敬は寛政12年(1800)の往きに泊まり、帰りの9月29日にも小繋で昼食をとって沼宮内に泊まっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/奥州街道",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/searchName/entry.php?id=158"
+    ]
+   },
+   "episode": {
+    "title": "甚兵衛方に泊まる",
+    "sub": "享和元年11月14日(1801年12月19日)、前の宿は一戸",
+    "body": "享和元年11月14日(1801年12月19日)、測量隊は一戸を発って沼宮内宿に着きました。宿は甚兵衛方でした。この辺りから北上川が始まる。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 146,
+   "place": "渋民",
+   "old_name": "渋民",
+   "kind": "通過点",
+   "km": 2888.6,
+   "date": "1801-12-20",
+   "diary": false,
+   "specialty": {
+    "title": "盛岡の餅菓子",
+    "era": "現在",
+    "sub": "「べんじぇもの」と呼ばれる餅菓子",
+    "body": "渋民のある盛岡市には、「べんじぇもの(弁財物)」と呼ばれる独特な餅菓子が多くあります。くるみ味噌を塗って焼いた「お茶餅」、黒蜜を包んだひと口の餅「ぶぢょほ団子」、醤油だけを使う「醤油だんご」などです。郷土料理には、椀を重ねて次々に盛るわんこそばや、すいとんの「ひっつみ」があります。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/盛岡市"
+    ],
+    "checked": "直した"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 147,
+   "place": "盛岡",
+   "old_name": "盛岡城下",
+   "kind": "宿泊地",
+   "km": 2909.6,
+   "date": "1801-12-20",
+   "diary": true,
+   "specialty": {
+    "title": "盛岡三大麺",
+    "era": "江戸時代〜現在",
+    "sub": "麺どころ盛岡を代表するわんこそば・冷麺・じゃじゃ麺",
+    "body": "市民に麺類が深く愛される盛岡市では、「わんこそば」「盛岡冷麺」「盛岡じゃじゃ麺」が盛岡三大麺として知られています。江戸時代以来のおもてなしの心に根ざすわんこそばと、戦後以降に盛岡で定着した冷麺・じゃじゃ麺が名物として親しまれています。",
+    "sources": [
+     "http://moriokasandaimen.com/"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "三重の堀と城下町に開かれた盛岡藩の拠点",
+    "body": "戦国時代末に南部信直が本領を安堵されて成立した盛岡藩では、2代藩主利直の時代に北上川・中津川・雫石川の合流点に盛岡城を築き城下町の建設が進められました。城の周囲を二重の外堀や三重の堀で区画し、上方や江戸から迎え入れた商人や職人が町を囲む整然とした町割りが形づくられました。奥州街道の宿場・城下として、多くの旅人や商人が行き交う北東北の中心地でした。",
+    "sources": [
+     "https://www.city.morioka.iwate.jp/shisei/morioka_profile/1009292.html",
+     "https://www.city.morioka.iwate.jp/kanko_sports_bunka/rkeishi_bunkazai/moriokajo/1009475.html"
+    ]
+   },
+   "now": {
+    "title": "中核市として歩む県都盛岡と三大麺文化",
+    "body": "明治22年(1889)に全国39都市の一つとして誕生した盛岡市は、都南村・玉山村との合併を経て人口約30万人のまちへと発展し、平成20年(2008)に中核市へ移行しました。国指定史跡・盛岡城跡公園が市民や観光客に親しまれるほか、清らかな水と森林に囲まれた環境のもとで暮らしています。わんこそば・盛岡冷麺・盛岡じゃじゃ麺の「盛岡三大麺」など、独自の食文化も街の大きな魅力です。",
+    "sources": [
+     "https://www.city.morioka.iwate.jp/shisei/morioka_profile/1009292.html",
+     "https://www.city.morioka.iwate.jp/kanko_sports_bunka/rkeishi_bunkazai/moriokajo/1009475.html",
+     "http://moriokasandaimen.com/"
+    ]
+   },
+   "episode": {
+    "title": "平野屋八左衛門方に泊まる",
+    "sub": "享和元年11月15日(1801年12月20日)、前の宿は沼宮内",
+    "body": "享和元年11月15日(1801年12月20日)、測量隊は沼宮内を発って盛岡城下に着きました。宿は平野屋八左衛門方でした。2泊。盛岡候から目録をいただく。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 148,
+   "place": "日詰",
+   "old_name": "日詰",
+   "kind": "通過点",
+   "km": 2928.3,
+   "date": "1801-12-22",
+   "diary": false,
+   "specialty": {
+    "title": "自園自醸ワイン紫波と南部杜氏発祥の地",
+    "era": "現在",
+    "sub": "農家が育てるぶどうワインと酒造りの発祥地",
+    "body": "日詰のある紫波町は南部杜氏発祥の地として古くから酒造りが盛んなまちです。近年はぶどう栽培とワインづくりでも知られ、紫波フルーツパークでは町産ぶどう100%のワインや無添加のぶどうジュースなどが造られています。",
+    "sources": [
+     "https://www.shiwa-fruitspark.co.jp/",
+     "https://nanbutoji.jp/"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 149,
+   "place": "石鳥谷",
+   "old_name": "石鳥谷",
+   "kind": "通過点",
+   "km": 2946.7,
+   "date": "1801-12-22",
+   "diary": false,
+   "specialty": {
+    "title": "南部杜氏の酒造り",
+    "era": "現在（古くからの伝統技術）",
+    "sub": "石鳥谷に拠点を置く日本三大杜氏・最大の酒造り集団",
+    "body": "新潟の越後杜氏、兵庫の丹波杜氏とともに「日本三大杜氏」に数えられる南部杜氏は、花巻市石鳥谷町を拠点に活動しています。美しい自然とうまい米・水に恵まれた風土のなかで酒造りの技を磨き、現在も各地の酒蔵で活躍しています。",
+    "sources": [
+     "https://nanbutoji.jp/"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 150,
+   "place": "花巻",
+   "old_name": "花巻宿",
+   "kind": "宿泊地",
+   "km": 2958.3,
+   "date": "1801-12-22",
+   "diary": true,
+   "specialty": {
+    "title": "花巻のわんこそば",
+    "era": "現在（明治期創業の老舗が受け継ぐ）",
+    "sub": "お給仕と会話を楽しみながら味わうおもてなしの名物そば",
+    "body": "湯がきたてのおそばを一口ずつお椀によそい、食べるペースに合わせて給仕される花巻発祥の名物料理です。明治37年(1904)創業の老舗「嘉司屋」などがあり、全国にその名が広まるきっかけとなった「わんこそば全日本大会」の発祥地としても知られています。",
+    "sources": [
+     "https://iwatetabi.jp/spots/71666/"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "北松斉が築いた南部藩南端の城下・花巻",
+    "body": "豊臣秀吉の奥州仕置き後に南部氏の所領となった花巻では、城代となった北信愛(北松斉)が藩領南端の陸水交通を制する拠点として城下町の整備を進めました。城内三の丸に重臣を配し、警備の武士を住まわせた吹張小路の道路をジグザグに設けるなど防御を意識した町割りが築かれました。さらに四日町・一日市の市場と北上川小舟渡の船着き場が整えられ、現在の花巻まつりの起源とも伝わる城下町へ発展しました。",
+    "sources": [
+     "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001491/1001498.html"
+    ]
+   },
+   "now": {
+    "title": "北上平野と花巻温泉郷・早池峰山を擁するまち",
+    "body": "岩手県のほぼ中央、西の奥羽山脈と東の北上高地に挟まれた北上平野に広がる現在の花巻市は、面積908.39平方キロメートルを誇ります。城跡に花巻小学校が建つ中心市街地の先には、渓谷沿いに湧く花巻温泉郷や高山植物の宝庫・早池峰山、たろし滝や田瀬湖などの豊かな自然景観が広がっています。四季折々の自然と歴史文化が調和し、県内外から多くの人が訪れるまちです。",
+    "sources": [
+     "https://www.city.hanamaki.iwate.jp/shisei/hanamakicity/introduction/1002458.html",
+     "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001491/1001498.html"
+    ]
+   },
+   "episode": {
+    "title": "養老屋治兵衛方に泊まる",
+    "sub": "享和元年11月17日(1801年12月22日)、前の宿は盛岡",
+    "body": "享和元年11月17日(1801年12月22日)、測量隊は盛岡を発って花巻宿に着きました。宿は養老屋治兵衛方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   }
+  }
+ ]
+}

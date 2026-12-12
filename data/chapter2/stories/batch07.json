@@ -1,0 +1,240 @@
+{
+ "batch": 7,
+ "description": "伊能歩記 第2章(第2次測量編) 名産・エピソード下書き 第7弾 (181〜187番目)",
+ "range": [
+  180,
+  186
+ ],
+ "count": 7,
+ "items": [
+  {
+   "index": 181,
+   "place": "石橋",
+   "old_name": "石橋",
+   "kind": "通過点",
+   "km": 3445.6,
+   "date": "1802-01-07",
+   "diary": false,
+   "specialty": {
+    "title": "とちぎのかんぴょう",
+    "era": "江戸時代から現在",
+    "sub": "下野国に伝わって300年以上の伝統食材",
+    "body": "1712年(正徳2年)に下野国へ伝わって以来300年以上の歴史を持ち、石橋は栃木県干瓢商業協同組合が拠点を置く産地・集散地の一つです。夏に収穫した夕顔の実を紐状にむいて真夏の天日で2日間干し上げる乾物で、栃木県が全国生産量の98%を占める特産品となっています。",
+    "sources": [
+     "https://www.kanpyo.jp/",
+     "https://www.kanpyo.jp/history/",
+     "https://www.kanpyo.jp/union/sample-company2/"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 182,
+   "place": "間々田",
+   "old_name": "間々田宿",
+   "kind": "宿泊地",
+   "km": 3468.0,
+   "date": "1802-01-07",
+   "diary": true,
+   "specialty": {
+    "title": "小山うどん",
+    "era": "現在",
+    "sub": "地元に愛される名物料理",
+    "body": "間々田のある小山市は、うどんの普及に力を入れています。「小山うどん」を地元に愛される名物料理として全国に広めようと、2011年に「小山うどん会」が作られました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/小山市"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "忠敬の時代",
+    "body": "間々田宿は日光街道の宿場で、江戸の日本橋から数えて11番目でした。安永3年(1774)からは宇都宮藩が宿の管理を受け持っていました。のちの天保14年(1843)の記録では、本陣1軒、脇本陣1軒、旅籠50軒がありました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/間々田宿"
+    ]
+   },
+   "now": {
+    "title": "現在",
+    "body": "今の間々田は栃木県小山市間々田にあたります。小山市はハトムギの全国一の産地で、「小山うどん」を名物として広めています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/間々田宿",
+     "https://ja.wikipedia.org/wiki/小山市"
+    ]
+   },
+   "episode": {
+    "title": "間々田に泊まる",
+    "sub": "享和元年12月4日(1802年1月7日)、前の宿は雀宮",
+    "body": "享和元年12月4日(1802年1月7日)、測量隊は雀宮を発って間々田宿に着きました。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 183,
+   "place": "中田",
+   "old_name": "中田",
+   "kind": "通過点",
+   "km": 3486.3,
+   "date": "1802-01-08",
+   "diary": false,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 184,
+   "place": "幸手",
+   "old_name": "幸手宿",
+   "kind": "宿泊地",
+   "km": 3498.4,
+   "date": "1802-01-08",
+   "diary": true,
+   "specialty": {
+    "title": "幸手名物 塩がま",
+    "era": "江戸時代後期(文政年間)から現在",
+    "sub": "文政年間が起源と伝わる老舗の押し物菓子",
+    "body": "江戸時代の文政年間に幸手で始まったとされる伝統の和菓子で、もち米・砂糖・塩などを型に押し固めて作られます。文政年間(1818〜1830)は、忠敬が幸手を通った寛政12年(1800)より少し後です。ほっこりとした口当たりでお茶によく合い、明治9年(1876)の明治天皇東北御巡幸で幸手宿に宿泊された際にも献上された名物として今も受け継がれています。",
+    "sources": [
+     "http://www.tmo-satte.org/itsuzai/ishida.html"
+    ],
+    "checked": "直した"
+   },
+   "episode": {
+    "title": "幸手に泊まる",
+    "sub": "享和元年12月5日(1802年1月8日)、前の宿は間々田",
+    "body": "享和元年12月5日(1802年1月8日)、測量隊は間々田を発って幸手宿に着きました。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   },
+   "now": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 185,
+   "place": "粕壁",
+   "old_name": "粕壁",
+   "kind": "通過点",
+   "km": 3510.9,
+   "date": "1802-01-09",
+   "diary": false,
+   "specialty": {
+    "title": "押絵羽子板",
+    "era": "現在（戦後〜）",
+    "sub": "良質な桐の産地で受け継がれる立体的な伝統工芸",
+    "body": "戦後にかけて浅草の押絵師たちが、良質な桐の産地であった春日部に移り住んだことから始まった特産品です。桐の羽子板に、厚紙と綿を羽二重の布で立体的にくるむ押絵の技術を使い、歌舞伎役者がみえを切る表情や仕草を躍動的に仕立てています。",
+    "sources": [
+     "http://www.kasukabe-tokusan.jp/2hagoita/hago_top.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 186,
+   "place": "草加",
+   "old_name": "草加宿",
+   "kind": "宿泊地",
+   "km": 3529.8,
+   "date": "1802-01-09",
+   "diary": true,
+   "specialty": {
+    "title": "草加せんべい",
+    "era": "江戸時代から現在",
+    "sub": "米どころの保存食から日光街道の名物へ",
+    "body": "古くから米どころだった草加で、農家が余った米を団子状にして乾かした保存食がルーツとされます。江戸時代に日光街道の草加宿が栄えると茶屋や物売りで広まり、当初の塩味から、醤油が普及した幕末以降は醤油を塗った焼きせんべいが主流になって今も名産として親しまれています。",
+    "sources": [
+     "https://www.city.soka.saitama.jp/cont/s1403/010/010/020/01.html"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "直三郎方に泊まる",
+    "sub": "享和元年12月6日(1802年1月9日)、前の宿は幸手",
+    "body": "享和元年12月6日(1802年1月9日)、測量隊は幸手を発って草加宿に着きました。宿は直三郎方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   },
+   "now": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 187,
+   "place": "深川黒江町",
+   "old_name": "深川黒江町",
+   "kind": "終点",
+   "km": 3550.3,
+   "date": "1802-01-10",
+   "diary": true,
+   "specialty": {
+    "title": "亀戸の久寿餅",
+    "era": "現在",
+    "sub": "和菓子で唯一の発酵食品",
+    "body": "江東区の亀戸天神社の門前では、くず餅(久寿餅)が名物です。小麦でんぷんを発酵させて作る関東風のくず餅は、「和菓子で唯一の発酵食品」とも言われます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/くず餅"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "司天台に立ち寄って黒江町へ帰着",
+    "sub": "享和元年12月7日(1802年1月10日)、草加から深川へ",
+    "body": "享和元年12月7日(1802年1月10日)、測量隊は草加宿を発ち、司天台に立ち寄ってから、深川黒江町の自宅に帰り着きました。この日が第2次測量の最後の日です。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   }
+  }
+ ]
+}

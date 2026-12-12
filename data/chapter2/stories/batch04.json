@@ -1,0 +1,1200 @@
+{
+ "batch": 4,
+ "description": "伊能歩記 第2章(第2次測量編) 名産・エピソード下書き 第4弾 (91〜120番目)",
+ "range": [
+  90,
+  119
+ ],
+ "count": 30,
+ "items": [
+  {
+   "index": 91,
+   "place": "平磯",
+   "old_name": "平磯村",
+   "kind": "宿泊地",
+   "km": 1675.1,
+   "date": "1801-10-21",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "庄蔵方に泊まる",
+    "sub": "享和元年9月14日(1801年10月21日)、前の宿は伊里前",
+    "body": "享和元年9月14日(1801年10月21日)、測量隊は伊里前を発って平磯村に着きました。宿は庄蔵方でした。位置は推定。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "気仙沼市のいま",
+    "body": "気仙沼市は、宮城県の北東端に位置する市である。太平洋沿岸にあり、三陸海岸の一部をなす港町である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/気仙沼市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 92,
+   "place": "気仙沼",
+   "old_name": "気仙沼",
+   "kind": "宿泊地",
+   "km": 1697.7,
+   "date": "1801-10-22",
+   "diary": true,
+   "specialty": {
+    "title": "気仙沼ホルモン",
+    "era": "現在",
+    "sub": "漁船の人びとの行き交いから生まれた名物",
+    "body": "気仙沼の名物(ご当地グルメ)の一つに、気仙沼ホルモンがあります。カツオやサンマを追って各地の漁船の漁民が行き交う土地柄の中で生まれたと、気仙沼市の記事に書かれています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/気仙沼市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "日除儀右衛門(米の取引で面識のある人)方に泊まる",
+    "sub": "享和元年9月15日(1801年10月22日)、前の宿は平磯",
+    "body": "享和元年9月15日(1801年10月22日)、測量隊は平磯を発って気仙沼に着きました。宿は日除儀右衛門(米の取引で面識のある人)方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "伊達政宗の支配のもとで迎えた江戸時代",
+    "body": "この一揆は最終的に伊達政宗の協力を得て鎮圧され、以降、当地方は伊達政宗の支配下となり江戸時代を迎えた。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/気仙沼市"
+    ]
+   },
+   "now": {
+    "title": "気仙沼市のいま",
+    "body": "気仙沼市は、宮城県の北東端に位置する市である。太平洋沿岸にあり、三陸海岸の一部をなす港町である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/気仙沼市"
+    ]
+   }
+  },
+  {
+   "index": 93,
+   "place": "小館",
+   "old_name": "小館浦",
+   "kind": "宿泊地",
+   "km": 1710.4,
+   "date": "1801-10-23",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "肝入文左衛門方に泊まる",
+    "sub": "享和元年9月16日(1801年10月23日)、前の宿は気仙沼",
+    "body": "享和元年9月16日(1801年10月23日)、測量隊は気仙沼を発って小館浦に着きました。宿は肝入文左衛門方でした。位置は推定。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "気仙沼市のいま",
+    "body": "気仙沼市は、宮城県の北東端に位置する市である。太平洋沿岸にあり、三陸海岸の一部をなす港町である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/気仙沼市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 94,
+   "place": "小友",
+   "old_name": "小友村",
+   "kind": "宿泊地",
+   "km": 1735.6,
+   "date": "1801-10-25",
+   "diary": true,
+   "specialty": {
+    "title": "広田湾の養殖(昆布・牡蠣・ホタテ)",
+    "era": "現在",
+    "sub": "陸前高田の海の幸",
+    "body": "陸前高田市の広田湾では、昆布、牡蠣、ホタテ、ワカメなどの養殖漁業が行われています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/陸前高田市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "肝入与兵衛方に泊まる",
+    "sub": "享和元年9月18日(1801年10月25日)、前の宿は大沢浜",
+    "body": "享和元年9月18日(1801年10月25日)、測量隊は大沢浜を発って小友村に着きました。宿は肝入与兵衛方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "陸前高田市のいま",
+    "body": "陸前高田市は、岩手県南東部にある、太平洋に面する市。旧陸前国気仙郡に属し、隣接する同県大船渡市や宮城県気仙沼市とともに、三陸海岸のうち陸前海岸北部の中核を成す。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/陸前高田市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 95,
+   "place": "綾里",
+   "old_name": "綾里村",
+   "kind": "宿泊地",
+   "km": 1763.8,
+   "date": "1801-10-28",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "肝入与平治方に泊まる",
+    "sub": "享和元年9月21日(1801年10月28日)、前の宿は門浜",
+    "body": "享和元年9月21日(1801年10月28日)、測量隊は門浜を発って綾里村に着きました。宿は肝入与平治方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "仙台藩の港湾として栄えた大船渡の湊",
+    "body": "江戸時代：大船渡の湊は仙台藩の港湾として栄え、当時から天然の良港であった。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/大船渡市"
+    ]
+   },
+   "now": {
+    "title": "大船渡市のいま",
+    "body": "大船渡市は、岩手県南東部の太平洋沿岸地域に所在する市。陸中海岸南部最大の港湾を持つ臨海工業都市である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/大船渡市"
+    ]
+   }
+  },
+  {
+   "index": 96,
+   "place": "越喜来",
+   "old_name": "越喜来村",
+   "kind": "宿泊地",
+   "km": 1784.4,
+   "date": "1801-10-29",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "肝入善左衛門方に泊まる",
+    "sub": "享和元年9月22日(1801年10月29日)、前の宿は綾里",
+    "body": "享和元年9月22日(1801年10月29日)、測量隊は綾里を発って越喜来村に着きました。宿は肝入善左衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "大船渡市のいま",
+    "body": "大船渡市は、岩手県南東部の太平洋沿岸地域に所在する市。陸中海岸南部最大の港湾を持つ臨海工業都市である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/大船渡市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 97,
+   "place": "唐丹",
+   "old_name": "唐丹村",
+   "kind": "宿泊地",
+   "km": 1809.3,
+   "date": "1801-10-30",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "西村善太郎・肝入周蔵方に泊まる",
+    "sub": "享和元年9月23日(1801年10月30日)、前の宿は越喜来",
+    "body": "享和元年9月23日(1801年10月30日)、測量隊は越喜来を発って唐丹村に着きました。宿は西村善太郎・肝入周蔵方でした。2泊。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "釜石市のいま",
+    "body": "釜石市は、岩手県南東部、三陸海岸の中心に位置する市。旧上閉伊郡、気仙郡。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/釜石市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 98,
+   "place": "釜石",
+   "old_name": "釜石村",
+   "kind": "宿泊地",
+   "km": 1831.3,
+   "date": "1801-11-01",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "肝煎宇右衛門方に泊まる",
+    "sub": "享和元年9月25日(1801年11月1日)、前の宿は唐丹",
+    "body": "享和元年9月25日(1801年11月1日)、測量隊は唐丹を発って釜石村に着きました。途中の中食(昼食)は平田でした。宿は肝煎宇右衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "釜石市のいま",
+    "body": "釜石市は、岩手県南東部、三陸海岸の中心に位置する市。旧上閉伊郡、気仙郡。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/釜石市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 99,
+   "place": "大槌",
+   "old_name": "大槌町",
+   "kind": "宿泊地",
+   "km": 1848.9,
+   "date": "1801-11-02",
+   "diary": true,
+   "specialty": {
+    "title": "南部鼻曲がり鮭",
+    "era": "安土桃山時代末期から現在",
+    "sub": "大槌で生まれた新巻の鮭",
+    "body": "安土桃山時代の末ごろ、大槌城主の大槌孫八郎政貞が、特産の鮭を新巻(塩鮭)に加工する方法を開発し、「南部鼻曲がり鮭」の名で江戸と通商して大いに栄えたと伝えられています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/大槌町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "藤屋伝兵衛方に泊まる",
+    "sub": "享和元年9月26日(1801年11月2日)、前の宿は釜石",
+    "body": "享和元年9月26日(1801年11月2日)、測量隊は釜石を発って大槌町に着きました。宿は藤屋伝兵衛方でした。雨で2泊。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "大槌代官所のおかれた大槌",
+    "body": "大槌氏亡き後、この地は大槌城代が置かれて盛岡藩の管理下となり、その後は大槌代官所が置かれ、現在の山田町と釜石市の一部を含めた地域の行政を管轄した。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/大槌町"
+    ]
+   },
+   "now": {
+    "title": "大槌町のいま",
+    "body": "大槌町は、岩手県上閉伊郡に所在する町。東側で太平洋に面しており、三陸地方、三陸ジオパークの一部をなす。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/大槌町"
+    ]
+   }
+  },
+  {
+   "index": 100,
+   "place": "山田",
+   "old_name": "山田村",
+   "kind": "宿泊地",
+   "km": 1871.6,
+   "date": "1801-11-04",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "善助方に泊まる",
+    "sub": "享和元年9月28日(1801年11月4日)、前の宿は大槌",
+    "body": "享和元年9月28日(1801年11月4日)、測量隊は大槌を発って山田村に着きました。宿は善助方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "大槌代官所の管轄",
+    "body": "南部氏が領内統一し、盛岡藩が成立した後は、大槌代官所の管轄となる。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/山田町"
+    ]
+   },
+   "now": {
+    "title": "山田町のいま",
+    "body": "山田町は、岩手県沿岸中部の三陸地方に位置する、太平洋に面する町。中心的産業はリアス式海岸を利用した養殖を中心とする漁業や観光であるが、山間部を中心に中小工場が稼働している。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/山田町"
+    ]
+   }
+  },
+  {
+   "index": 101,
+   "place": "津軽石",
+   "old_name": "津軽石村",
+   "kind": "宿泊地",
+   "km": 1887.2,
+   "date": "1801-11-05",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "若狭屋孫八方に泊まる",
+    "sub": "享和元年9月29日(1801年11月5日)、前の宿は山田",
+    "body": "享和元年9月29日(1801年11月5日)、測量隊は山田を発って津軽石村に着きました。宿は若狭屋孫八方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "宮古市のいま",
+    "body": "宮古市は、岩手県の三陸海岸に面する市。本州最東端の地である重茂半島の魹ヶ崎を擁する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/宮古市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 102,
+   "place": "宮古",
+   "old_name": "宮古町",
+   "kind": "宿泊地",
+   "km": 1897.3,
+   "date": "1801-11-06",
+   "diary": true,
+   "specialty": {
+    "title": "宮古の瓶ウニ",
+    "era": "現在",
+    "sub": "牛乳瓶の形の瓶に入れたウニ",
+    "body": "宮古では、生のウニを牛乳瓶の形をした瓶に入れ、型崩れ防止の明礬を加えない「瓶ウニ」が長く名物でした。東日本大震災後の2018年からは、海鮮を丼飯にかけて食べる「瓶ドン」もご当地グルメとして展開されています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/宮古市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "和泉屋民右衛門方に泊まる",
+    "sub": "享和元年10月1日(1801年11月6日)、前の宿は津軽石",
+    "body": "享和元年10月1日(1801年11月6日)、測量隊は津軽石を発って宮古町に着きました。宿は和泉屋民右衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "盛岡藩の外港として開かれた宮古",
+    "body": "現在の宮古市の発祥は、盛岡藩主・南部利直によって盛岡藩の外港として宮古の町が開かれたことに由来する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/宮古市"
+    ]
+   },
+   "now": {
+    "title": "宮古市のいま",
+    "body": "宮古市は、岩手県の三陸海岸に面する市。本州最東端の地である重茂半島の魹ヶ崎を擁する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/宮古市"
+    ]
+   }
+  },
+  {
+   "index": 103,
+   "place": "田老",
+   "old_name": "田老村",
+   "kind": "宿泊地",
+   "km": 1911.1,
+   "date": "1801-11-07",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "尾張屋伝右衛門方に泊まる",
+    "sub": "享和元年10月2日(1801年11月7日)、前の宿は宮古",
+    "body": "享和元年10月2日(1801年11月7日)、測量隊は宮古を発って田老村に着きました。宿は尾張屋伝右衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "宮古市のいま",
+    "body": "宮古市は、岩手県の三陸海岸に面する市。本州最東端の地である重茂半島の魹ヶ崎を擁する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/宮古市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 104,
+   "place": "小本",
+   "old_name": "小本村",
+   "kind": "宿泊地",
+   "km": 1932.8,
+   "date": "1801-11-08",
+   "diary": true,
+   "specialty": {
+    "title": "岩泉のマツタケ",
+    "era": "現在",
+    "sub": "全国有数の産地",
+    "body": "岩泉町では、マツタケが全国有数の産地として知られ、東京や関西方面など各地に出荷されています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/岩泉町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "杢左衛門方に泊まる",
+    "sub": "享和元年10月3日(1801年11月8日)、前の宿は田老",
+    "body": "享和元年10月3日(1801年11月8日)、測量隊は田老を発って小本村に着きました。宿は杢左衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "南部牛の産地",
+    "body": "このため、この地方では農家が牛や馬を育てて販売し、現金収入を得るということが南部藩の時代から行われており、南部牛の産地となっていた。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/岩泉町"
+    ]
+   },
+   "now": {
+    "title": "岩泉町のいま",
+    "body": "岩泉町は、岩手県の中央部から東部に位置する町。下閉伊郡に属する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/岩泉町"
+    ]
+   }
+  },
+  {
+   "index": 105,
+   "place": "田野畑",
+   "old_name": "田野畑村",
+   "kind": "宿泊地",
+   "km": 1945.1,
+   "date": "1801-11-09",
+   "diary": true,
+   "specialty": {
+    "title": "田野畑のウニとアワビ",
+    "era": "現在",
+    "sub": "村の特産品",
+    "body": "田野畑村の特産品として、ウニ、アワビ、ワカメ、マツタケ、山ぶどうなどのほか、牛乳、ヨーグルト、アイスクリームなどの乳製品があります。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/田野畑村"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "太右衛門方に泊まる",
+    "sub": "享和元年10月4日(1801年11月9日)、前の宿は小本",
+    "body": "享和元年10月4日(1801年11月9日)、測量隊は小本を発って田野畑村に着きました。宿は太右衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "田野畑村のいま",
+    "body": "田野畑村は、日本の岩手県沿岸北部に位置する下閉伊郡に属する村。太平洋に面しており、村の海岸線はすべて三陸復興国立公園に指定されている。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/田野畑村"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 106,
+   "place": "黒崎",
+   "old_name": "黒崎村",
+   "kind": "宿泊地",
+   "km": 1962.2,
+   "date": "1801-11-10",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "金右衛門方に泊まる",
+    "sub": "享和元年10月5日(1801年11月10日)、前の宿は田野畑",
+    "body": "享和元年10月5日(1801年11月10日)、測量隊は田野畑を発って黒崎村に着きました。宿は金右衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "普代村のいま",
+    "body": "普代村は、岩手県にある太平洋に面した村であり、北緯40度線上世界最東端の地である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/普代村"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 107,
+   "place": "野田",
+   "old_name": "野田村",
+   "kind": "宿泊地",
+   "km": 1979.9,
+   "date": "1801-11-11",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "勘六方に泊まる",
+    "sub": "享和元年10月6日(1801年11月11日)、前の宿は黒崎",
+    "body": "享和元年10月6日(1801年11月11日)、測量隊は黒崎を発って野田村に着きました。宿は勘六方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "野田村のいま",
+    "body": "野田村は、岩手県九戸郡に属している太平洋に面した村。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/野田村"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 108,
+   "place": "久慈",
+   "old_name": "久慈湊",
+   "kind": "宿泊地",
+   "km": 1994.0,
+   "date": "1801-11-12",
+   "diary": true,
+   "specialty": {
+    "title": "久慈の琥珀",
+    "era": "現在",
+    "sub": "国内最大の採掘産地",
+    "body": "久慈市は、世界有数かつ国内最大の琥珀の採掘産地で、鉱山と加工場と博物館があります。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/久慈市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "忠右衛門方に泊まる",
+    "sub": "享和元年10月7日(1801年11月12日)、前の宿は野田",
+    "body": "享和元年10月7日(1801年11月12日)、測量隊は野田を発って久慈湊に着きました。宿は忠右衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "八戸藩領となった久慈",
+    "body": "寛文4年に盛岡藩から八戸藩が分立され、久慈市域は八戸藩領となった。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/久慈市"
+    ]
+   },
+   "now": {
+    "title": "久慈市のいま",
+    "body": "久慈市は、岩手県北東部に位置する市。北上山地を背に太平洋に面する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/久慈市"
+    ]
+   }
+  },
+  {
+   "index": 109,
+   "place": "中野",
+   "old_name": "中野村",
+   "kind": "宿泊地",
+   "km": 2013.1,
+   "date": "1801-11-13",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "清五郎方に泊まる",
+    "sub": "享和元年10月8日(1801年11月13日)、前の宿は久慈",
+    "body": "享和元年10月8日(1801年11月13日)、測量隊は久慈を発って中野村に着きました。宿は清五郎方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "八戸藩領だった洋野",
+    "body": "江戸時代は八戸藩領であった。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/洋野町"
+    ]
+   },
+   "now": {
+    "title": "洋野町のいま",
+    "body": "洋野町は、岩手県沿岸部最北端の町。九戸郡に属し、三陸海岸および三陸地方の北部に位置する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/洋野町"
+    ]
+   }
+  },
+  {
+   "index": 110,
+   "place": "角浜",
+   "old_name": "角浜村",
+   "kind": "宿泊地",
+   "km": 2030.2,
+   "date": "1801-11-14",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "久助方に泊まる",
+    "sub": "享和元年10月9日(1801年11月14日)、前の宿は中野",
+    "body": "享和元年10月9日(1801年11月14日)、測量隊は中野を発って角浜村に着きました。宿は久助方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "洋野町のいま",
+    "body": "洋野町は、岩手県沿岸部最北端の町。九戸郡に属し、三陸海岸および三陸地方の北部に位置する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/洋野町"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 111,
+   "place": "鮫",
+   "old_name": "鮫村",
+   "kind": "宿泊地",
+   "km": 2049.7,
+   "date": "1801-11-15",
+   "diary": true,
+   "specialty": {
+    "title": "いちご煮とせんべい汁",
+    "era": "現在",
+    "sub": "八戸の郷土料理",
+    "body": "八戸市の郷土料理として、南部煎餅、八戸せんべい汁、いちご煮などがあげられています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/八戸市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "甚太郎方に泊まる",
+    "sub": "享和元年10月10日(1801年11月15日)、前の宿は角浜",
+    "body": "享和元年10月10日(1801年11月15日)、測量隊は角浜を発って鮫村に着きました。宿は甚太郎方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "八戸藩の城下町",
+    "body": "八戸藩が置かれた城下町でもある。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/八戸市"
+    ]
+   },
+   "now": {
+    "title": "八戸市のいま",
+    "body": "八戸市は、青森県東部にある市。県庁所在地である青森市に次ぐ県内第二の人口を有しており、南部地方の中心都市である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/八戸市"
+    ]
+   }
+  },
+  {
+   "index": 112,
+   "place": "市川",
+   "old_name": "市川村",
+   "kind": "宿泊地",
+   "km": 2068.7,
+   "date": "1801-11-16",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "兵太方に泊まる",
+    "sub": "享和元年10月11日(1801年11月16日)、前の宿は鮫",
+    "body": "享和元年10月11日(1801年11月16日)、測量隊は鮫を発って市川村に着きました。宿は兵太方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "八戸市のいま",
+    "body": "八戸市は、青森県東部にある市。県庁所在地である青森市に次ぐ県内第二の人口を有しており、南部地方の中心都市である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/八戸市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 113,
+   "place": "浜三沢",
+   "old_name": "浜三沢村",
+   "kind": "宿泊地",
+   "km": 2096.1,
+   "date": "1801-11-17",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "嘉茂助方に泊まる",
+    "sub": "享和元年10月12日(1801年11月17日)、前の宿は市川",
+    "body": "享和元年10月12日(1801年11月17日)、測量隊は市川を発って浜三沢村に着きました。宿は嘉茂助方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "三沢市のいま",
+    "body": "三沢市は、青森県の東部にある市。在日米軍三沢基地が所在し、そこに所属の軍人・軍属とその家族で約1万人も住む。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/三沢市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 114,
+   "place": "平沼",
+   "old_name": "平沼村",
+   "kind": "宿泊地",
+   "km": 2114.7,
+   "date": "1801-11-18",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "庄八方に泊まる",
+    "sub": "享和元年10月13日(1801年11月18日)、前の宿は浜三沢",
+    "body": "享和元年10月13日(1801年11月18日)、測量隊は浜三沢を発って平沼村に着きました。宿は庄八方でした。出立してすぐ雪が降り出し、大吹雪。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "六ヶ所村のいま",
+    "body": "六ヶ所村は、青森県の下北半島太平洋岸に位置する村。上北郡に属する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/六ヶ所村"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 115,
+   "place": "尾駮",
+   "old_name": "尾鮫村",
+   "kind": "宿泊地",
+   "km": 2137.5,
+   "date": "1801-11-19",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "沖之丞方に泊まる",
+    "sub": "享和元年10月14日(1801年11月19日)、前の宿は平沼",
+    "body": "享和元年10月14日(1801年11月19日)、測量隊は平沼を発って尾鮫村に着きました。宿は沖之丞方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "六ヶ所村のいま",
+    "body": "六ヶ所村は、青森県の下北半島太平洋岸に位置する村。上北郡に属する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/六ヶ所村"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 116,
+   "place": "泊",
+   "old_name": "泊村",
+   "kind": "宿泊地",
+   "km": 2157.7,
+   "date": "1801-11-20",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "忠七方に泊まる",
+    "sub": "享和元年10月15日(1801年11月20日)、前の宿は尾駮",
+    "body": "享和元年10月15日(1801年11月20日)、測量隊は尾駮を発って泊村に着きました。宿は忠七方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "六ヶ所村のいま",
+    "body": "六ヶ所村は、青森県の下北半島太平洋岸に位置する村。上北郡に属する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/六ヶ所村"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 117,
+   "place": "小田野沢",
+   "old_name": "小田野沢村",
+   "kind": "宿泊地",
+   "km": 2175.3,
+   "date": "1801-11-21",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "肝入甚四郎方に泊まる",
+    "sub": "享和元年10月16日(1801年11月21日)、前の宿は泊",
+    "body": "享和元年10月16日(1801年11月21日)、測量隊は泊を発って小田野沢村に着きました。宿は肝入甚四郎方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "東通村のいま",
+    "body": "東通村は、青森県の下北半島北東部にある村。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/東通村"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 118,
+   "place": "尻労",
+   "old_name": "尻労村",
+   "kind": "通過点",
+   "km": 2204.1,
+   "date": "1801-11-22",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 119,
+   "place": "尻屋",
+   "old_name": "尻谷村",
+   "kind": "宿泊地",
+   "km": 2218.1,
+   "date": "1801-11-22",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "小兵衛方に泊まる",
+    "sub": "享和元年10月17日(1801年11月22日)、前の宿は小田野沢",
+    "body": "享和元年10月17日(1801年11月22日)、測量隊は小田野沢を発って尻谷村に着きました。途中の中食(昼食)は尻労でした。宿は小兵衛方でした。「尻谷村」は尻屋とみなした(推定)。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "東通村のいま",
+    "body": "東通村は、青森県の下北半島北東部にある村。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/東通村"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 120,
+   "place": "大畑",
+   "old_name": "大畑村",
+   "kind": "宿泊地",
+   "km": 2265.5,
+   "date": "1801-11-23",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "宇右衛門方に泊まる",
+    "sub": "享和元年10月18日(1801年11月23日)、前の宿は尻屋",
+    "body": "享和元年10月18日(1801年11月23日)、測量隊は尻屋を発って大畑村に着きました。宿は宇右衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "むつ市のいま",
+    "body": "むつ市は、青森県東北部の下北地方にある市。本州最北端の市である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/むつ市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  }
+ ]
+}

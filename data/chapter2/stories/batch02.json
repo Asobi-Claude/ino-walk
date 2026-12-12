@@ -1,0 +1,1212 @@
+{
+ "batch": 2,
+ "description": "伊能歩記 第2章(第2次測量編) 名産・エピソード下書き 第2弾 (31〜60番目)",
+ "range": [
+  30,
+  59
+ ],
+ "count": 30,
+ "items": [
+  {
+   "index": 31,
+   "place": "三島",
+   "old_name": "三島駅",
+   "kind": "宿泊地",
+   "km": 494.2,
+   "date": "1801-07-10",
+   "diary": true,
+   "specialty": {
+    "title": "みしまコロッケ",
+    "era": "現在",
+    "sub": "特産のメークインで作る新名物",
+    "body": "三島の特産品、三島馬鈴薯(メークイン)を使った新しい名物を作ろうという動きから生まれたコロッケです。商工会を中心としたグループが、まちおこしの一環として作っています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/三島市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "喜兵衛方に泊まる",
+    "sub": "享和元年5月30日(1801年7月10日)、前の宿は口野",
+    "body": "享和元年5月30日(1801年7月10日)、測量隊は口野を発って三島駅に着きました。宿は喜兵衛方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "東海道の三島宿",
+    "body": "江戸時代 - 江戸幕府の直轄地とされ、東海道の宿場町である三島宿が置かれる。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/三島市"
+    ]
+   },
+   "now": {
+    "title": "三島市のいま",
+    "body": "三島市は、静岡県東部にある市。伊豆半島の北端部に位置し、かつて伊豆国の国府が置かれた。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/三島市"
+    ]
+   }
+  },
+  {
+   "index": 32,
+   "place": "箱根",
+   "old_name": "箱根宿",
+   "kind": "宿泊地",
+   "km": 513.7,
+   "date": "1801-07-11",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "山本屋喜右衛門方に泊まる",
+    "sub": "享和元年6月1日(1801年7月11日)、前の宿は三島",
+    "body": "享和元年6月1日(1801年7月11日)、測量隊は三島を発って箱根宿に着きました。宿は山本屋喜右衛門方でした。箱根権現を拝む。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "箱根関所",
+    "body": "江戸時代 - 徳川家康が江戸幕府を開くと、東海道を足柄峠経由から箱根峠経由に変更させ、現在の箱根町に当たる芦ノ湖畔に箱根関所を設置し、「入鉄砲に出女」を厳重に監視した。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/箱根町"
+    ]
+   },
+   "now": {
+    "title": "箱根町のいま",
+    "body": "箱根町は、神奈川県西部にあり、足柄下郡に属する町。箱根峠の東側にあり、箱根温泉や芦ノ湖、箱根神社で有名。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/箱根町"
+    ]
+   }
+  },
+  {
+   "index": 33,
+   "place": "小田原",
+   "old_name": "小田原城下",
+   "kind": "宿泊地",
+   "km": 529.7,
+   "date": "1801-07-12",
+   "diary": true,
+   "specialty": {
+    "title": "小田原のかまぼこ",
+    "era": "現在",
+    "sub": "全国に知られる小田原の特産品",
+    "body": "小田原は、小田原提灯とかまぼこ、梅、オシツケなどの特産地として全国的に有名です。ことにかまぼこは小田原の特産品として各地に販路を広げています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/小田原市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "久野屋勘右衛門方に泊まる",
+    "sub": "享和元年6月2日(1801年7月12日)、前の宿は箱根",
+    "body": "享和元年6月2日(1801年7月12日)、測量隊は箱根を発って小田原城下に着きました。宿は久野屋勘右衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "小田原藩の城下町・小田原宿",
+    "body": "江戸時代には小田原藩の城下町、東海道小田原宿の宿場町として盛えた。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/小田原市"
+    ]
+   },
+   "now": {
+    "title": "小田原市のいま",
+    "body": "小田原市は、神奈川県の南西部に位置する市。施行時特例市に指定されている。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/小田原市"
+    ]
+   }
+  },
+  {
+   "index": 34,
+   "place": "平塚",
+   "old_name": "平塚宿",
+   "kind": "宿泊地",
+   "km": 550.8,
+   "date": "1801-07-13",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "江戸屋勘兵衛方に泊まる",
+    "sub": "享和元年6月3日(1801年7月13日)、前の宿は小田原",
+    "body": "享和元年6月3日(1801年7月13日)、測量隊は小田原を発って平塚宿に着きました。宿は江戸屋勘兵衛方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "東海道7番目の宿場、平塚宿",
+    "body": "江戸時代には東海道7番目にあたる宿場町として栄え、広大な平野があることから農業も盛んであった。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/平塚市"
+    ]
+   },
+   "now": {
+    "title": "平塚市のいま",
+    "body": "平塚市は、神奈川県の湘南地域中部に位置する市。人口は約25.8万人。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/平塚市"
+    ]
+   }
+  },
+  {
+   "index": 35,
+   "place": "戸塚",
+   "old_name": "戸塚宿",
+   "kind": "宿泊地",
+   "km": 572.5,
+   "date": "1801-07-14",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "尾張屋半兵衛方に泊まる",
+    "sub": "享和元年6月4日(1801年7月14日)、前の宿は平塚",
+    "body": "享和元年6月4日(1801年7月14日)、測量隊は平塚を発って戸塚宿に着きました。途中の中食(昼食)は藤沢でした。宿は尾張屋半兵衛方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "東海道の宿場町、戸塚宿",
+    "body": "江戸時代の1604年に成立した旧東海道の宿場町である戸塚宿が、現在の戸塚区の中心地となっている。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/戸塚区"
+    ]
+   },
+   "now": {
+    "title": "戸塚区のいま",
+    "body": "戸塚区は、横浜市を構成する18行政区のうちの一つ。「塚」は旧字体の「塚」が使われることもある。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/戸塚区"
+    ]
+   }
+  },
+  {
+   "index": 36,
+   "place": "川崎",
+   "old_name": "川崎宿",
+   "kind": "宿泊地",
+   "km": 598.7,
+   "date": "1801-07-15",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "信濃屋紋治郎方に泊まる",
+    "sub": "享和元年6月5日(1801年7月15日)、前の宿は戸塚",
+    "body": "享和元年6月5日(1801年7月15日)、測量隊は戸塚を発って川崎宿に着きました。宿は信濃屋紋治郎方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "川崎宿のいま",
+    "body": "川崎宿は、東海道五十三次の2番目の宿場である。武蔵国橘樹郡川崎領に置かれた。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/川崎宿"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 37,
+   "place": "品川",
+   "old_name": "品川",
+   "kind": "通過点",
+   "km": 610.6,
+   "date": "1801-07-16",
+   "diary": false,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 38,
+   "place": "深川黒江町",
+   "old_name": "深川黒江町",
+   "kind": "宿泊地",
+   "km": 621.2,
+   "date": "1801-07-16",
+   "diary": true,
+   "specialty": {
+    "title": "亀戸の久寿餅",
+    "era": "現在",
+    "sub": "和菓子で唯一の発酵食品",
+    "body": "江東区の亀戸天神社の門前では、くず餅(久寿餅)が名物です。小麦でんぷんを発酵させて作る関東風のくず餅は、「和菓子で唯一の発酵食品」とも言われます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/くず餅"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "水運と木材倉庫が栄えた江戸深川",
+    "body": "慶長期(1596〜1615)に深川八郎右衛門による新田開発で始まった深川は、明暦3年(1657)の大火後の市街地再開発で貯木場や武家屋敷・社寺が移され、正徳期には江戸市街地に編入されました。縦横に走る河川を生かした木材・倉庫業や米・油問屋の町として栄え、社寺の祭礼や開帳でにぎわう江戸市民の遊興地でもありました。晩年の伊能忠敬も深川黒江町に居宅を構え、ここを起点に第1次蝦夷地測量へと旅立っています。",
+    "sources": [
+     "https://www.city.koto.lg.jp/011501/kuse/profile/shokai/5362.html",
+     "https://www.city.koto.lg.jp/103020/bunkasports/bunka/bunkazaisiseki/shiseki/16044.html"
+    ]
+   },
+   "now": {
+    "title": "下町と水辺が調和する江東区深川",
+    "body": "明治11年に発足した深川区は、昭和22年(1947)に城東区と合併して現在の東京都江東区となり、東京23区の一角を担っています。現在も区内を巡る河川や橋が水辺の風景をつくり、門前仲町の一角には「伊能忠敬宅跡」が区指定史跡として保存されています。江戸の漁師町から受け継がれた郷土料理「深川めし」など、下町の人情と歴史文化が息づくまちです。",
+    "sources": [
+     "https://www.city.koto.lg.jp/011501/kuse/profile/shokai/5362.html",
+     "https://www.city.koto.lg.jp/103020/bunkasports/bunka/bunkazaisiseki/shiseki/16044.html",
+     "https://koto-kanko.jp/fukagawameshi/"
+    ]
+   },
+   "episode": {
+    "title": "深川黒江町に泊まる",
+    "sub": "享和元年6月6日(1801年7月16日)、前の宿は川崎",
+    "body": "享和元年6月6日(1801年7月16日)、測量隊は川崎を発って深川黒江町に着きました。忠敬隠居宅。いったん帰宅して13泊(蝦夷御会所へ出立届、浅草の高橋至時へ暇乞い)。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   }
+  },
+  {
+   "index": 39,
+   "place": "船橋",
+   "old_name": "船橋",
+   "kind": "通過点",
+   "km": 641.5,
+   "date": "1801-07-29",
+   "diary": false,
+   "specialty": {
+    "title": "船橋のナシ",
+    "era": "現在",
+    "sub": "栽培技術の先進地",
+    "body": "船橋市ではナシが特産で、栽培技術の先進地として知られています。ほかに、小松菜や、21世紀になって獲れるようになったホンビノス貝も名産品に数えられています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/船橋市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 40,
+   "place": "検見川",
+   "old_name": "検見川村",
+   "kind": "宿泊地",
+   "km": 666.2,
+   "date": "1801-07-30",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "清治郎方に泊まる",
+    "sub": "享和元年6月20日(1801年7月30日)、前の宿は行徳",
+    "body": "享和元年6月20日(1801年7月30日)、測量隊は行徳を発って検見川村に着きました。宿は清治郎方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "花見川区のいま",
+    "body": "花見川区は、千葉県千葉市を構成する行政区の一つ。花見川千本桜緑地や花見川サイクリングロードなど花見川周辺は桜の名所となっている大規模な住宅造成地区。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/花見川区"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 41,
+   "place": "五井",
+   "old_name": "五井村",
+   "kind": "宿泊地",
+   "km": 686.1,
+   "date": "1801-07-31",
+   "diary": true,
+   "specialty": {
+    "title": "姉崎いちじく",
+    "era": "現在",
+    "sub": "市原市姉崎地区の特産物",
+    "body": "市原市の姉崎地区は、姉崎いちじくの産地です。皇室に献上されたこともあると、市原市の記事に書かれています。姉崎大根も同じ地区の特産物です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/市原市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "本陣 甚五左衛門方に泊まる",
+    "sub": "享和元年6月21日(1801年7月31日)、前の宿は検見川",
+    "body": "享和元年6月21日(1801年7月31日)、測量隊は検見川を発って五井村に着きました。宿は本陣 甚五左衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "五井藩の置かれた市原",
+    "body": "近世の幕藩体制下では五井藩、鶴牧藩、旗本の陣屋として伊丹陣屋が知られている。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/市原市"
+    ]
+   },
+   "now": {
+    "title": "市原市のいま",
+    "body": "市原市は、千葉県中央部の千葉地域に位置する市。人口は約26.4万人で、千葉県では柏市に次いで第6位の規模である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/市原市"
+    ]
+   }
+  },
+  {
+   "index": 42,
+   "place": "中島",
+   "old_name": "中島村",
+   "kind": "宿泊地",
+   "km": 709.2,
+   "date": "1801-08-01",
+   "diary": true,
+   "specialty": {
+    "title": "木更津ののりとあさり",
+    "era": "現在",
+    "sub": "東京湾の海の幸",
+    "body": "木更津市の名産品として、東京湾で獲れる「のり」や「あさり」「ハマグリ」などの海産物があげられます。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/木更津市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "名主惣七郎方に泊まる",
+    "sub": "享和元年6月22日(1801年8月1日)、前の宿は五井",
+    "body": "享和元年6月22日(1801年8月1日)、測量隊は五井を発って中島村に着きました。宿は名主惣七郎方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "木更津市のいま",
+    "body": "木更津市は、千葉県の南西部に位置する市。人口約13.6万人。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/木更津市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 43,
+   "place": "富津",
+   "old_name": "富津村",
+   "kind": "宿泊地",
+   "km": 732.1,
+   "date": "1801-08-03",
+   "diary": true,
+   "specialty": {
+    "title": "竹岡ラーメン",
+    "era": "現在",
+    "sub": "富津の海ぞいのご当地ラーメン",
+    "body": "富津市の竹岡地区には、竹岡ラーメンというご当地ラーメンがあります。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/富津市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "名主嘉左衛門方に泊まる",
+    "sub": "享和元年6月24日(1801年8月3日)、前の宿は木更津",
+    "body": "享和元年6月24日(1801年8月3日)、測量隊は木更津を発って富津村に着きました。宿は名主嘉左衛門方でした。人見村の妙見に登って測る。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "富津市のいま",
+    "body": "富津市は、千葉県の南部に位置する市。都市雇用圏における東京都市圏。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/富津市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 44,
+   "place": "湊",
+   "old_name": "湊村天神山",
+   "kind": "宿泊地",
+   "km": 748.0,
+   "date": "1801-08-04",
+   "diary": true,
+   "specialty": {
+    "title": "富津の海苔・アサリ・アオヤギ",
+    "era": "現在",
+    "sub": "海産物の産地",
+    "body": "富津市は、海苔やアサリ、バカガイ(アオヤギ)などの海産物の産地となっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/富津市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "五郎右衛門方に泊まる",
+    "sub": "享和元年6月25日(1801年8月4日)、前の宿は富津",
+    "body": "享和元年6月25日(1801年8月4日)、測量隊は富津を発って湊村天神山に着きました。途中の中食(昼食)は八幡でした。宿は五郎右衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "富津市のいま",
+    "body": "富津市は、千葉県の南部に位置する市。都市雇用圏における東京都市圏。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/富津市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 45,
+   "place": "吉浜",
+   "old_name": "吉浜村",
+   "kind": "宿泊地",
+   "km": 766.0,
+   "date": "1801-08-06",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "名主久右衛門方に泊まる",
+    "sub": "享和元年6月27日(1801年8月6日)、前の宿は金谷",
+    "body": "享和元年6月27日(1801年8月6日)、測量隊は金谷を発って吉浜村に着きました。宿は名主久右衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "鋸南町のいま",
+    "body": "鋸南町は、千葉県の南部に位置し、安房郡に属する町。南房総地域観光圏の観光都市。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/鋸南町"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 46,
+   "place": "岡本",
+   "old_name": "岡本村",
+   "kind": "宿泊地",
+   "km": 780.7,
+   "date": "1801-08-08",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "浄土宗金池山西方寺方に泊まる",
+    "sub": "享和元年6月29日(1801年8月8日)、前の宿は勝山",
+    "body": "享和元年6月29日(1801年8月8日)、測量隊は勝山を発って岡本村に着きました。宿は浄土宗金池山西方寺方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "南房総市のいま",
+    "body": "南房総市は、千葉県の南部に位置する市。関東地方および千葉県最南端の自治体。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/南房総市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 47,
+   "place": "洲崎",
+   "old_name": "洲崎村",
+   "kind": "宿泊地",
+   "km": 799.5,
+   "date": "1801-08-10",
+   "diary": true,
+   "specialty": {
+    "title": "館山炙り海鮮丼",
+    "era": "現在",
+    "sub": "館山の新しいご当地グルメ",
+    "body": "館山市では、館山新・ご当地グルメ推進協議会が定めた条件を満たす「館山炙り海鮮丼」を、複数の店舗が提供しています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/館山市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "名主仁右衛門方に泊まる",
+    "sub": "享和元年7月2日(1801年8月10日)、前の宿は那古",
+    "body": "享和元年7月2日(1801年8月10日)、測量隊は那古を発って洲崎村に着きました。宿は名主仁右衛門方でした。富士・大島が見えず、雨で4泊。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "館山市のいま",
+    "body": "館山市は、千葉県の南部に位置する市。都市雇用圏における館山都市圏の中心都市であり、館山商圏を形成する準商業中心都市および南房総観光圏の観光都市。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/館山市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 48,
+   "place": "滝口",
+   "old_name": "滝口村",
+   "kind": "宿泊地",
+   "km": 816.4,
+   "date": "1801-08-14",
+   "diary": true,
+   "specialty": {
+    "title": "白浜・千倉のアワビ養殖",
+    "era": "現在",
+    "sub": "全国で初めて取り組まれた一環養殖",
+    "body": "旧白浜町では、アワビの漁獲量の減少を受けて、千葉県水産部がアワビの一環養殖の研究に全国で初めて着手しました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/南房総市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "名主兼代官 福原庄兵衛方に泊まる",
+    "sub": "享和元年7月6日(1801年8月14日)、前の宿は洲崎",
+    "body": "享和元年7月6日(1801年8月14日)、測量隊は洲崎を発って滝口村に着きました。宿は名主兼代官 福原庄兵衛方でした。洲崎から富士・大山・天城を測る。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "南房総市のいま",
+    "body": "南房総市は、千葉県の南部に位置する市。関東地方および千葉県最南端の自治体。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/南房総市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 49,
+   "place": "北朝夷",
+   "old_name": "北朝夷村",
+   "kind": "宿泊地",
+   "km": 833.8,
+   "date": "1801-08-15",
+   "diary": true,
+   "specialty": {
+    "title": "南房総の花",
+    "era": "現在",
+    "sub": "温暖な気候を生かした花卉栽培",
+    "body": "南房総市では、温暖な気候を生かして、斜面のビニールハウスの温室栽培などで花卉栽培が盛んに行われています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/南房総市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "名主十左衛門方に泊まる",
+    "sub": "享和元年7月7日(1801年8月15日)、前の宿は滝口",
+    "body": "享和元年7月7日(1801年8月15日)、測量隊は滝口を発って北朝夷村に着きました。宿は名主十左衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "南房総市のいま",
+    "body": "南房総市は、千葉県の南部に位置する市。関東地方および千葉県最南端の自治体。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/南房総市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 50,
+   "place": "江見",
+   "old_name": "江見村",
+   "kind": "宿泊地",
+   "km": 850.5,
+   "date": "1801-08-16",
+   "diary": true,
+   "specialty": {
+    "title": "鴨川のおらが丼",
+    "era": "現在",
+    "sub": "鴨川のご当地グルメの丼",
+    "body": "鴨川市のご当地グルメの丼として「おらが丼」があります。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/鴨川市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "真言宗清水山浄照寺方に泊まる",
+    "sub": "享和元年7月8日(1801年8月16日)、前の宿は北朝夷",
+    "body": "享和元年7月8日(1801年8月16日)、測量隊は北朝夷を発って江見村に着きました。宿は真言宗清水山浄照寺方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "鴨川市のいま",
+    "body": "鴨川市は、千葉県南東部に位置する市。南房総観光圏の観光都市。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/鴨川市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 51,
+   "place": "天津",
+   "old_name": "天津村",
+   "kind": "宿泊地",
+   "km": 869.8,
+   "date": "1801-08-17",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "名主弥兵衛方に泊まる",
+    "sub": "享和元年7月9日(1801年8月17日)、前の宿は江見",
+    "body": "享和元年7月9日(1801年8月17日)、測量隊は江見を発って天津村に着きました。宿は名主弥兵衛方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "鴨川市のいま",
+    "body": "鴨川市は、千葉県南東部に位置する市。南房総観光圏の観光都市。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/鴨川市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 52,
+   "place": "興津",
+   "old_name": "興津村",
+   "kind": "宿泊地",
+   "km": 883.8,
+   "date": "1801-08-18",
+   "diary": true,
+   "specialty": {
+    "title": "勝浦タンタンメン",
+    "era": "現在",
+    "sub": "まちおこし団体が広めたご当地ラーメン",
+    "body": "勝浦市のご当地ラーメン「勝浦タンタンメン」は、まちおこし団体「熱血!!勝浦タンタンメン船団」の地域PR活動により有名になり、2015年のB-1グランプリで金賞を受けました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/勝浦市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "名主孫左衛門方に泊まる",
+    "sub": "享和元年7月10日(1801年8月18日)、前の宿は天津",
+    "body": "享和元年7月10日(1801年8月18日)、測量隊は天津を発って興津村に着きました。宿は名主孫左衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "勝浦市のいま",
+    "body": "勝浦市は、千葉県南東部に位置する市。市内海岸部と海域公園は南房総国定公園に指定されている。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/勝浦市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 53,
+   "place": "岩和田",
+   "old_name": "岩和田村",
+   "kind": "宿泊地",
+   "km": 903.4,
+   "date": "1801-08-20",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "名主庄兵衛方に泊まる",
+    "sub": "享和元年7月12日(1801年8月20日)、前の宿は勝浦",
+    "body": "享和元年7月12日(1801年8月20日)、測量隊は勝浦を発って岩和田村に着きました。宿は名主庄兵衛方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "御宿町のいま",
+    "body": "御宿町は、千葉県の南部に位置し、夷隅郡に属する町。海岸部は南房総国定公園に指定されている。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/御宿町"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 54,
+   "place": "小浜",
+   "old_name": "小浜村",
+   "kind": "宿泊地",
+   "km": 917.2,
+   "date": "1801-08-21",
+   "diary": true,
+   "specialty": {
+    "title": "イセエビ",
+    "era": "現在",
+    "sub": "大原の沖の岩礁がつくる好漁場",
+    "body": "いすみ市の大原漁港の沖合には、日本最大級の岩礁群があり、イセエビの漁獲量は日本一とされています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/いすみ市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "小浜に泊まる",
+    "sub": "享和元年7月13日(1801年8月21日)、前の宿は岩和田",
+    "body": "享和元年7月13日(1801年8月21日)、測量隊は岩和田を発って小浜村に着きました。位置は推定(今のいすみ市岬町あたり)。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "大多喜藩の領地",
+    "body": "市域の多くは大多喜藩の領地であったが、本多氏の転封後は、大多喜藩、苅谷藩をはじめ旗本領や各藩の飛地領に細分化された。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/いすみ市"
+    ]
+   },
+   "now": {
+    "title": "いすみ市のいま",
+    "body": "いすみ市は、千葉県の南東部に位置する市。太東岬から南方の海岸部は南房総国定公園に指定されている。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/いすみ市"
+    ]
+   }
+  },
+  {
+   "index": 55,
+   "place": "中里",
+   "old_name": "中里村",
+   "kind": "宿泊地",
+   "km": 935.6,
+   "date": "1801-08-22",
+   "diary": true,
+   "specialty": {
+    "title": "白子の玉ねぎ",
+    "era": "現在",
+    "sub": "白子町の特産品とご当地料理",
+    "body": "白子町の特産品は玉ねぎです。玉ねぎとトマトのスープに、九十九里沖で獲れた青魚のつみれを加えた「白子流ブイヤベース」が、ご当地料理になっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/白子町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "名主五左衛門方に泊まる",
+    "sub": "享和元年7月14日(1801年8月22日)、前の宿は小浜",
+    "body": "享和元年7月14日(1801年8月22日)、測量隊は小浜を発って中里村に着きました。宿は名主五左衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "九十九里いわし漁の繁栄",
+    "body": "九十九里いわし漁発祥の地であり江戸時代には漁業による繁栄があった。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/白子町"
+    ]
+   },
+   "now": {
+    "title": "白子町のいま",
+    "body": "白子町は、千葉県の東部に位置し、長生郡に属する町。都市雇用圏における東京都市圏。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/白子町"
+    ]
+   }
+  },
+  {
+   "index": 56,
+   "place": "本須賀",
+   "old_name": "本須賀村",
+   "kind": "宿泊地",
+   "km": 953.3,
+   "date": "1801-08-23",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "五左衛門方に泊まる",
+    "sub": "享和元年7月15日(1801年8月23日)、前の宿は中里",
+    "body": "享和元年7月15日(1801年8月23日)、測量隊は中里を発って本須賀村に着きました。宿は五左衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "山武市のいま",
+    "body": "山武市は、千葉県東部に位置する市。都市雇用圏における東京都市圏に属する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/山武市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 57,
+   "place": "井戸野",
+   "old_name": "井戸野村",
+   "kind": "宿泊地",
+   "km": 980.0,
+   "date": "1801-08-25",
+   "diary": true,
+   "specialty": {
+    "title": "旭の丸干しイワシ",
+    "era": "江戸時代から現在",
+    "sub": "江戸時代から続く地場産業",
+    "body": "丸干しイワシは、江戸時代から引き継がれる旭市の地場産業で、生産量は日本一とされています。シラウオを塩で炊いて天日干しした品も特産です。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/旭市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "名主庄左衛門方に泊まる",
+    "sub": "享和元年7月17日(1801年8月25日)、前の宿は屋形",
+    "body": "享和元年7月17日(1801年8月25日)、測量隊は屋形を発って井戸野村に着きました。宿は名主庄左衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "旭市のいま",
+    "body": "旭市は、千葉県の北東部に位置する市。基幹産業として近郊農業が盛んであり、千葉県内第1位・全国第5位の農業産出額である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/旭市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 58,
+   "place": "飯沼",
+   "old_name": "飯沼村東町",
+   "kind": "宿泊地",
+   "km": 1005.1,
+   "date": "1801-08-26",
+   "diary": true,
+   "specialty": {
+    "title": "銚子のしょうゆ",
+    "era": "江戸時代から現在",
+    "sub": "元和年間から続く醤油の銘醸地",
+    "body": "銚子は、江戸時代の元和年間より続く醤油の銘醸地です。ヤマサ醤油・ヒゲタ醤油を中心に、醤油産業が集まっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/銚子市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "田中吉之丞方に泊まる",
+    "sub": "享和元年7月18日(1801年8月26日)、前の宿は井戸野",
+    "body": "享和元年7月18日(1801年8月26日)、測量隊は井戸野を発って飯沼村東町に着きました。宿は田中吉之丞方でした。9泊。犬若岬から測量。病気と雨で逗留。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "国のとっぱずれの銚子",
+    "body": "関東地方の最東端であり、江戸時代には「ほととぎす銚子は国のとっぱずれ」の句が詠まれた。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/銚子市"
+    ]
+   },
+   "now": {
+    "title": "銚子市のいま",
+    "body": "銚子市は、千葉県北東部の市。関東最東端に位置し、日本列島で最も早く初日の出を望む。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/銚子市"
+    ]
+   }
+  },
+  {
+   "index": 59,
+   "place": "矢田部",
+   "old_name": "矢田部村",
+   "kind": "宿泊地",
+   "km": 1019.1,
+   "date": "1801-09-04",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "名主安藤五郎左衛門方に泊まる",
+    "sub": "享和元年7月27日(1801年9月4日)、前の宿は飯沼",
+    "body": "享和元年7月27日(1801年9月4日)、測量隊は飯沼を発って矢田部村に着きました。宿は名主安藤五郎左衛門方でした。銚子から利根川を渡った。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "神栖市のいま",
+    "body": "神栖市は、茨城県の鹿行地域にある市。県の最東南端に位置し、千葉県と接する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/神栖市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 60,
+   "place": "国末",
+   "old_name": "国末村",
+   "kind": "宿泊地",
+   "km": 1044.8,
+   "date": "1801-09-05",
+   "diary": true,
+   "specialty": {
+    "title": "鹿嶋のハマグリ",
+    "era": "現在",
+    "sub": "全国的に知られる",
+    "body": "鹿嶋市では、タコやヒラメなどが有名で、特にハマグリは全国的にも知られています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/鹿嶋市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "名主利左衛門方に泊まる",
+    "sub": "享和元年7月28日(1801年9月5日)、前の宿は矢田部",
+    "body": "享和元年7月28日(1801年9月5日)、測量隊は矢田部を発って国末村に着きました。宿は名主利左衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "天領と旗本領に分けて治められた鹿島",
+    "body": "1614年 - 里見忠義が倉吉藩に減転封され、鹿島は天領や旗本知行地、守山藩の飛び地などに分割統治となる。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/鹿嶋市"
+    ]
+   },
+   "now": {
+    "title": "鹿嶋市のいま",
+    "body": "鹿嶋市は、茨城県南東部の鹿行地域に位置する市。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/鹿嶋市"
+    ]
+   }
+  }
+ ]
+}

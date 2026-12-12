@@ -1,0 +1,1210 @@
+{
+ "batch": 3,
+ "description": "伊能歩記 第2章(第2次測量編) 名産・エピソード下書き 第3弾 (61〜90番目)",
+ "range": [
+  60,
+  89
+ ],
+ "count": 30,
+ "items": [
+  {
+   "index": 61,
+   "place": "汲上",
+   "old_name": "汲上村",
+   "kind": "宿泊地",
+   "km": 1068.1,
+   "date": "1801-09-06",
+   "diary": true,
+   "specialty": {
+    "title": "鉾田のメロン",
+    "era": "現在",
+    "sub": "糖度の高いプレミアムメロン",
+    "body": "鉾田市の直売所では、2011年から、糖度18%を誇るプレミアムランクのメロンが販売されています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/鉾田市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "田舎旅館方に泊まる",
+    "sub": "享和元年7月29日(1801年9月6日)、前の宿は国末",
+    "body": "享和元年7月29日(1801年9月6日)、測量隊は国末を発って汲上村に着きました。宿は田舎旅館方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "鉾田市のいま",
+    "body": "鉾田市は、茨城県南東部の鹿行地域にある市。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/鉾田市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 62,
+   "place": "成田",
+   "old_name": "成田村",
+   "kind": "宿泊地",
+   "km": 1088.0,
+   "date": "1801-09-07",
+   "diary": true,
+   "specialty": {
+    "title": "大洗のあんこう鍋",
+    "era": "現在",
+    "sub": "大洗の冬の名物料理",
+    "body": "大洗町は、アンコウ・シラス・ハマグリなどの農水産物が特産で、冬の名物料理があんこう鍋です。水戸藩で古くから食べられていたアンコウの伝統料理に「共酢」もあります。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/大洗町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "名主忠治郎方に泊まる",
+    "sub": "享和元年7月30日(1801年9月7日)、前の宿は汲上",
+    "body": "享和元年7月30日(1801年9月7日)、測量隊は汲上を発って成田村に着きました。宿は名主忠治郎方でした。ここから筑波山も測る。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "大洗町のいま",
+    "body": "大洗町は、茨城県中部の県央地域に位置し、太平洋岸にある町。東茨城郡に属する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/大洗町"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 63,
+   "place": "村松",
+   "old_name": "村松村",
+   "kind": "宿泊地",
+   "km": 1112.5,
+   "date": "1801-09-08",
+   "diary": true,
+   "specialty": {
+    "title": "東海村のサツマイモ",
+    "era": "現在",
+    "sub": "村のPRの中心になっている特産",
+    "body": "東海村の特産はサツマイモで、「イモゾー」という愛称のゆるキャラを作るなど、PRを前面に押し出しています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/東海村"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "村松に泊まる",
+    "sub": "享和元年8月1日(1801年9月8日)、前の宿は成田",
+    "body": "享和元年8月1日(1801年9月8日)、測量隊は成田を発って村松村に着きました。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "水戸徳川家の支配下",
+    "body": "1602年 - 佐竹氏が秋田藩に移り、水戸徳川家の支配下に入る。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/東海村"
+    ]
+   },
+   "now": {
+    "title": "東海村のいま",
+    "body": "東海村は、茨城県県央地域の村。那珂郡に属し、同郡を構成する唯一の町村でもある。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/東海村"
+    ]
+   }
+  },
+  {
+   "index": 64,
+   "place": "会瀬",
+   "old_name": "会瀬村",
+   "kind": "宿泊地",
+   "km": 1130.5,
+   "date": "1801-09-09",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "会瀬に泊まる",
+    "sub": "享和元年8月2日(1801年9月9日)、前の宿は村松",
+    "body": "享和元年8月2日(1801年9月9日)、測量隊は村松を発って会瀬村に着きました。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "日立市のいま",
+    "body": "日立市は、茨城県の北東部、県北地域にある太平洋に臨む市。市域の大半は旧多賀郡で、一部は久慈郡。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/日立市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 65,
+   "place": "足洗",
+   "old_name": "足洗村",
+   "kind": "宿泊地",
+   "km": 1166.7,
+   "date": "1801-09-10",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "足洗に泊まる",
+    "sub": "享和元年8月3日(1801年9月10日)、前の宿は会瀬",
+    "body": "享和元年8月3日(1801年9月10日)、測量隊は会瀬を発って足洗村に着きました。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "北茨城市のいま",
+    "body": "北茨城市は、関東地方の北部、茨城県北東部の県北地域にある市。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/北茨城市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 66,
+   "place": "小名浜米野",
+   "old_name": "小名浜米野村",
+   "kind": "宿泊地",
+   "km": 1191.7,
+   "date": "1801-09-12",
+   "diary": true,
+   "specialty": {
+    "title": "メヒカリとウニの貝焼き",
+    "era": "現在",
+    "sub": "常磐ものと呼ばれる魚",
+    "body": "いわき市の沿海で獲れる魚は「常磐物」と呼ばれます。特にメヒカリと、ウニの貝焼きが特産とされています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/いわき市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "名主栄助方に泊まる",
+    "sub": "享和元年8月5日(1801年9月12日)、前の宿は平潟",
+    "body": "享和元年8月5日(1801年9月12日)、測量隊は平潟を発って小名浜米野村に着きました。宿は名主栄助方でした。雨で3泊。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "いわき市のいま",
+    "body": "いわき市は、福島県の浜通り南部に位置する市。中核市に指定されている。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/いわき市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 67,
+   "place": "四倉",
+   "old_name": "四倉村",
+   "kind": "宿泊地",
+   "km": 1217.7,
+   "date": "1801-09-15",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "鈴木甚左衛門方に泊まる",
+    "sub": "享和元年8月8日(1801年9月15日)、前の宿は小名浜米野",
+    "body": "享和元年8月8日(1801年9月15日)、測量隊は小名浜米野を発って四倉村に着きました。宿は鈴木甚左衛門方でした。2泊。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "いわき市のいま",
+    "body": "いわき市は、福島県の浜通り南部に位置する市。中核市に指定されている。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/いわき市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 68,
+   "place": "下北迫",
+   "old_name": "下北迫村",
+   "kind": "宿泊地",
+   "km": 1239.9,
+   "date": "1801-09-17",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "下北迫に泊まる",
+    "sub": "享和元年8月10日(1801年9月17日)、前の宿は四倉",
+    "body": "享和元年8月10日(1801年9月17日)、測量隊は四倉を発って下北迫村に着きました。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "浜街道の広野宿",
+    "body": "江戸時代頃までは、農村としてだけでなく、浜街道広野宿の宿場町としても栄えた。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/広野町"
+    ]
+   },
+   "now": {
+    "title": "広野町のいま",
+    "body": "広野町は、福島県浜通りに位置し、双葉郡に属する町。いわき都市圏を構成する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/広野町"
+    ]
+   }
+  },
+  {
+   "index": 69,
+   "place": "小浜",
+   "old_name": "小浜村",
+   "kind": "宿泊地",
+   "km": 1254.4,
+   "date": "1801-09-18",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "小浜に泊まる",
+    "sub": "享和元年8月11日(1801年9月18日)、前の宿は下北迫",
+    "body": "享和元年8月11日(1801年9月18日)、測量隊は下北迫を発って小浜村に着きました。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "磐城平藩領から幕領へ",
+    "body": "江戸時代には、富岡は当初磐城平藩領に属したが、延享4年に井上氏が藩主になると、富岡を含む楢葉郡は平藩領から外されて幕領に編入され、小名浜代官所の支配地となった。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/富岡町"
+    ]
+   },
+   "now": {
+    "title": "富岡町のいま",
+    "body": "富岡町は、福島県浜通りに位置し、双葉郡に属する町。2011年に発生した福島第一原子力発電所事故の影響で、北東部は現在においても帰還困難区域に指定され、立ち入りが制限されている。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/富岡町"
+    ]
+   }
+  },
+  {
+   "index": 70,
+   "place": "受戸",
+   "old_name": "受戸村",
+   "kind": "宿泊地",
+   "km": 1279.4,
+   "date": "1801-09-19",
+   "diary": true,
+   "specialty": {
+    "title": "なみえ焼そば",
+    "era": "現在",
+    "sub": "太い麺のご当地グルメ",
+    "body": "浪江町のご当地グルメが「なみえ焼そば」(ふとっちょ焼きそば)です。2008年に、浪江町商工会青年部が中心となって普及をはかる団体「浪江焼麺太国」が発足しました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/浪江町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "受戸に泊まる",
+    "sub": "享和元年8月12日(1801年9月19日)、前の宿は小浜",
+    "body": "享和元年8月12日(1801年9月19日)、測量隊は小浜を発って受戸村に着きました。日記は「受戸村」だが「請戸」のこと。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "相馬中村藩の領地",
+    "body": "中世以降は相馬氏の地盤であり、江戸時代は相馬中村藩が治めていた。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/浪江町"
+    ]
+   },
+   "now": {
+    "title": "浪江町のいま",
+    "body": "浪江町は、福島県浜通りに位置し、双葉郡に属する町。町内東部の請戸漁港  は、福島県の最東端にあたる。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/浪江町"
+    ]
+   }
+  },
+  {
+   "index": 71,
+   "place": "塚原",
+   "old_name": "塚原村",
+   "kind": "宿泊地",
+   "km": 1308.8,
+   "date": "1801-09-20",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "百姓の隠居宅方に泊まる",
+    "sub": "享和元年8月13日(1801年9月20日)、前の宿は受戸",
+    "body": "享和元年8月13日(1801年9月20日)、測量隊は受戸を発って塚原村に着きました。宿は百姓の隠居宅方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "南相馬市のいま",
+    "body": "南相馬市は、福島県浜通り北部に位置する市。相双地方で最多の人口を有する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/南相馬市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 72,
+   "place": "烏崎",
+   "old_name": "烏崎村",
+   "kind": "宿泊地",
+   "km": 1337.3,
+   "date": "1801-09-21",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "名主利兵衛方に泊まる",
+    "sub": "享和元年8月14日(1801年9月21日)、前の宿は塚原",
+    "body": "享和元年8月14日(1801年9月21日)、測量隊は塚原を発って烏崎村に着きました。宿は名主利兵衛方でした。2泊。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "南相馬市のいま",
+    "body": "南相馬市は、福島県浜通り北部に位置する市。相双地方で最多の人口を有する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/南相馬市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 73,
+   "place": "原釜",
+   "old_name": "原釜村",
+   "kind": "宿泊地",
+   "km": 1358.0,
+   "date": "1801-09-23",
+   "diary": true,
+   "specialty": {
+    "title": "相馬の苺",
+    "era": "現在",
+    "sub": "和田地区を中心とした特産",
+    "body": "相馬市では、和田地区を中心に、苺が特産となっています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/相馬市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "長左衛門方に泊まる",
+    "sub": "享和元年8月16日(1801年9月23日)、前の宿は烏崎",
+    "body": "享和元年8月16日(1801年9月23日)、測量隊は烏崎を発って原釜村に着きました。宿は長左衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "中村藩6万石の城下町",
+    "body": "戦国時代後期から江戸時代にかけて相馬氏の本拠地であり、特に江戸時代には中村藩6万石の城下町として栄えた。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/相馬市"
+    ]
+   },
+   "now": {
+    "title": "相馬市のいま",
+    "body": "相馬市は、福島県浜通りの北部に位置する市。太平洋沿岸の都市で、松川浦や相馬野馬追で有名である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/相馬市"
+    ]
+   }
+  },
+  {
+   "index": 74,
+   "place": "新地",
+   "old_name": "新地",
+   "kind": "通過点",
+   "km": 1368.0,
+   "date": "1801-09-24",
+   "diary": false,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   }
+  },
+  {
+   "index": 75,
+   "place": "吉田浜",
+   "old_name": "吉田浜",
+   "kind": "宿泊地",
+   "km": 1389.6,
+   "date": "1801-09-24",
+   "diary": true,
+   "specialty": {
+    "title": "亘理のいちごとはらこ飯",
+    "era": "現在",
+    "sub": "温暖な気候が育てる果樹・花卉",
+    "body": "亘理町は、温暖な気候を利用して果樹や花卉の栽培が盛んで、特にイチゴが名産です。郷土料理のはらこ飯は、2007年に農林水産省の「農山漁村の郷土料理百選」に選ばれました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/亘理町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "組頭善蔵方に泊まる",
+    "sub": "享和元年8月17日(1801年9月24日)、前の宿は原釜",
+    "body": "享和元年8月17日(1801年9月24日)、測量隊は原釜を発って吉田浜に着きました。宿は組頭善蔵方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "亘理伊達氏の城下町",
+    "body": "亘理伊達氏の城下町として知られる。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/亘理町"
+    ]
+   },
+   "now": {
+    "title": "亘理町のいま",
+    "body": "亘理町は、宮城県南部の亘理郡に属する町。東は太平洋に面しており、西には阿武隈高地、北には阿武隈川が位置する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/亘理町"
+    ]
+   }
+  },
+  {
+   "index": 76,
+   "place": "閖上浜",
+   "old_name": "閖上浜",
+   "kind": "宿泊地",
+   "km": 1414.0,
+   "date": "1801-09-25",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "金右衛門方に泊まる",
+    "sub": "享和元年8月18日(1801年9月25日)、前の宿は吉田浜",
+    "body": "享和元年8月18日(1801年9月25日)、測量隊は吉田浜を発って閖上浜に着きました。宿は金右衛門方でした。名取川の落口を測る。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "仙台藩領の閖上",
+    "body": "以後、近世を通じて仙台藩に属した。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/名取市"
+    ]
+   },
+   "now": {
+    "title": "名取市のいま",
+    "body": "名取市は、宮城県の中央南部に位置する市。東北地方最大の都市である仙台市に隣接しており、市内には仙台空港がある。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/名取市"
+    ]
+   }
+  },
+  {
+   "index": 77,
+   "place": "蒲生",
+   "old_name": "蒲生村",
+   "kind": "宿泊地",
+   "km": 1427.2,
+   "date": "1801-09-27",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "蒲生に泊まる",
+    "sub": "享和元年8月20日(1801年9月27日)、前の宿は荒浜",
+    "body": "享和元年8月20日(1801年9月27日)、測量隊は荒浜を発って蒲生村に着きました。大風で測量できず。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "仙台市のいま",
+    "body": "仙台市は、宮城県の市。宮城県の県庁所在地であり、県人口の約半分が居住する最大都市でもある。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/仙台市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 78,
+   "place": "松島",
+   "old_name": "松島",
+   "kind": "宿泊地",
+   "km": 1447.2,
+   "date": "1801-09-29",
+   "diary": true,
+   "specialty": {
+    "title": "松島のカキ",
+    "era": "現在",
+    "sub": "観光と水産業の町の名産",
+    "body": "松島町は観光と水産業によって立つ町で、特にカキ(牡蠣)が名産とされています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/松島町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "棟右衛門方に泊まる",
+    "sub": "享和元年8月22日(1801年9月29日)、前の宿は塩釜",
+    "body": "享和元年8月22日(1801年9月29日)、測量隊は塩釜を発って松島に着きました。宿は棟右衛門方でした。2泊。船で海岸を測る。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "伊達政宗が再建した五大堂",
+    "body": "慶長9年 ：仙台藩藩祖・伊達政宗が五大堂を再建。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/松島町"
+    ]
+   },
+   "now": {
+    "title": "松島町のいま",
+    "body": "松島町は、宮城県の沿岸地域中部に所在する町。七ヶ浜町および利府町と共に宮城郡の一部である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/松島町"
+    ]
+   }
+  },
+  {
+   "index": 79,
+   "place": "大塚浜",
+   "old_name": "大塚浜",
+   "kind": "宿泊地",
+   "km": 1459.6,
+   "date": "1801-10-01",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "新右衛門方に泊まる",
+    "sub": "享和元年8月24日(1801年10月1日)、前の宿は松島",
+    "body": "享和元年8月24日(1801年10月1日)、測量隊は松島を発って大塚浜に着きました。宿は新右衛門方でした。雨で3泊。山に登って島々を測る。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "東松島市のいま",
+    "body": "東松島市は、宮城県の中部に位置する市。石巻市や女川町と石巻広域圏を構成する自治体である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/東松島市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 80,
+   "place": "門脇",
+   "old_name": "門脇村",
+   "kind": "宿泊地",
+   "km": 1481.9,
+   "date": "1801-10-04",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "彦四郎方に泊まる",
+    "sub": "享和元年8月27日(1801年10月4日)、前の宿は大塚浜",
+    "body": "享和元年8月27日(1801年10月4日)、測量隊は大塚浜を発って門脇村に着きました。宿は彦四郎方でした。2泊。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "北上川の大規模改修と舟運",
+    "body": "江戸時代には仙台藩の支配下に入り川村重吉による北上川の大規模改修がなされ、舟運が活発になると内陸部から仙台・江戸への米輸送の拠点として石巻が注目され石巻港が開港した。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/石巻市"
+    ]
+   },
+   "now": {
+    "title": "石巻市のいま",
+    "body": "石巻市は、宮城県北東部に位置する市である。2025年の国勢調査によれば、仙台市に次いで県内第二の人口を擁する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/石巻市"
+    ]
+   }
+  },
+  {
+   "index": 81,
+   "place": "桃浦",
+   "old_name": "桃浦",
+   "kind": "宿泊地",
+   "km": 1498.1,
+   "date": "1801-10-06",
+   "diary": true,
+   "specialty": {
+    "title": "石巻の養殖(カキ・ホヤ・銀鮭)",
+    "era": "現在",
+    "sub": "金華山沖に近い水産都市",
+    "body": "石巻市は世界三大漁場の金華山沖に近い水産都市です。養殖業ではカキ・ノリ・ワカメ・コンブ・ホタテ・銀鮭・ホヤなど多様な水産物が作られ、水産物のブランド「金華ブランド」の推進も行われています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/石巻市"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "弥右衛門方に泊まる",
+    "sub": "享和元年8月29日(1801年10月6日)、前の宿は門脇",
+    "body": "享和元年8月29日(1801年10月6日)、測量隊は門脇を発って桃浦に着きました。宿は弥右衛門方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "石巻市のいま",
+    "body": "石巻市は、宮城県北東部に位置する市である。2025年の国勢調査によれば、仙台市に次いで県内第二の人口を擁する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/石巻市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 82,
+   "place": "狐崎浜",
+   "old_name": "狐崎浜",
+   "kind": "宿泊地",
+   "km": 1512.4,
+   "date": "1801-10-07",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "検断佐十郎方に泊まる",
+    "sub": "享和元年8月30日(1801年10月7日)、前の宿は桃浦",
+    "body": "享和元年8月30日(1801年10月7日)、測量隊は桃浦を発って狐崎浜に着きました。宿は検断佐十郎方でした。船で海岸を測る。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "石巻市のいま",
+    "body": "石巻市は、宮城県北東部に位置する市である。2025年の国勢調査によれば、仙台市に次いで県内第二の人口を擁する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/石巻市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 83,
+   "place": "小渕浦",
+   "old_name": "小渕浦",
+   "kind": "宿泊地",
+   "km": 1524.3,
+   "date": "1801-10-08",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "惣左衛門方に泊まる",
+    "sub": "享和元年9月1日(1801年10月8日)、前の宿は狐崎浜",
+    "body": "享和元年9月1日(1801年10月8日)、測量隊は狐崎浜を発って小渕浦に着きました。宿は惣左衛門方でした。船で海岸を測る。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "石巻市のいま",
+    "body": "石巻市は、宮城県北東部に位置する市である。2025年の国勢調査によれば、仙台市に次いで県内第二の人口を擁する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/石巻市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 84,
+   "place": "新山浜",
+   "old_name": "新山浜",
+   "kind": "宿泊地",
+   "km": 1539.0,
+   "date": "1801-10-11",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "三右衛門方に泊まる",
+    "sub": "享和元年9月4日(1801年10月11日)、前の宿は鮎川浜",
+    "body": "享和元年9月4日(1801年10月11日)、測量隊は鮎川浜を発って新山浜に着きました。宿は三右衛門方でした。金華山へ舟で渡って登山(日帰り)。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "石巻市のいま",
+    "body": "石巻市は、宮城県北東部に位置する市である。2025年の国勢調査によれば、仙台市に次いで県内第二の人口を擁する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/石巻市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 85,
+   "place": "鮫浦",
+   "old_name": "鮫浦",
+   "kind": "宿泊地",
+   "km": 1555.0,
+   "date": "1801-10-12",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "肝入善兵衛方に泊まる",
+    "sub": "享和元年9月5日(1801年10月12日)、前の宿は新山浜",
+    "body": "享和元年9月5日(1801年10月12日)、測量隊は新山浜を発って鮫浦に着きました。宿は肝入善兵衛方でした。船で海岸を測る。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "石巻市のいま",
+    "body": "石巻市は、宮城県北東部に位置する市である。2025年の国勢調査によれば、仙台市に次いで県内第二の人口を擁する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/石巻市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 86,
+   "place": "女川浜",
+   "old_name": "女川浜",
+   "kind": "宿泊地",
+   "km": 1572.9,
+   "date": "1801-10-14",
+   "diary": true,
+   "specialty": {
+    "title": "女川のサンマとギンザケ",
+    "era": "現在",
+    "sub": "水揚げが全国有数の港",
+    "body": "女川町は、リアス式海岸の天然の良港を生かし、カキやホタテガイ、ギンザケなどの養殖漁業が盛んです。サンマとギンザケの水揚げ量は全国でも有数とされています。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/女川町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "大肝入丹野勇吉方に泊まる",
+    "sub": "享和元年9月7日(1801年10月14日)、前の宿は野々浜",
+    "body": "享和元年9月7日(1801年10月14日)、測量隊は野々浜を発って女川浜に着きました。宿は大肝入丹野勇吉方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "仙台藩領の女川",
+    "body": "江戸時代は仙台藩領だった。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/女川町"
+    ]
+   },
+   "now": {
+    "title": "女川町のいま",
+    "body": "女川町は、宮城県牡鹿郡に属する太平洋沿岸に位置する町。牡鹿半島に位置しており、町の東側は太平洋に面する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/女川町"
+    ]
+   }
+  },
+  {
+   "index": 87,
+   "place": "分浜",
+   "old_name": "分浜",
+   "kind": "宿泊地",
+   "km": 1584.9,
+   "date": "1801-10-15",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "秋山宗兵衛方に泊まる",
+    "sub": "享和元年9月8日(1801年10月15日)、前の宿は女川浜",
+    "body": "享和元年9月8日(1801年10月15日)、測量隊は女川浜を発って分浜に着きました。宿は秋山宗兵衛方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "石巻市のいま",
+    "body": "石巻市は、宮城県北東部に位置する市である。2025年の国勢調査によれば、仙台市に次いで県内第二の人口を擁する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/石巻市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 88,
+   "place": "大須浜",
+   "old_name": "大須浜",
+   "kind": "宿泊地",
+   "km": 1602.0,
+   "date": "1801-10-16",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "仲兵衛方に泊まる",
+    "sub": "享和元年9月9日(1801年10月16日)、前の宿は分浜",
+    "body": "享和元年9月9日(1801年10月16日)、測量隊は分浜を発って大須浜に着きました。宿は仲兵衛方でした。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "石巻市のいま",
+    "body": "石巻市は、宮城県北東部に位置する市である。2025年の国勢調査によれば、仙台市に次いで県内第二の人口を擁する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/石巻市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 89,
+   "place": "長面浜",
+   "old_name": "長面浜",
+   "kind": "宿泊地",
+   "km": 1624.7,
+   "date": "1801-10-17",
+   "diary": true,
+   "specialty": {
+    "title": "",
+    "era": "",
+    "sub": "",
+    "body": "",
+    "sources": [],
+    "checked": "なし"
+   },
+   "episode": {
+    "title": "清兵衛方に泊まる",
+    "sub": "享和元年9月10日(1801年10月17日)、前の宿は大須浜",
+    "body": "享和元年9月10日(1801年10月17日)、測量隊は大須浜を発って長面浜に着きました。宿は清兵衛方でした。雨で2泊。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "now": {
+    "title": "石巻市のいま",
+    "body": "石巻市は、宮城県北東部に位置する市である。2025年の国勢調査によれば、仙台市に次いで県内第二の人口を擁する。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/石巻市"
+    ]
+   },
+   "then": {
+    "title": "",
+    "body": "",
+    "sources": []
+   }
+  },
+  {
+   "index": 90,
+   "place": "水戸辺",
+   "old_name": "水戸辺村",
+   "kind": "宿泊地",
+   "km": 1660.1,
+   "date": "1801-10-19",
+   "diary": true,
+   "specialty": {
+    "title": "志津川湾のカキとワカメ",
+    "era": "現在",
+    "sub": "湾の海面養殖",
+    "body": "南三陸町の志津川湾では、ギンザケ、カキ(牡蠣)、ホタテガイ、ホヤ、ワカメなどの海面養殖業が盛んに行われてきました。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/南三陸町"
+    ],
+    "checked": "合っている"
+   },
+   "episode": {
+    "title": "義内方に泊まる",
+    "sub": "享和元年9月12日(1801年10月19日)、前の宿は長面浜",
+    "body": "享和元年9月12日(1801年10月19日)、測量隊は長面浜を発って水戸辺村に着きました。宿は義内方でした。船で海岸を測る。",
+    "sources": [
+     "https://www.inopedia.tokyo/database/diary/survey.php?id=4",
+     "https://web.archive.org/web/2025/https://www.inopedia.tokyo/database/diary/survey.php?id=4"
+    ],
+    "checked": "合っている"
+   },
+   "then": {
+    "title": "仙台藩の直轄地と番所",
+    "body": "江戸時代には仙台藩の直轄地として番所が置かれた。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/南三陸町"
+    ]
+   },
+   "now": {
+    "title": "南三陸町のいま",
+    "body": "南三陸町は、宮城県北東部の三陸海岸南部に位置する町。本吉郡に属する唯一の自治体である。",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/南三陸町"
+    ]
+   }
+  }
+ ]
+}
