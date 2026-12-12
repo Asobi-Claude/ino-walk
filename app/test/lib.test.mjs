@@ -152,7 +152,7 @@ test('距離を記録の 3,225km に合わせる: 線の形はそのまま、進
   for (const t of [0.1, 0.37, 0.5, 0.9]) assert.deepEqual(L.pointAt(r, r.total * t), L.pointAt(raw, raw.total * t));
   // 次の宿場までの距離も縮んだ距離で出る
   const hako = r.places.find(p => p.name === '箱館');
-  const w = L.whereAmI(r, hako.at - 1);
+  const w = L.whereAmI(r, L.walkBetween(r, 0, hako.at - 1)); // 歩いた距離(船の区間は数えない)
   near(w.toNext, w.next.at - (hako.at - 1), 1e-9, '次の宿場まで');
   assert.ok(w.next.at <= hako.at);
 });
@@ -267,4 +267,83 @@ test('期間のまとめ: 章の始まり(offset)を引いて、この章で通�
   near(r.km, 42, 1e-9, '距離は旅全体のまま');
   assert.ok(r.passed.every(p => p.at > 0 && p.at <= 12), '章の中では 0〜12km');
   assert.equal(L.periodSummary(state, route, '2026-12-01', '2026-12-01', 100).passed.length, 0, 'まだこの章に入っていない');
+});
+
+// ---- 船の区間(歩数を使わず自動で渡る) ----
+// 道 0〜100km(赤道の上の線で、ちょうど 100km)。20〜30km が船(10km)、70〜75km も船(5km)。宿泊地は 10, 25(船の中)なし, 40, 80, 100(終点)
+const boatGeo = { features: [
+  { geometry: { type: 'LineString', coordinates: [[0, 0], [0.45, 0], [100 / 111.19508372419, 0]] },
+    properties: { boat_legs: [{ from_: 'A', to: 'B', from_km: 20, to_km: 30 }, { from_km: 70, to_km: 75 }] } },
+  ...[['出発', 0], ['宿泊地', 10], ['宿泊地', 20], ['宿泊地', 30], ['宿泊地', 40], ['宿泊地', 80], ['終点', 100]].map(([kind, km]) => ({
+    geometry: { type: 'Point', coordinates: [140, 41] }, properties: { name: `p${km}`, kind, km } })),
+] };
+const br = L.buildRoute(boatGeo);
+
+test('船の区間: buildRoute が区間と歩く長さを出す', () => {
+  near(br.boatKm, 15, 1e-5, '船の合計');
+  near(br.walkTotal, 85, 1e-5, '歩く長さ');
+  assert.equal(br.boats.length, 2);
+  near(br.boats[0].fromAt, 20, 1e-5); near(br.boats[0].len, 10, 1e-5);
+  assert.equal(br.boats[0].from, 'A');
+  assert.equal(L.buildRoute(geo).boats.length, 0, '船の無い道');
+});
+
+test('船の区間: 入口に着いたら出口まで歩かずに進む・余った歩数は先へ', () => {
+  near(L.walkToPos(br, 19.9), 19.9, 1e-5, '入口の手前');
+  near(L.walkToPos(br, 20), 30, 1e-5, '入口に着いたら出口');
+  near(L.walkToPos(br, 25), 35, 1e-5, '余りは出口から先へ');
+  near(L.walkToPos(br, 60), 75, 1e-5, '2つ目の入口(70-10=60 歩)');
+  near(L.walkToPos(br, 65), 80, 1e-5, '2つ目の出口から先');
+  near(L.walkToPos(br, 1e6), 100, 1e-5, '終点で止まる');
+  near(L.walkBetween(br, 15, 40), 15, 1e-5, '15→40 は 25km のうち船 10km');
+  near(L.walkBetween(br, 0, 100), 85, 1e-5);
+});
+
+test('船の区間: 今いる所・残り・次の宿場までは歩く距離', () => {
+  let w = L.whereAmI(br, 18);
+  assert.equal(w.next.name, 'p20');
+  near(w.toNext, 2, 1e-5, '次の宿場(船の入口)まで');
+  assert.equal(w.ferry, null);
+  w = L.whereAmI(br, 20);
+  assert.equal(w.last.name, 'p30'); assert.equal(w.ferry?.from, 'A', '船の出口に着いた');
+  near(w.pos, 30, 1e-5); near(w.walked, 20, 1e-5);
+  assert.equal(w.next.name, 'p40'); near(w.toNext, 10, 1e-5);
+  near(w.remaining, 65, 1e-5, '章の残り(歩く距離)');
+  assert.equal(L.whereAmI(br, 22).ferry?.from, 'A', '次の宿場に着くまでは、最後に着いた所が船の出口');
+  w = L.whereAmI(br, 30);   // 位置 40(p40 に着いた)。次の宿場 80 までは 40km のうち船 5km
+  assert.equal(w.ferry, null, '次の宿場を通ったら出さない');
+  near(w.toNext, 35, 1e-5, '船をまたぐ次の宿場まで');
+  w = L.whereAmI(br, 85);
+  assert.ok(w.done); near(w.remaining, 0, 1e-5); near(w.walked, 85, 1e-5);
+});
+
+test('船の区間: 期間のまとめは歩いた距離と、通った所・渡った船', () => {
+  const st = { settings: { strideCm: 100, startDate: '2026-12-01', speedLog: [] }, days: {
+    '2026-12-01': { steps: 15000, fetchedAt: 0 },   // 15km
+    '2026-12-02': { steps: 10000, fetchedAt: 0 },   // 10km → 計25km歩いた = 位置 35(船を渡った)
+  } };
+  const s = L.periodSummary(st, br, '2026-12-02', '2026-12-02');
+  near(s.km, 10, 1e-5, '歩いた距離');
+  assert.deepEqual(s.passed.map(p => p.name), ['p20', 'p30'], '船の出口(p30)も通った所');
+  assert.equal(s.ferries.length, 1);
+  assert.equal(L.periodSummary(st, br, '2026-12-01', '2026-12-01').ferries.length, 0);
+  // 章の始まりのずれ(offset)があっても同じ
+  assert.equal(L.periodSummary({ ...st, days: { '2026-12-02': { steps: 10000, fetchedAt: 0 } } }, br, '2026-12-02', '2026-12-02', 10).ferries.length, 0);
+});
+
+test('船の区間: 本番の蝦夷地編(data/chapter1)は船2区間・chapters.json の boat_km と合う', () => {
+  const g = JSON.parse(readFileSync(new URL('../../data/chapter1/route.geojson', import.meta.url), 'utf8'));
+  const chapters = JSON.parse(readFileSync(new URL('../chapters.json', import.meta.url), 'utf8'));
+  const r = L.buildRoute(g, chapters[0].distance_km);
+  assert.equal(r.boats.length, 2);
+  assert.deepEqual(r.boats.map(b => [b.from, b.to]), [['三厩', '吉岡'], ['松前', '三厩']]);
+  near(r.boatKm, chapters[0].boat_km, 0.05, 'chapters.json の boat_km');
+  near(r.walkTotal, chapters[0].distance_km - chapters[0].boat_km, 0.05, '歩く長さ');
+  // 三厩の入口に歩いて着いたら吉岡
+  const mi = r.places.find(p => p.name === '三厩');
+  const w = L.whereAmI(r, L.walkBetween(r, 0, mi.at));
+  assert.equal(w.last.name, '吉岡'); assert.equal(w.ferry.from, '三厩');
+  // 終点まで歩くと、歩く長さで終わり
+  assert.ok(L.whereAmI(r, r.walkTotal).done);
+  assert.ok(!L.whereAmI(r, r.walkTotal - 1).done);
 });

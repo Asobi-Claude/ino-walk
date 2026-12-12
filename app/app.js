@@ -60,7 +60,7 @@ function render() {
   $('todaySteps').textContent = t ? t.steps.toLocaleString() : '—';
   $('todayNote').textContent = t ? `今日(${new Date(t.fetchedAt).toLocaleTimeString('ja-JP', { hour: '2-digit', minute: '2-digit' })}まで)` : '今日';
   $('placeName').textContent = w.last ? w.last.name : route.places[0].name;
-  $('chapterTitle').textContent = chapter.title;
+  $('chapterTitle').textContent = w.ferry ? `${chapter.title} ・ ${w.ferry.from || '船の出発地'}から船で渡った` : chapter.title; // 船の出口に着いたとき
 
   // 倍速
   const mult = L.multFor(today, s.speedLog);
@@ -80,13 +80,13 @@ function render() {
   }).join('');
 
   // 章
-  const pct = Math.min(100, w.pos / route.total * 100);
+  const pct = Math.min(100, w.walked / route.walkTotal * 100);
   $('chapterName').textContent = chapter.title;
   $('chapterPct').textContent = `${Math.floor(pct)}%`;
   $('chapterFill').style.width = `${pct}%`;
   $('chapterBar').setAttribute('aria-valuenow', Math.floor(pct));
-  $('chapterDone').textContent = `${fmtKm(w.pos)} 歩いた`;
-  $('chapterTotal').textContent = `全 ${fmtKm(route.total)}`;
+  $('chapterDone').textContent = `${fmtKm(w.walked)} 歩いた`;
+  $('chapterTotal').textContent = `全 ${fmtKm(route.walkTotal)}${route.boatKm ? `(船 ${fmtKm(route.boatKm)} は歩かず渡る)` : ''}`;
 
   // 次の宿場
   if (w.next) {
@@ -174,10 +174,11 @@ async function renderMap(w) {
     <polyline points="${pts(route.line)}" fill="none" stroke="#fbf4e2" stroke-width="${4 * u}" stroke-linejoin="round" opacity=".8"/>
     <polyline points="${pts(route.line)}" fill="none" stroke="#8f2a1a" stroke-width="${1.6 * u}" stroke-dasharray="${5 * u} ${4 * u}" stroke-linejoin="round" opacity=".7"/>
     <polyline points="${pts(L.lineUpTo(route, pos))}" fill="none" stroke="#c8402a" stroke-width="${3.2 * u}" stroke-linejoin="round" stroke-linecap="round"/>
+    ${route.boats.map(b => `<polyline points="${pts(L.lineBetween(route, b.fromAt, b.toAt))}" fill="none" stroke="#2f6f9a" stroke-width="${3 * u}" stroke-dasharray="${2 * u} ${5 * u}" stroke-linecap="round"/>`).join('')}
     ${tagged.map(({ x, y }) => { return `<circle cx="${x}" cy="${y}" r="${3.5 * u}" fill="#c8402a" stroke="#2b2118" stroke-width="${u}"/>`; }).join('')}
     ${inside ? `<circle cx="${fx}" cy="${fy - 10 * u}" r="0" fill="none" stroke="#c8402a" stroke-width="${3 * u}" style="animation:ping 1.6s ease-out infinite"/>
     <g transform="translate(${fx} ${fy}) scale(${1.5 * u})">${FIGURE}</g>` : ''}`;
-  inner.querySelectorAll('.tag, .here').forEach(e => e.remove());
+  inner.querySelectorAll('.tag, .here, .ship').forEach(e => e.remove());
   for (const { p, x, y } of tagged) {
     const el = document.createElement('button');
     el.type = 'button';
@@ -187,6 +188,17 @@ async function renderMap(w) {
     el.style.left = `${x / m.width * 100}%`;
     el.style.top = `${y / m.height * 100}%`;
     el.onclick = () => openPlace(p);
+    inner.appendChild(el);
+  }
+  for (const b of route.boats) { // 船の区間の真ん中に「船」(この図に入っているときだけ)
+    const [x, y] = toPx(m, L.pointAt(route, (b.fromAt + b.toAt) / 2));
+    if (x < 0 || y < 0 || x > m.width || y > m.height) continue;
+    const el = document.createElement('div');
+    el.className = 'ship';
+    el.textContent = `船 ${Math.round(b.len)}km`;
+    el.title = '歩数を使わず船で渡る区間';
+    el.style.left = `${x / m.width * 100}%`;
+    el.style.top = `${y / m.height * 100}%`;
     inner.appendChild(el);
   }
   const placeName = w.last ? w.last.name : route.places[0].name;

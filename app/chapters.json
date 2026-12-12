@@ -3,6 +3,7 @@
   "id": "chapter1",
   "title": "第1次測量・蝦夷地編",
   "distance_km": 3225,
+  "boat_km": 53.55,
   "route": "../data/chapter1/route.geojson",
   "candidates": "../data/chapter1/candidates.json",
   "story_batches": ["../data/chapter1/stories/batch01.json", "../data/chapter1/stories/batch02.json", "../data/chapter1/stories/batch03.json", "../data/chapter1/stories/batch04.json", "../data/chapter1/stories/batch05.json", "../data/chapter1/stories/batch06.json", "../data/chapter1/stories/batch07.json"],

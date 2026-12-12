@@ -30,7 +30,31 @@ export function buildRoute(geojson, totalKm) {
       at: scale * (Number.isFinite(f.properties.km) ? f.properties.km : project(line, cum, f.geometry.coordinates)) }))
     .sort((a, b) => a.at - b.at);
   cum = cum.map(c => c * scale);
-  return { line, cum, total: cum[cum.length - 1], places, scale };
+  // 船の区間(歩数を使わず自動で渡る)。LineString の properties.boat_legs: [{from_km, to_km, from_?, to?}](元の km)。形は app/README.md
+  const legs = geojson.features.find(f => f.geometry.type === 'LineString').properties?.boat_legs || [];
+  const boats = legs.map(b => ({ from: b.from_, to: b.to, fromAt: scale * b.from_km, toAt: scale * b.to_km, len: scale * (b.to_km - b.from_km) }))
+    .sort((a, b) => a.fromAt - b.fromAt);
+  const boatKm = boats.reduce((s, b) => s + b.len, 0), total = cum[cum.length - 1];
+  return { line, cum, total, places, scale, boats, boatKm, walkTotal: total - boatKm };
+}
+
+// 歩いた距離(船の区間をのぞく)→ 道の上の位置(km)。船の入口に着いたら、出口まで歩かずに進む
+export function walkToPos(route, walked) {
+  let shift = 0;
+  for (const b of route.boats || []) if (walked + shift >= b.fromAt) shift += b.len;
+  return Math.min(walked + shift, route.total);
+}
+
+// 道の上の a〜b(km)のうち、歩く距離(船の区間をのぞく)
+export function walkBetween(route, a, b) {
+  let d = b - a;
+  for (const x of route.boats || []) d -= Math.max(0, Math.min(b, x.toAt) - Math.max(a, x.fromAt));
+  return d;
+}
+
+// 道の上の a〜b(km)の線(船の区間の図示用)
+export function lineBetween(route, a, b) {
+  return [pointAt(route, a), ...route.line.filter((_, i) => route.cum[i] > a && route.cum[i] < b), pointAt(route, b)];
 }
 
 // 点にいちばん近い道の上の位置(km)。短い区間なので緯度で縮めた平面で近似する
@@ -208,24 +232,29 @@ export function chapterAt(chapters, km) {
 // offset: この章の始まりまでの距離(前の章の歩く長さの合計)。章をまたぐ期間は、この章で通った所だけ出す
 export function periodSummary(state, route, from, to, offset = 0) {
   const before = kmThrough(state, addDays(from, -1)), after = kmThrough(state, to);
-  const a = Math.max(0, Math.min(before - offset, route.total)), b = Math.max(0, Math.min(after - offset, route.total));
+  const wt = route.walkTotal ?? route.total; // 歩いた距離 → 道の上の位置(船の区間は歩かずに越える)
+  const a = walkToPos(route, Math.max(0, Math.min(before - offset, wt))), b = walkToPos(route, Math.max(0, Math.min(after - offset, wt)));
   const keys = dayRange(from, to);
   return {
     from, to,
     km: after - before,
     steps: keys.reduce((s, k) => s + (state.days[k]?.steps || 0), 0),
     passed: route.places.filter(p => p.at > a && p.at <= b),
+    ferries: (route.boats || []).filter(x => x.toAt > a && x.toAt <= b), // この期間に船で渡った区間
     speedDays: keys.filter(k => state.days[k] && multFor(k, state.settings.speedLog) > 1)
       .map(k => ({ date: k, mult: multFor(k, state.settings.speedLog) })),
   };
 }
 
-// 今いる所: 最後に通った地点と、次の宿泊地(宿泊地・終点)
-export function whereAmI(route, km) {
-  const pos = Math.min(km, route.total);
+// 今いる所: 最後に通った地点と、次の宿泊地(宿泊地・終点)。walked はこの章で歩いた距離(船の区間は数えない)。
+// pos は道の上の位置、toNext は次の宿場までの歩く距離、remaining は章の残り(歩く距離)、ferry は着いた所が船の出口のとき、その区間
+export function whereAmI(route, walked) {
+  const wt = route.walkTotal ?? route.total, w = Math.min(Math.max(walked, 0), wt), pos = walkToPos(route, w);
   const passed = route.places.filter(p => p.at <= pos);
   const next = route.places.find(p => p.at > pos && (p.kind === '宿泊地' || p.kind === '終点'));
-  return { pos, done: km >= route.total, last: passed[passed.length - 1] || null, next, toNext: next ? next.at - pos : 0 };
+  const last = passed[passed.length - 1] || null;
+  const ferry = last && (route.boats || []).find(b => Math.abs(b.toAt - last.at) < 1e-6) || null;
+  return { pos, walked: w, done: walked >= wt, last, next, toNext: next ? walkBetween(route, pos, next.at) : 0, remaining: wt - w, ferry };
 }
 
 // ---- 書き出し・読み込み ----

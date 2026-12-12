@@ -40,6 +40,8 @@ button, select, input { font: inherit; color: inherit; }
 .map .tile { position: absolute; display: block; }
 .map svg { z-index: 1; }
 .map svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+/* 船の区間(歩数を使わず渡る)の札 */
+.ship { position: absolute; transform: translate(-50%, -120%); white-space: nowrap; pointer-events: none; padding: 1px 6px; border-radius: 8px; background: #2f6f9a; color: #fff; font-size: 11px; line-height: 1.4; }
 button.tag { cursor: pointer; pointer-events: auto; font-weight: 400; }
 .here { position: absolute; transform: translate(14px, -120%); white-space: nowrap; pointer-events: none; z-index: 2;
   background: #28241e; color: #fff8ea; font-size: 14px; font-weight: 700; padding: 4px 10px; border-radius: 999px; box-shadow: 0 2px 6px rgba(0,0,0,.35); }
