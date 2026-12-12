@@ -191,10 +191,24 @@ export function fetchRanges(keys, maxDays = 90) {
   return out;
 }
 
+// ---- 章 ----
+// いま歩いている章。chapters は chapters.json の並び(順に歩く)。km は旅の始まりからの距離。
+// 章の歩く長さ = distance_km(船の区間を含む道の長さ)- boat_km(船で渡った区間。無ければ 0)。
+// 最後の章の終わりを越えたら、最後の章のまま。start はその章の始まりまでの距離
+export function chapterAt(chapters, km) {
+  let start = 0;
+  for (let i = 0; i < chapters.length; i++) {
+    const len = chapters[i].distance_km - (chapters[i].boat_km || 0);
+    if (i === chapters.length - 1 || km < start + len) return { index: i, start };
+    start += len;
+  }
+}
+
 // ---- 期間のまとめ ----
-export function periodSummary(state, route, from, to) {
+// offset: この章の始まりまでの距離(前の章の歩く長さの合計)。章をまたぐ期間は、この章で通った所だけ出す
+export function periodSummary(state, route, from, to, offset = 0) {
   const before = kmThrough(state, addDays(from, -1)), after = kmThrough(state, to);
-  const a = Math.min(before, route.total), b = Math.min(after, route.total);
+  const a = Math.max(0, Math.min(before - offset, route.total)), b = Math.max(0, Math.min(after - offset, route.total));
   const keys = dayRange(from, to);
   return {
     from, to,

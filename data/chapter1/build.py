@@ -48,6 +48,16 @@ assert wareki(date(1800, 6, 11)) == "寛政12年閏4月19日" and wareki(date(18
 assert wareki(date(1800, 12, 7)) == "寛政12年10月21日" and wareki(date(1800, 10, 17)) == "寛政12年8月29日"
 
 
+# 章ごとに違う所。data/chapter2/build.py が差し替えて main() を呼ぶ
+ROUTE_NAME = "第1次測量 江戸〜蝦夷地西別〜江戸 だいたいの道"
+DIARY_SOURCE = "InoPedia 第1次 伊能忠敬測量(測量日記 第3巻)"
+GEO_NAME = "ino1800_chapter1"
+
+
+def leg_of(n, s, stops):
+    return "往路" if s["date"] <= date(1800, 9, 26) and n <= next(i for i, t in enumerate(stops) if t["name"] == "西別") else "帰路"
+
+
 def cached_json(key, url):
     os.makedirs(CACHE, exist_ok=True)
     fn = os.path.join(CACHE, key + ".json")
@@ -301,7 +311,7 @@ def main():
         "type": "Feature",
         "geometry": {"type": "LineString", "coordinates": [[round(x, 6), round(y, 6)] for x, y in line]},
         "properties": {
-            "name": "第1次測量 江戸〜蝦夷地西別〜江戸 だいたいの道", "kind": "route",
+            "name": ROUTE_NAME, "kind": "route",
             "total_km": round(total, 2), "boat_km": round(boat_km, 2),
             "boat_legs": [dict(from_=a["name"], to=b["name"], from_km=a["km"], to_km=b["km"]) for a, b, _ in boat_legs],
             "certainty": "推定。宿泊地・中食地の順は日記どおり。その間の道筋は今の歩ける道(OpenStreetMap)で代用。船の区間は直線",
@@ -313,14 +323,14 @@ def main():
             "date_certainty": "日記どおり" if s["k"] in "始宿終食" else "推定(次の宿に着いた日)",
             "nights": s.get("nights", 0), "certainty": CERT[s["k"]], "estimated": s["k"] == "通",
             "position": ("道の線に寄せた位置(元の点から %.1fkm)。" % s["moved_km"] if "moved_km" in s else "") + "今の地名の代表点(国土地理院 住所検索: %s)。昔の村の正確な位置ではない" % s.get("geo_title", s["q"]),
-            "source": "InoPedia 第1次 伊能忠敬測量(測量日記 第3巻)" if s["k"] != "通" else "推定",
-            "leg": "往路" if s["date"] <= date(1800, 9, 26) and n <= next(i for i, t in enumerate(stops) if t["name"] == "西別") else "帰路",
+            "source": DIARY_SOURCE if s["k"] != "通" else "推定",
+            "leg": leg_of(n, s, stops),
             "note": s["note"],
         }
         if s["boat_in"]:
             props["arrive_by"] = "船"
         feats.append({"type": "Feature", "geometry": {"type": "Point", "coordinates": [round(v, 6) for v in s["geo"]]}, "properties": props})
-    geo = {"type": "FeatureCollection", "name": "ino1800_chapter1", "sources": SOURCES, "features": feats}
+    geo = {"type": "FeatureCollection", "name": GEO_NAME, "sources": SOURCES, "features": feats}
     with open(os.path.join(HERE, "route.geojson"), "w", encoding="utf-8") as f:
         json.dump(geo, f, ensure_ascii=False, separators=(",", ":"))
 

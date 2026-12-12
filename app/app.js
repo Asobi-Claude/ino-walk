@@ -9,7 +9,7 @@ const fmtKm = km => `${km < 10 ? km.toFixed(1) : Math.round(km).toLocaleString()
 const fmtDay = k => { const d = L.parseDay(k); return `${d.getMonth() + 1}/${d.getDate()}`; };
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 
-let state, chapter, route, stories, candidates, mapName = 'small', autoMap = true, period = 'week';
+let state, chapters, chapter, chapterIdx = -1, chapterStart = 0, route, stories, candidates, mapName = 'small', autoMap = true, period = 'week';
 const metas = {};
 
 // ---- 歩数の取り込み ----
@@ -46,11 +46,15 @@ async function importFromGoogle(auto) {
   } finally { btn.disabled = false; }
 }
 const say = msg => { $('syncMsg').textContent = msg; };
+const whereNow = () => L.whereAmI(route, L.kmThrough(state, L.dayKey()) - chapterStart); // いまの章の中での位置
 
 // ---- 表示 ----
 function render() {
   const today = L.dayKey(), s = state.settings;
-  const km = L.kmThrough(state, today), w = L.whereAmI(route, km);
+  const total = L.kmThrough(state, today), at = L.chapterAt(chapters, total);
+  if (at.index !== chapterIdx) { loadChapter(at.index).then(render).catch(e => say(`章を開けませんでした: ${e.message}`)); return; } // 次の章に進んだ(または最初)
+  chapterStart = at.start;
+  const w = whereNow();
 
   const t = state.days[today];
   $('todaySteps').textContent = t ? t.steps.toLocaleString() : '—';
@@ -122,7 +126,7 @@ function renderPeriod() {
   if (period === 'month') from = today.slice(0, 8) + '01';
   if (period === 'custom') { from = $('pFrom').value || from; to = $('pTo').value || to; }
   if (from > to) [from, to] = [to, from];
-  const r = L.periodSummary(state, route, from, to);
+  const r = L.periodSummary(state, route, from, to, chapterStart);
   $('periodOut').innerHTML = `
     <p class="meta">${fmtDay(from)} 〜 ${fmtDay(to)}</p>
     <p><span class="big">${fmtKm(r.km)}</span>  ${r.steps.toLocaleString()} 歩</p>
@@ -279,10 +283,10 @@ function bind() {
   document.querySelectorAll('.tabs .chip').forEach(b => b.onclick = () => {
     mapName = b.dataset.map;
     autoMap = false;
-    renderMap(L.whereAmI(route, L.kmThrough(state, L.dayKey())));
+    renderMap(whereNow());
   });
-  addEventListener('resize', () => renderMap(L.whereAmI(route, L.kmThrough(state, L.dayKey())))); // 向きを変えたときも今いる所を真ん中に
-  $('mapHereBtn').onclick = () => { autoMap = true; renderMap(L.whereAmI(route, L.kmThrough(state, L.dayKey()))); };
+  addEventListener('resize', () => route && renderMap(whereNow())); // 向きを変えたときも今いる所を真ん中に
+  $('mapHereBtn').onclick = () => { autoMap = true; renderMap(whereNow()); };
   document.querySelectorAll('#speedBtns button').forEach(b => b.onclick = () =>
     update(s => { s.speedLog = L.setSpeed(s.speedLog, L.dayKey(), Number(b.dataset.mult)); }));
   document.querySelectorAll('#periodBtns button').forEach(b => b.onclick = () => {
@@ -351,23 +355,36 @@ async function compareSources() {
 
 const fresh = () => ({ settings: { ...L.DEFAULT_SETTINGS, startDate: L.dayKey() }, days: {} });
 
-async function main() {
-  [state, [chapter]] = await Promise.all([store.load(), fetch('chapters.json').then(r => r.json())]);
-  if (!state) { state = fresh(); await store.save(state); }
-  [route, candidates, stories] = await Promise.all([
-    fetch(chapter.route).then(r => r.json()).then(g => L.buildRoute(g, chapter.distance_km)),
-    fetch(chapter.candidates).then(r => r.json()),
-    Promise.all((chapter.story_batches || []).map(u => fetch(u).then(r => r.json()))),
+// 章のデータ(道・候補地・名産と話・図)を読んで、画面の「いまの章」にする。章の図の一覧が同じ(maps/index.json)なら図は読み直さない
+const mapCache = {};
+async function loadChapter(i) {
+  const c = chapters[i];
+  const [r, cands, batches] = await Promise.all([
+    fetch(c.route).then(r => r.json()).then(g => L.buildRoute(g, c.distance_km)),
+    fetch(c.candidates).then(r => r.json()),
+    Promise.all((c.story_batches || []).map(u => fetch(u).then(r => r.json()))),
   ]);
-  stories = stories.flatMap(b => L.storiesFromBatch(b, candidates));
-  // 図の一覧(絵のある図だけ。app/make_maps.py が作る)を読み、図ごとの JSON を読む
-  const index = await (await fetch(chapter.maps)).json(), dir = chapter.maps.replace(/[^/]*$/, '');
-  await Promise.all(Object.entries(index).map(async ([level, files]) => {
-    metas[level] = await Promise.all(files.map(async f => ({ ...await (await fetch(dir + f)).json(), src: dir + f })));
-  }));
-  candidates = candidates.map(c => ({ ...c, km: c.km * route.scale })).sort((a, b) => a.km - b.km);
+  if (!mapCache[c.maps]) { // 図の一覧(絵のある図だけ。app/make_maps.py が作る)を読み、図ごとの JSON を読む
+    const index = await (await fetch(c.maps)).json(), dir = c.maps.replace(/[^/]*$/, ''), m = {};
+    await Promise.all(Object.entries(index).map(async ([level, files]) => {
+      m[level] = await Promise.all(files.map(async f => ({ ...await (await fetch(dir + f)).json(), src: dir + f })));
+    }));
+    mapCache[c.maps] = m;
+  }
+  for (const k of Object.keys(metas)) delete metas[k];
+  Object.assign(metas, mapCache[c.maps]);
+  chapter = c; route = r; chapterIdx = i;
+  stories = batches.flatMap(b => L.storiesFromBatch(b, cands));
+  candidates = cands.map(x => ({ ...x, km: x.km * route.scale })).sort((a, b) => a.km - b.km);
+  $('mapInner').dataset.level = ''; // 絵を並べ直す
+  autoMap = true;
+}
+
+async function main() {
+  [state, chapters] = await Promise.all([store.load(), fetch('chapters.json').then(r => r.json())]);
+  if (!state) { state = fresh(); await store.save(state); }
   bind();
-  render();
+  render(); // 最初に、いま歩いている章を読む
   if (!DEV) importFromGoogle(true);
   else say('開発用: 「歩数を取り込む」で仮の歩数を入れます');
   if ('serviceWorker' in navigator && !DEV) navigator.serviceWorker.register('sw.js');

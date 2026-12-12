@@ -249,3 +249,22 @@ test('名産・エピソードの下書き(batch01)をカードにする', () =>
   // 地名が合わないときは visit を付けない(何回目でも出す)
   assert.equal(L.storiesFromBatch({ items: [{ index: 1, place: '別の所', specialty: { title: 't', body: 'b' } }] }, cands)[0].visit, undefined);
 });
+
+test('章の切り替え: 歩く長さ(distance_km - boat_km)で進み、最後の章で止まる', () => {
+  const ch = [{ distance_km: 100, boat_km: 10 }, { distance_km: 50 }, { distance_km: 30 }];
+  assert.deepEqual(L.chapterAt(ch, 0), { index: 0, start: 0 });
+  assert.deepEqual(L.chapterAt(ch, 89.9), { index: 0, start: 0 });
+  assert.deepEqual(L.chapterAt(ch, 90), { index: 1, start: 90 });
+  assert.deepEqual(L.chapterAt(ch, 139.9), { index: 1, start: 90 });
+  assert.deepEqual(L.chapterAt(ch, 140), { index: 2, start: 140 });
+  assert.deepEqual(L.chapterAt(ch, 9999), { index: 2, start: 140 }, '最後の章の終わりを越えても最後の章');
+  assert.deepEqual(L.chapterAt([{ distance_km: 5 }], 99), { index: 0, start: 0 });
+});
+
+test('期間のまとめ: 章の始まり(offset)を引いて、この章で通った所だけ出す', () => {
+  const state = { settings: { ...L.DEFAULT_SETTINGS, startDate: '2026-12-01' }, days: { '2026-12-01': { steps: 60000, fetchedAt: 0 } } }; // 42km
+  const r = L.periodSummary(state, route, '2026-12-01', '2026-12-01', 30); // この章は30kmの所から始まった
+  near(r.km, 42, 1e-9, '距離は旅全体のまま');
+  assert.ok(r.passed.every(p => p.at > 0 && p.at <= 12), '章の中では 0〜12km');
+  assert.equal(L.periodSummary(state, route, '2026-12-01', '2026-12-01', 100).passed.length, 0, 'まだこの章に入っていない');
+});
