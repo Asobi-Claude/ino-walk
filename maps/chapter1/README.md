@@ -22,6 +22,19 @@ proto/.venv/Scripts/python -X utf8 proto/check_offset.py maps/chapter1/large/lar
 
 - 本州の中図は格子でなく、同じ画素の並びのまま西へ100pxずらし、南北に3枚を128pxずつ重ねて置いた(いちばん北の mid-003 は蝦夷地の mid-004 とも128px重なる)。`data/chapter1/frames.mjs` の `HONSHU_MID`。
 
+## 塗り方(2026-12-12〜: Gemini API の gemini-3.1-flash-image)
+```sh
+python -X utf8 maps/chapter1/paint_flash.py <枠id> [--style 見本の塗った絵.png] [--force] [--prep-only]
+python -X utf8 maps/chapter1/paint_flash.py --selftest     # API を呼ばない自己確認
+```
+- 手順: `<id>_guide.png` に国ごとの淡い色(`provinces.json`)を付ける → 海の色(#b0cee0)の余白で正方形にする → 1枚目=下絵、2枚目=塗った見本(`--style`。既定は mid-004_painted.png)、指示(`paint_prompt.txt`)を渡す(1:1・2K)→ 正方形のまま元の一辺に拡大し、余白を切り落とす → `proto/check_offset.py` で検査。
+- 合格: 岸の線のずれ(9割の点。`edge.coast_to_nearest_edge.p90`)0.3km 以内、かつ 陸と海の色の食い違い 2% 以内。不合格なら描き直し(1枠3回まで)。3回とも不合格ならいちばんよい絵を残す。
+- 費用の記録は `paint_log.json`(枠ごとの API 呼び出し回数と概算ドル。1回 約$0.07)。途中の絵・検査画像は `proto/out/paint/`(git に入れない)。
+- 塗り済みの `*_painted.png` は `--force` なしでは上書きしない。蝦夷地の塗り済みの絵は置き換えない。
+- 蝦夷地の国(渡島・胆振など)は `provinces.json` にまだ無い。大図 large-021〜026 を塗るときは、先にそこへ足す。
+- API キー: 環境変数 `GEMINI_API_KEY`。google-genai の入ったグローバルの `python` で動かす。
+- 本州の中図の細かい手順は [`mid/HONSHU_PAINT.md`](mid/HONSHU_PAINT.md)。
+
 ## 試作から直したこと
 - **枠を格子にそろえた**: 大図は、試作の大図(large-014 と同じ)を起点にした格子に並べています。隣り合う枠は、境目の経度・緯度がぴったり同じです。また、枠の外に32pxの余白をとって計算してから切り抜いているので、ぼかしや等高線が枠ごとに変わらず、境目で線がつながります(自己確認: 隣どうしの境目の列で陸と海の食い違いは1%未満)。large-014 の陸地マスクは、試作の大図との違いが0.004%です。
 - **中図を5枚から2枚に減らした**: 格子を東へ300px(0.44°)ずらし、東の列だけ北へ455pxずらしました。どちらも画素の整数倍なので、隣の枠と画素の並びがそろいます。そのため、mid-004 の範囲は試作の中図と少し違います(139.64〜142.64E。奥尻島は入りません)。
