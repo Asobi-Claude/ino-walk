@@ -59,7 +59,7 @@ for (const [name, lon, lat] of TARGETS) {
     console.log(' 未読込の図:', await js(`[...document.querySelectorAll('#mapInner .tile')].filter(i => !i.complete || !i.naturalWidth).map(i => i.dataset.src.split('/').pop()).join(',')`));
     await shot(`ch2-${name}-${v}.png`);
     console.log(' 章名:', await js(`document.getElementById('chapterTitle').textContent`), '/ 今いる所:', await js(`document.getElementById('placeName').textContent`), '/ 地図の注:', await js(`document.getElementById('mapNoteText').textContent`));
-    if (name === 'sagami' || name === 'sanriku') for (const lv of ['mid', 'small']) {
+    if (process.env.LEVELS || name === 'sagami' || name === 'sanriku') for (const lv of (process.env.LEVELS ? JSON.parse(process.env.LEVELS) : ['mid', 'small'])) {
       await js(`document.querySelector('[data-map=${lv}]').click()`);
       await shot(`ch2-${name}-${lv}-${v}.png`);
     }

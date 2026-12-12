@@ -1312,6 +1312,54 @@
     ],
     "passed": false,
     "kept": "large-047_try1.png"
+   },
+   {
+    "date": "2026-12-13",
+    "model": "none(fix_paint)",
+    "sigma": 80.0,
+    "fake_water_percent": 5.72,
+    "attempts": [
+     {
+      "n": 0,
+      "edge_p90_km": 0.06,
+      "mismatch_percent": 0.0,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "api_calls": 0
+   },
+   {
+    "date": "2026-12-13",
+    "model": "none(fix_paint)",
+    "sigma": 80.0,
+    "fake_water_percent": 7.83,
+    "attempts": [
+     {
+      "n": 0,
+      "edge_p90_km": 0.06,
+      "mismatch_percent": 0.0,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "api_calls": 0
+   },
+   {
+    "date": "2026-12-13",
+    "model": "none(fix_paint)",
+    "sigma": 80.0,
+    "fake_water_percent": 9.64,
+    "attempts": [
+     {
+      "n": 0,
+      "edge_p90_km": 0.06,
+      "mismatch_percent": 0.0,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "api_calls": 0
    }
   ]
  },
@@ -1345,6 +1393,22 @@
     ],
     "passed": false,
     "kept": "large-048_try1.png"
+   },
+   {
+    "date": "2026-12-13",
+    "model": "none(fix_paint)",
+    "sigma": 80.0,
+    "fake_water_percent": 5.38,
+    "attempts": [
+     {
+      "n": 0,
+      "edge_p90_km": 0.08,
+      "mismatch_percent": 0.21,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "api_calls": 0
    }
   ]
  },
@@ -1483,6 +1547,22 @@
     ],
     "passed": false,
     "kept": "mid-008_try3.png"
+   },
+   {
+    "date": "2026-12-13",
+    "model": "none(fix_paint)",
+    "sigma": 150.0,
+    "fake_water_percent": 1.18,
+    "attempts": [
+     {
+      "n": 0,
+      "edge_p90_km": 0.19,
+      "mismatch_percent": 1.73,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "api_calls": 0
    }
   ]
  },

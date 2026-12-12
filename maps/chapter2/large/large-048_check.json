@@ -1,6 +1,6 @@
 {
   "map": "large-048",
-  "painted": "large-048_try1.png",
+  "painted": "large-048_fixed.png",
   "meters_per_pixel": 38.7,
   "warning": null,
   "color": "色で陸と海を見分けられませんでした(白黒の絵など)",
@@ -20,6 +20,6 @@
       }
     }
   },
-  "overlay": "C:\\Users\\Hiraku\\projects\\tools\\ino-walk\\proto\\out\\paint\\large-048_try1_check.png",
-  "water_mismatch_percent": 4.44
+  "overlay": "C:\\Users\\Hiraku\\projects\\tools\\ino-walk\\proto\\out\\paint\\large-048_fixed_check.png",
+  "water_mismatch_percent": 0.21
 }
