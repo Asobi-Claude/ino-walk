@@ -1,0 +1,12 @@
+{
+  "map": "mid-010",
+  "painted": "mid-010_synth.png",
+  "meters_per_pixel": 127.8,
+  "warning": null,
+  "color": "色で陸と海を見分けられませんでした(白黒の絵など)",
+  "edge": {
+    "coast_to_nearest_edge": null
+  },
+  "overlay": "C:\\Users\\Hiraku\\projects\\tools\\ino-walk\\proto\\out\\paint\\mid-010_synth_check.png",
+  "water_mismatch_percent": 0.0
+}

@@ -1011,5 +1011,506 @@
    }
   ],
   "errors_429": 3
+ },
+ "large-041": {
+  "calls": 0,
+  "usd_est": 0,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "none(synthetic sea)",
+    "ref": "large-027",
+    "attempts": [
+     {
+      "n": 0,
+      "edge_p90_km": 0.0,
+      "mismatch_percent": 0.0,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "api_calls": 0
+   }
+  ]
+ },
+ "large-043": {
+  "calls": 0,
+  "usd_est": 0,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "none(synthetic sea)",
+    "ref": "large-027",
+    "attempts": [
+     {
+      "n": 0,
+      "edge_p90_km": 0.0,
+      "mismatch_percent": 0.0,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "api_calls": 0
+   }
+  ]
+ },
+ "large-045": {
+  "calls": 0,
+  "usd_est": 0,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "none(synthetic sea)",
+    "ref": "large-027",
+    "attempts": [
+     {
+      "n": 0,
+      "edge_p90_km": 0.08,
+      "mismatch_percent": 0.0,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "api_calls": 0
+   }
+  ]
+ },
+ "large-046": {
+  "calls": 0,
+  "usd_est": 0,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "none(synthetic sea)",
+    "ref": "large-027",
+    "attempts": [
+     {
+      "n": 0,
+      "edge_p90_km": 0.0,
+      "mismatch_percent": 0.0,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "api_calls": 0
+   }
+  ]
+ },
+ "large-049": {
+  "calls": 0,
+  "usd_est": 0,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "none(synthetic sea)",
+    "ref": "large-027",
+    "attempts": [
+     {
+      "n": 0,
+      "edge_p90_km": 0.0,
+      "mismatch_percent": 0.0,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "api_calls": 0
+   }
+  ]
+ },
+ "large-054": {
+  "calls": 0,
+  "usd_est": 0,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "none(synthetic sea)",
+    "ref": "large-027",
+    "attempts": [
+     {
+      "n": 0,
+      "edge_p90_km": 0.0,
+      "mismatch_percent": 0.0,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "api_calls": 0
+   }
+  ]
+ },
+ "large-055": {
+  "calls": 0,
+  "usd_est": 0,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "none(synthetic sea)",
+    "ref": "large-027",
+    "attempts": [
+     {
+      "n": 0,
+      "edge_p90_km": 0.0,
+      "mismatch_percent": 0.0,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "api_calls": 0
+   }
+  ]
+ },
+ "mid-010": {
+  "calls": 0,
+  "usd_est": 0,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "none(synthetic sea)",
+    "ref": "mid-002",
+    "attempts": [
+     {
+      "n": 0,
+      "edge_p90_km": 0.0,
+      "mismatch_percent": 0.0,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "api_calls": 0
+   }
+  ]
+ },
+ "mid-011": {
+  "calls": 0,
+  "usd_est": 0,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "none(synthetic sea)",
+    "ref": "mid-002",
+    "attempts": [
+     {
+      "n": 0,
+      "edge_p90_km": 0.0,
+      "mismatch_percent": 0.0,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "api_calls": 0
+   }
+  ]
+ },
+ "mid-012": {
+  "calls": 0,
+  "usd_est": 0,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "none(synthetic sea)",
+    "ref": "mid-002",
+    "attempts": [
+     {
+      "n": 0,
+      "edge_p90_km": 0.17,
+      "mismatch_percent": 0.0,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "api_calls": 0
+   }
+  ]
+ },
+ "large-044": {
+  "calls": 6,
+  "usd_est": 0.61,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "gemini-3.1-flash-image",
+    "style": "style_inland.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.06,
+      "mismatch_percent": 11.89,
+      "passed": false
+     },
+     {
+      "n": 2,
+      "edge_p90_km": 0.06,
+      "mismatch_percent": 13.39,
+      "passed": false
+     },
+     {
+      "n": 3,
+      "edge_p90_km": 0.06,
+      "mismatch_percent": 15.54,
+      "passed": false
+     }
+    ],
+    "passed": false,
+    "kept": "large-044_try1.png"
+   },
+   {
+    "date": "2026-12-13",
+    "model": "gemini-3.1-flash-image",
+    "style": "style_land.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.08,
+      "mismatch_percent": 5.56,
+      "passed": false
+     },
+     {
+      "n": 2,
+      "edge_p90_km": 0.06,
+      "mismatch_percent": 17.24,
+      "passed": false
+     },
+     {
+      "n": 3,
+      "edge_p90_km": 0.08,
+      "mismatch_percent": 0.06,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "kept": "large-044_try3.png"
+   }
+  ]
+ },
+ "large-047": {
+  "calls": 3,
+  "usd_est": 0.3,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "gemini-3.1-flash-image",
+    "style": "style_land.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.06,
+      "mismatch_percent": 5.5,
+      "passed": false
+     },
+     {
+      "n": 2,
+      "edge_p90_km": 0.06,
+      "mismatch_percent": 5.99,
+      "passed": false
+     },
+     {
+      "n": 3,
+      "edge_p90_km": 0.08,
+      "mismatch_percent": 5.84,
+      "passed": false
+     }
+    ],
+    "passed": false,
+    "kept": "large-047_try1.png"
+   }
+  ]
+ },
+ "large-048": {
+  "calls": 3,
+  "usd_est": 0.3,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "gemini-3.1-flash-image",
+    "style": "style_land.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.08,
+      "mismatch_percent": 4.44,
+      "passed": false
+     },
+     {
+      "n": 2,
+      "edge_p90_km": 0.08,
+      "mismatch_percent": 13.55,
+      "passed": false
+     },
+     {
+      "n": 3,
+      "edge_p90_km": 0.08,
+      "mismatch_percent": 12.63,
+      "passed": false
+     }
+    ],
+    "passed": false,
+    "kept": "large-048_try1.png"
+   }
+  ]
+ },
+ "large-050": {
+  "calls": 1,
+  "usd_est": 0.1,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "gemini-3.1-flash-image",
+    "style": "style_land.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.05,
+      "mismatch_percent": 1.91,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "kept": "large-050_try1.png"
+   }
+  ]
+ },
+ "large-051": {
+  "calls": 1,
+  "usd_est": 0.1,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "gemini-3.1-flash-image",
+    "style": "style_inland.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.08,
+      "mismatch_percent": 0.85,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "kept": "large-051_try1.png"
+   }
+  ]
+ },
+ "large-052": {
+  "calls": 1,
+  "usd_est": 0.1,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "gemini-3.1-flash-image",
+    "style": "style_inland.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.07,
+      "mismatch_percent": 1.59,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "kept": "large-052_try1.png"
+   }
+  ]
+ },
+ "large-053": {
+  "calls": 1,
+  "usd_est": 0.1,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "gemini-3.1-flash-image",
+    "style": "style_inland.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.07,
+      "mismatch_percent": 0.91,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "kept": "large-053_try1.png"
+   }
+  ]
+ },
+ "large-042": {
+  "calls": 1,
+  "usd_est": 0.1,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "gemini-3.1-flash-image",
+    "style": "style_inland.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.09,
+      "mismatch_percent": 1.65,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "kept": "large-042_try1.png"
+   }
+  ]
+ },
+ "mid-008": {
+  "calls": 3,
+  "usd_est": 0.3,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "gemini-3.1-flash-image",
+    "style": "style_inland.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.19,
+      "mismatch_percent": 5.51,
+      "passed": false
+     },
+     {
+      "n": 2,
+      "edge_p90_km": 0.19,
+      "mismatch_percent": 6.59,
+      "passed": false
+     },
+     {
+      "n": 3,
+      "edge_p90_km": 0.19,
+      "mismatch_percent": 2.55,
+      "passed": false
+     }
+    ],
+    "passed": false,
+    "kept": "mid-008_try3.png"
+   }
+  ]
+ },
+ "mid-009": {
+  "calls": 2,
+  "usd_est": 0.2,
+  "runs": [
+   {
+    "date": "2026-12-13",
+    "model": "gemini-3.1-flash-image",
+    "style": "style_inland.png",
+    "attempts": [
+     {
+      "n": 1,
+      "edge_p90_km": 0.38,
+      "mismatch_percent": 1.2,
+      "passed": false
+     },
+     {
+      "n": 2,
+      "edge_p90_km": 0.26,
+      "mismatch_percent": 0.87,
+      "passed": true
+     }
+    ],
+    "passed": true,
+    "kept": "mid-009_try2.png"
+   }
+  ]
  }
 }

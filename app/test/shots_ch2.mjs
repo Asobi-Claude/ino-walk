@@ -28,7 +28,7 @@ async function shot(name) {
 }
 
 // [名前, 経度, 緯度, 図の指定(省略=自動で今いる所の図)]
-const TARGETS = process.env.ONLY ? [["sanriku", 141.9, 39.3]] : [
+const TARGETS = process.env.TARGETS ? JSON.parse(process.env.TARGETS) : process.env.ONLY ?[["sanriku", 141.9, 39.3]] : [
   ['sagami', 139.2, 35.25], ['boso', 140.0, 35.2], ['choshi', 140.75, 35.74], ['iwaki', 141.0, 36.9],
   ['sanriku', 141.9, 39.3], ['shimokita', 141.2, 41.5], ['nojima', 139.9, 34.9], ['izu', 138.9, 34.7],
 ];
@@ -54,7 +54,7 @@ for (const [name, lon, lat] of TARGETS) {
   for (const [v, vm] of Object.entries(VIEWS)) {
     await cmd('Emulation.setDeviceMetricsOverride', vm);
     await cmd('Page.reload');
-    await sleep(3500);
+    await sleep(Number(process.env.WAIT||3500));
     await js(`document.querySelector('.map-panel').scrollIntoView()`);
     console.log(' 未読込の図:', await js(`[...document.querySelectorAll('#mapInner .tile')].filter(i => !i.complete || !i.naturalWidth).map(i => i.dataset.src.split('/').pop()).join(',')`));
     await shot(`ch2-${name}-${v}.png`);

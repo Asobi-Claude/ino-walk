@@ -1,0 +1,15 @@
+{
+ "name": "mid-012",
+ "title": "中図 mid-012(第2次測量編)",
+ "width": 2048,
+ "height": 1843,
+ "bounds": {
+  "west": 136.680469,
+  "east": 139.680469,
+  "south": 41.2,
+  "north": 43.2
+ },
+ "meters_per_pixel_at_center": 120.8,
+ "image": "mid-012.webp",
+ "soft": "mid-012.soft.webp"
+}

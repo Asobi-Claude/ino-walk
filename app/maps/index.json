@@ -9,7 +9,12 @@
   "mid-004.json",
   "mid-005.json",
   "mid-006.json",
-  "mid-007.json"
+  "mid-007.json",
+  "mid-008.json",
+  "mid-009.json",
+  "mid-010.json",
+  "mid-011.json",
+  "mid-012.json"
  ],
  "large": [
   "large-014.json",
@@ -38,6 +43,21 @@
   "large-037.json",
   "large-038.json",
   "large-039.json",
-  "large-040.json"
+  "large-040.json",
+  "large-041.json",
+  "large-042.json",
+  "large-043.json",
+  "large-044.json",
+  "large-045.json",
+  "large-046.json",
+  "large-047.json",
+  "large-048.json",
+  "large-049.json",
+  "large-050.json",
+  "large-051.json",
+  "large-052.json",
+  "large-053.json",
+  "large-054.json",
+  "large-055.json"
  ]
 }

@@ -1,0 +1,14 @@
+{
+ "name": "large-050",
+ "title": "大図 large-050(第2次測量編)",
+ "width": 2048,
+ "height": 1674,
+ "bounds": {
+  "west": 139.95,
+  "east": 140.85,
+  "south": 38.510044,
+  "north": 39.083314
+ },
+ "meters_per_pixel_at_center": 38.1,
+ "image": "large-050.webp"
+}

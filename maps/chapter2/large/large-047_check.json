@@ -1,0 +1,25 @@
+{
+  "map": "large-047",
+  "painted": "large-047_try1.png",
+  "meters_per_pixel": 39.0,
+  "warning": null,
+  "color": "色で陸と海を見分けられませんでした(白黒の絵など)",
+  "edge": {
+    "coast_to_nearest_edge": {
+      "median": {
+        "px": 1.0,
+        "km": 0.04
+      },
+      "p90": {
+        "px": 1.4,
+        "km": 0.06
+      },
+      "max": {
+        "px": 2.2,
+        "km": 0.09
+      }
+    }
+  },
+  "overlay": "C:\\Users\\Hiraku\\projects\\tools\\ino-walk\\proto\\out\\paint\\large-047_try1_check.png",
+  "water_mismatch_percent": 5.5
+}

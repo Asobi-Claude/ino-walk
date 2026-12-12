@@ -1,7 +1,7 @@
 {
  "note": "第2次測量の道(船の区間を除く、0.5kmごとに調べた点)を覆う中図の枠。画像の大きさは第1次と同じ(2048×1843px、1px 約 120.8m)。reused_from_chapter1 がある枠は第1次の枠をそのまま使い回す(新しく作らない。built は第1次で下絵を作ってあるか)。stays はその枠の宿泊地・出発・終点",
- "count": 6,
- "new": 2,
+ "count": 11,
+ "new": 7,
  "reused": 4,
  "points_covered_by_chapter1_mid": 5794,
  "points_total": 7109,
@@ -307,6 +307,84 @@
     "袰月",
     "三厩"
    ]
+  },
+  {
+   "id": "mid-008",
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 136.680469,
+   "east": 139.680469,
+   "south": 35.285756,
+   "north": 37.459566,
+   "km_on_route": 0,
+   "first_km": null,
+   "stays": [],
+   "fill_frame": true,
+   "overlap_px": 128
+  },
+  {
+   "id": "mid-009",
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 136.680469,
+   "east": 139.680469,
+   "south": 37.31056,
+   "north": 39.427273,
+   "km_on_route": 0,
+   "first_km": null,
+   "stays": [],
+   "fill_frame": true,
+   "overlap_px": 128
+  },
+  {
+   "id": "mid-010",
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 142.305469,
+   "east": 145.305469,
+   "south": 37.31056,
+   "north": 39.427273,
+   "km_on_route": 0,
+   "first_km": null,
+   "stays": [],
+   "fill_frame": true,
+   "overlap_px": 128
+  },
+  {
+   "id": "mid-011",
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 142.305469,
+   "east": 145.305469,
+   "south": 39.282268,
+   "north": 41.340948,
+   "km_on_route": 0,
+   "first_km": null,
+   "stays": [],
+   "fill_frame": true,
+   "overlap_px": 128
+  },
+  {
+   "id": "mid-012",
+   "region": "本州",
+   "chapter_label": "第2次測量編",
+   "west": 136.680469,
+   "east": 139.680469,
+   "south": 41.2,
+   "north": 43.2,
+   "km_on_route": 0,
+   "first_km": null,
+   "stays": [],
+   "fill_frame": true,
+   "overlap_px": 128
   }
- ]
+ ],
+ "fill_frames": [
+  "mid-008",
+  "mid-009",
+  "mid-010",
+  "mid-011",
+  "mid-012"
+ ],
+ "fill_note": "道は通らないが、画面の窓(大図は0.9°×約0.6°を1.2枚分、中図は約1.9°)に入る所を下敷きの絵でなく本物の絵にするために足した枠(fill_frame)。frames.mjs で作り直すと消えるので、再生成のときはこれらを足し直す"
 }

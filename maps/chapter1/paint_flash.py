@@ -93,6 +93,37 @@ def water_mismatch(land, img):
     return round(float((blue == land)[far].mean() * 100), 2)
 
 
+def far_dist(fid):
+    """枠の各画素から、小図の陸地マスクの陸までの距離(枠の画素数)。枠の外の岸の影響を海の濃さに入れるため。shortcut: 小図は 1px 約1.2km なので近い所は粗い。"""
+    from scipy import ndimage
+    meta = json.loads((frame_dir(fid) / f"{fid}.json").read_text(encoding="utf-8")); b = meta["bounds"]; W, H = meta["width"], meta["height"]
+    sm = HERE / "small"; sb = json.loads((sm / "small.json").read_text(encoding="utf-8")); sw, sh = sb["width"], sb["height"]; sbb = sb["bounds"]
+    sd = ndimage.distance_transform_edt(~(np.asarray(Image.open(sm / "small_landmask.png").convert("L")) > 127)) * sb["meters_per_pixel_at_center"]
+    lon = b["west"] + (np.arange(W) + .5) / W * (b["east"] - b["west"])
+    my = merc(b["north"]) - (np.arange(H) + .5) / H * (merc(b["north"]) - merc(b["south"]))
+    sx = np.clip(((lon - sbb["west"]) / (sbb["east"] - sbb["west"]) * sw).astype(int), 0, sw - 1)
+    sy = np.clip(((merc(sbb["north"]) - my) / (merc(sbb["north"]) - merc(sbb["south"])) * sh).astype(int), 0, sh - 1)
+    return sd[np.ix_(sy, sx)] / meta["meters_per_pixel_at_center"]
+
+
+def synth_paint(fid, ref_id):
+    """海だけ(陸が数%未満)の枠: API を呼ばず、陸は国の色つきの下絵、海は参考の枠の海で塗る。paint() と同じ検査・記録。"""
+    from check_offset import check
+    d = frame_dir(fid); meta_path = d / f"{fid}.json"; meta = json.loads(meta_path.read_text(encoding="utf-8"))
+    work = ROOT / "proto" / "out" / "paint"; work.mkdir(parents=True, exist_ok=True)
+    base = tint(Image.open(d / f"{fid}_guide.png").convert("RGB"), meta, Image.open(d / f"{fid}_landmask.png")); src = work / f"{fid}_synth_base.png"; base.save(src)
+    out = resea(fid, ref_id, str(src)); cand = work / f"{fid}_synth.png"; out.save(cand)
+    res = check(str(meta_path), str(cand), str(work / f"{fid}_synth_check.png"))
+    res["water_mismatch_percent"] = water_mismatch(np.asarray(Image.open(d / f"{fid}_landmask.png")) > 127, out)
+    e, mm, ok = judge(res); print(f"合成: 岸の線 {e}km・食い違い {mm}% → {'合格' if ok else '不合格'}(API 0回)")
+    out.save(d / f"{fid}_painted.png"); (d / f"{fid}_check.png").write_bytes((work / f"{fid}_synth_check.png").read_bytes())
+    (d / f"{fid}_check.json").write_text(json.dumps(res, ensure_ascii=False, indent=2), encoding="utf-8")
+    log = json.loads(LOG.read_text(encoding="utf-8")) if LOG.exists() else {}
+    ent = log.setdefault(fid, {"calls": 0, "usd_est": 0, "runs": []})
+    ent["runs"].append({"date": datetime.date.today().isoformat(), "model": "none(synthetic sea)", "ref": ref_id, "attempts": [{"n": 0, "edge_p90_km": e, "mismatch_percent": mm, "passed": ok}], "passed": ok, "api_calls": 0})
+    LOG.write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def resea(fid, ref_id, src=None):
     """ほぼ海の枠で AI が海に陸を描いたときの直し(API は呼ばない)。陸と岸から8px以内は AI の絵、それより沖は
     参考の枠(塗り済み)の「岸からの距離→海の色」の中央値で塗る。shortcut: 海のむらは出ない、ほぼ海の枠だけに使う。"""
@@ -105,7 +136,8 @@ def resea(fid, ref_id, src=None):
     for c in range(3):  # 欠けた距離は前後から埋め、ならす
         v = prof[:, c]; ok = ~np.isnan(v); v = np.interp(np.arange(nb), np.flatnonzero(ok), v[ok]); prof[:, c] = ndimage.uniform_filter1d(v, 9)
     land = rd(fid, "landmask") > 127
-    d = ndimage.distance_transform_edt(~land)
+    d = ndimage.distance_transform_edt(~land) if land.any() else np.full(land.shape, 1e9)
+    if land.mean() < 0.05: d = np.minimum(d, far_dist(fid))  # 陸の少ない枠は、枠の外の岸(小図の陸地マスクで測る)からの距離も使う
     synth = prof[np.minimum(d.astype(int), nb - 1)]
     keep = ndimage.gaussian_filter((d <= 8).astype(float), 3)[..., None]
     ai = np.asarray(Image.open(src or frame_dir(fid) / f"{fid}_painted.png").convert("RGB"), float)
@@ -113,13 +145,13 @@ def resea(fid, ref_id, src=None):
 
 
 def judge(res):
-    e, m = res["edge"]["coast_to_nearest_edge"]["p90"]["km"], res["color"]["mismatch_percent"] if isinstance(res["color"], dict) else res["water_mismatch_percent"]
+    e, m = (res["edge"]["coast_to_nearest_edge"] or {"p90": {"km": 0.0}})["p90"]["km"], res["color"]["mismatch_percent"] if isinstance(res["color"], dict) else res["water_mismatch_percent"]
     pass_edge = max(PASS_EDGE_KM, PASS_EDGE_PX * res["meters_per_pixel"] / 1000)  # 小図は 1px が 1.2km。0.3km(中図で 2.5px)は 1px に満たず、完璧な絵でも通らないので、同じ 2.5px を使う
     if res.get("water_mismatch_percent", 0) > 6: m = max(m, res["water_mismatch_percent"])  # 海に陸を描いた絵を通さない
     return e, m, (res["warning"] is None and e <= pass_edge and m <= PASS_MISMATCH)
 
 
-def paint(fid, style, force, prep_only, resea_ref=None):
+def paint(fid, style, force, prep_only, resea_ref=None, land_only=False):
     from check_offset import check
     d = frame_dir(fid); meta_path = d / f"{fid}.json"; final = d / f"{fid}_painted.png"
     if final.exists() and not force and not prep_only:
@@ -135,6 +167,8 @@ def paint(fid, style, force, prep_only, resea_ref=None):
     prompt = (HERE / "paint_prompt.txt").read_text(encoding="utf-8")
     if fid == "small":  # 見本は縮尺の大きい図。日本全体の小図では山の陰影をひかえめに
         prompt += " The FIRST image shows the whole Japanese archipelago at a very small scale (the sample shows one small area at a large scale): keep mountain shading subtle and broad, do not paint individual hills, trees or buildings. Land outside Japan (the continent) stays plain washi paper without tints."
+    if land_only:  # 内陸の枠: 盆地・平地を湖(青)にしてしまう取り違えを防ぐ
+        prompt += " This FIRST image shows INLAND terrain only: there is no sea and no lake in it except the few tiny dots that are already light blue. Basins, plains and flat valleys are LAND: paint them with the province tint, never blue, never water."
     log = json.loads(LOG.read_text(encoding="utf-8")) if LOG.exists() else {}
     ent = log.setdefault(fid, {"calls": 0, "usd_est": 0, "runs": []})
     run = {"date": datetime.date.today().isoformat(), "model": MODEL, "style": style.name, "attempts": []}
@@ -142,7 +176,7 @@ def paint(fid, style, force, prep_only, resea_ref=None):
     best = None
     if final.exists():  # 塗り直し(--force)では、今の絵も候補に入れ、悪くなるなら置き換えない
         cur = work / f"{fid}_current.png"; cur.write_bytes(final.read_bytes())
-        res = check(str(meta_path), str(cur), str(work / f"{fid}_current_check.png")); e, mm, ok = judge(res)
+        res = check(str(meta_path), str(cur), str(work / f"{fid}_current_check.png")); res["water_mismatch_percent"] = water_mismatch(np.asarray(Image.open(d / f"{fid}_landmask.png")) > 127, Image.open(cur)); e, mm, ok = judge(res)
         print(f"今の絵: 岸の線 {e}km・食い違い {mm}%"); best = (ok, -e - mm, cur, res, work / f"{fid}_current_check.png")
     for n in range(1, MAX_TRIES + 1):
         ent["calls"] += 1; ent["usd_est"] = round(ent["calls"] * USD_PER_CALL, 2)
@@ -192,6 +226,6 @@ def selftest():
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("id", nargs="?"); ap.add_argument("--style"); ap.add_argument("--force", action="store_true")
-    ap.add_argument("--prep-only", action="store_true", help="API を呼ばず、国の色つきの下絵だけ作る"); ap.add_argument("--selftest", action="store_true"); ap.add_argument("--resea", help="参考の塗り済みの枠id(例 large-027)。沖の海を合成する")
+    ap.add_argument("--prep-only", action="store_true", help="API を呼ばず、国の色つきの下絵だけ作る"); ap.add_argument("--selftest", action="store_true"); ap.add_argument("--land", action="store_true", help="内陸の枠(海・湖がほぼ無い)。湖の取り違えを防ぐ指示を足す"); ap.add_argument("--synth", help="参考の塗り済みの枠id。海だけの枠を API なしで合成する"); ap.add_argument("--resea", help="参考の塗り済みの枠id(例 large-027)。沖の海を合成する")
     a = ap.parse_args()
-    selftest() if a.selftest else paint(a.id, a.style, a.force, a.prep_only, a.resea) if a.id else ap.print_help()
+    selftest() if a.selftest else synth_paint(a.id, a.synth) if a.synth and a.id else paint(a.id, a.style, a.force, a.prep_only, a.resea, a.land) if a.id else ap.print_help()

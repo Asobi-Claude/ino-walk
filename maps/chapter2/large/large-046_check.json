@@ -1,0 +1,12 @@
+{
+  "map": "large-046",
+  "painted": "large-046_synth.png",
+  "meters_per_pixel": 39.3,
+  "warning": null,
+  "color": "色で陸と海を見分けられませんでした(白黒の絵など)",
+  "edge": {
+    "coast_to_nearest_edge": null
+  },
+  "overlay": "C:\\Users\\Hiraku\\projects\\tools\\ino-walk\\proto\\out\\paint\\large-046_synth_check.png",
+  "water_mismatch_percent": 0.0
+}

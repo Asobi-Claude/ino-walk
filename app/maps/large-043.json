@@ -1,0 +1,14 @@
+{
+ "name": "large-043",
+ "title": "大図 large-043(第2次測量編)",
+ "width": 2048,
+ "height": 1674,
+ "bounds": {
+  "west": 140.85,
+  "east": 141.75,
+  "south": 34.974667,
+  "north": 35.575164
+ },
+ "meters_per_pixel_at_center": 39.9,
+ "image": "large-043.webp"
+}
