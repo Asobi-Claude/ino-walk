@@ -29,7 +29,7 @@ python -X utf8 maps/chapter1/paint_flash.py --selftest     # API を呼ばない
 ```
 - 手順: `<id>_guide.png` に国ごとの淡い色(`provinces.json`)を付ける → 海の色(#b0cee0)の余白で正方形にする → 1枚目=下絵、2枚目=塗った見本(`--style`。既定は mid-004_painted.png)、指示(`paint_prompt.txt`)を渡す(1:1・2K)→ 正方形のまま元の一辺に拡大し、余白を切り落とす → `proto/check_offset.py` で検査。
 - 合格: 岸の線のずれ(9割の点。`edge.coast_to_nearest_edge.p90`)0.3km 以内、かつ 陸と海の色の食い違い 2% 以内。不合格なら描き直し(1枠3回まで)。3回とも不合格ならいちばんよい絵を残す。
-- 費用の記録は `paint_log.json`(枠ごとの API 呼び出し回数と概算ドル。1回 約$0.07)。途中の絵・検査画像は `proto/out/paint/`(git に入れない)。
+- 費用の記録は `paint_log.json`(枠ごとの API 呼び出し回数と概算ドル。1回 約$0.101)。途中の絵・検査画像は `proto/out/paint/`(git に入れない)。
 - 塗り済みの `*_painted.png` は `--force` なしでは上書きしない。蝦夷地の塗り済みの絵は置き換えない。
 - 蝦夷地の国(渡島・胆振など)は `provinces.json` にまだ無い。大図 large-021〜026 を塗るときは、先にそこへ足す。
 - API キー: 環境変数 `GEMINI_API_KEY`。google-genai の入ったグローバルの `python` で動かす。

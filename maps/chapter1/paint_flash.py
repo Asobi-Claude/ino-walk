@@ -18,7 +18,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 sys.path.insert(0, str(ROOT / "proto"))
 MODEL = "gemini-3.1-flash-image"
-USD_PER_CALL = 0.07
+USD_PER_CALL = 0.101  # 2K 1枚(aistudio.google.com/docs/pricing)
 MAX_TRIES = 3
 PASS_EDGE_KM, PASS_MISMATCH = 0.3, 2.0
 LOG = HERE / "paint_log.json"
